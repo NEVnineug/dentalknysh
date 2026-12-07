@@ -1,0 +1,189 @@
+{
+  "path": "/vsi-poslugi/",
+  "kind": "landing",
+  "category": "clinic",
+  "metaTitle": "Всі послуги | Стоматологія DentalKnysh у Львові",
+  "metaDescription": "Всі послуги стоматології DentalKnysh у Львові: КТ, терапія, хірургія та імплантація, ортопедія, естетика, ортодонтія, гігієна, гнатологія. Лікуємо з 1989 року.",
+  "breadcrumb": [],
+  "eyebrow": "Стоматологія DentalKnysh",
+  "h1": "Всі послуги",
+  "lead": "У нас працює команда фахівців — хірурги, ортопеди, імплантологи, терапевти, ортодонт, гнатолог, ендодонтисти, гігієністи. Ми працюємо і з дорослими, і з дітьми.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/kolektyv-dentalknysh-lviv.jpg",
+    "alt": "Колектив стоматологічної клініки DentalKnysh у Львові"
+  },
+  "facts": [
+    {
+      "value": "з 1989",
+      "label": "лікуємо пацієнтів"
+    }
+  ],
+  "toc": false,
+  "sections": [
+    {
+      "type": "links",
+      "id": "kt",
+      "title": "КТ",
+      "items": [
+        {
+          "title": "Комп’ютерна томографія, ортопантомограма, панорамний знімок, точковий рентген",
+          "href": "/panoramnyy-znimok-zubiv-lviv/"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "terapiya",
+      "title": "Терапія",
+      "items": [
+        {
+          "title": "Лікування карієсу",
+          "href": "/likuvannya-kariyesu/"
+        },
+        {
+          "title": "Лікування ясен",
+          "href": "/likuvannya-yasen/"
+        },
+        {
+          "title": "Лікування каналів",
+          "href": "/likuvannya-kanaliv/"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "khirurhiya",
+      "title": "Хірургія",
+      "items": [
+        {
+          "title": "Імплантація зубів",
+          "href": "/implantaciya-zybiv/"
+        },
+        {
+          "title": "Видалення зубів",
+          "href": "/vidalennya-zubiv/"
+        },
+        {
+          "title": "Синусліфтинг",
+          "href": "/synuslifting/"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "ortopediya",
+      "title": "Ортопедія",
+      "items": [
+        {
+          "title": "Вініри",
+          "href": "/viniry/"
+        },
+        {
+          "title": "Протезування",
+          "href": "/protezuvannya/"
+        },
+        {
+          "title": "Мікропротезування",
+          "href": "/mikroprotezuvannya/"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "estetyka",
+      "title": "Естетика",
+      "items": [
+        {
+          "title": "Вініри",
+          "href": "/viniry/"
+        },
+        {
+          "title": "Відбілювання",
+          "href": "/bleaching/"
+        },
+        {
+          "title": "Виправлення прикусу",
+          "href": "/vypravlennya-prykusu/"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "ortodontiya",
+      "title": "Ортодонтія",
+      "items": [
+        {
+          "title": "Брекет-системи",
+          "href": "/breketi/"
+        },
+        {
+          "title": "Елайнери",
+          "href": "/elaineri/"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "hihiyena",
+      "title": "Гігієна",
+      "items": [
+        {
+          "title": "Професійна чистка зубів",
+          "href": "/profesijna-chistka-zubiv/"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "hnatolohiya",
+      "title": "Гнатологія",
+      "items": [
+        {
+          "title": "Лікування суглобів",
+          "href": "/gnatologiya/"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "id": "deviz",
+      "text": "Дбаємо про здоров’я зубів та створюємо гарні посмішки",
+      "author": "Головний лікар, Книш І. І."
+    },
+    {
+      "type": "reviews",
+      "id": "vidguky",
+      "title": "Що кажуть про нас пацієнти",
+      "items": [
+        {
+          "author": "Дмитро Вацлавський",
+          "text": "Шостий рік користуюсь послугами цієї стоматології! Були чистки, відбілювання, видалення проблемного зуба мудрості, пломбування та лікування! Всі послуги були зроблені на вищому рівні та безболісно. Рекомендую всім своїм близьким та друзям і сам регулярно відвідую",
+          "source": "Львів, Україна"
+        },
+        {
+          "author": "Oksana Oliynuchok",
+          "text": "Дуже задоволена стоматологією DentalKnysh. Видиляли там усі свої зуби мудрості, а також проводила професійну гігієну та лікування зубчиків. Все на вищому рівні. Рекомендую!",
+          "source": "Львів, Україна"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "ciny",
+      "title": "Ціни на стоматологічні послуги",
+      "text": "Щоб уникнути помилок у прайсах, ми зібрали всі ціни на одній сторінці: [Прайс на стоматологічні послуги в DentalKnysh](/cini/). Дякуємо за розуміння ♥️",
+      "tone": "info"
+    }
+  ],
+  "faq": [],
+  "priceRefs": [],
+  "doctors": [
+    "knysh-ii"
+  ],
+  "related": [
+    "/cini/",
+    "/pro-nas/",
+    "/vidguki/",
+    "/likari-stomatologiyi-dentalknysh-lviv/"
+  ]
+}

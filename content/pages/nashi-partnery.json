@@ -1,0 +1,44 @@
+{
+ "path": "/nashi-partnery/",
+ "kind": "info",
+ "category": "clinic",
+ "metaTitle": "Наші партнери – Стоматологія DentalKnysh",
+ "metaDescription": "Партнери стоматологічної клініки DentalKnysh у Львові, вул. Стуса, 24: Straumann – швейцарський виробник зубних імплантатів. Детальніше про імплантацію зубів.",
+ "breadcrumb": [
+  {
+   "label": "Про нас",
+   "href": "/pro-nas/"
+  }
+ ],
+ "eyebrow": "Клініка DentalKnysh",
+ "h1": "Наші партнери",
+ "lead": "Straumann – виробник зубних імплантатів, Швейцарія.",
+ "sections": [
+  {
+   "type": "brands",
+   "id": "partnery",
+   "title": "Партнери клініки",
+   "items": [
+    {
+     "name": "Straumann",
+     "origin": "Швейцарія",
+     "text": "Виробник зубних імплантатів.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/06/chomu-neobhidno-vidnovyty-vtrachenyj-zub.jpg",
+      "alt": "Straumann"
+     }
+    }
+   ]
+  }
+ ],
+ "faq": [],
+ "priceRefs": [
+  "price-implants-ua"
+ ],
+ "doctors": [],
+ "related": [
+  "/implantaciya-zybiv/",
+  "/pro-nas/",
+  "/nashe-obladnannya/"
+ ]
+}

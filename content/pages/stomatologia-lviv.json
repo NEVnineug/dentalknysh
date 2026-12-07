@@ -1,0 +1,242 @@
+{
+ "path": "/stomatologia-lviv/",
+ "kind": "landing",
+ "category": "clinic",
+ "metaTitle": "Стоматологія Львів – DentalKnysh, вул. Стуса, 24",
+ "metaDescription": "Стоматологія у Львові DentalKnysh, вул. Стуса, 24: лікування та протезування зубів з гарантією, 2–3 плани лікування під ваш бюджет, без прихованих платежів.",
+ "breadcrumb": [],
+ "eyebrow": "Стоматологія DentalKnysh · Львів, вул. Стуса, 24",
+ "h1": "Стоматологія Львів",
+ "lead": "Лікування та протезування зубів з гарантією, без прихованих та додаткових платежів. Надаємо 2–3 плани якісного лікування під ваш бюджет.",
+ "heroImage": {
+  "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatologyya-lvov-czentr.jpg",
+  "alt": "Стоматологія DentalKnysh у Львові"
+ },
+ "facts": [
+  {
+   "value": "2–3",
+   "label": "плани лікування на вибір"
+  },
+  {
+   "value": "82%",
+   "label": "пацієнтів приходять за рекомендаціями"
+  }
+ ],
+ "toc": true,
+ "sections": [
+  {
+   "type": "callout",
+   "id": "podarunok",
+   "title": "Подарунок на першій консультації",
+   "text": "Запишіться на первинну консультацію та отримайте в подарунок ополіскувач для ротової порожнини.",
+   "tone": "promo"
+  },
+  {
+   "type": "steps",
+   "id": "konsultaciya",
+   "title": "На консультації лікар клініки проведе діагностику всіх зубів",
+   "items": [
+    {
+     "title": "Повний огляд та діагностика порожнини рота",
+     "text": "Після огляду ви отримаєте висновок щодо лікування.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-lviv.jpg",
+      "alt": "Огляд у стоматолога DentalKnysh"
+     }
+    },
+    {
+     "title": "Складе 2–3 плани лікування на вибір",
+     "text": "Ви зможете для себе обрати оптимальний варіант.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/zapysatysya-do-stomatologa.jpg",
+      "alt": "План лікування в стоматології DentalKnysh"
+     }
+    },
+    {
+     "title": "Радимо під час консультації зробити гігієну",
+     "text": "Якщо робити гігієну двічі на рік, лікування значно дешевше.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/profesijna-gigiyena-lviv.jpg",
+      "alt": "Професійна гігієна у Львові"
+     }
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "id": "napryamky",
+   "title": "Лікування, відновлення та протезування зубів в одному місці",
+   "style": "cards",
+   "items": [
+    {
+     "title": "Терапія",
+     "text": "Якщо є хоч найменша можливість зберегти зуб, ми її використовуємо. По можливості відновимо форму та функціональність зуба без використання імплантів.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/likar-stomatolog-lviv-cziny.jpg",
+      "alt": "Лікування карієсу, каналів під мікроскопом Львів"
+     }
+    },
+    {
+     "title": "Імплантація",
+     "text": "Встановлення імпланту · Нарощування кістки (всі види аугментації) · Імплантація зубів за системою All-on-4 – All-on-6.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/implantacziya-zubiv-lviv-vartist.jpg",
+      "alt": "Імплантація зубів у Львові"
+     }
+    },
+    {
+     "title": "Протезування",
+     "text": "Коронки та мости керамічні · Коронки та мости цирконієві · Знімне протезування (протези, бюгелі, м’які протези) · Встановлення вінірів.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/koronky-na-zuby-cziny.jpg",
+      "alt": "Коронки на зуби Львів"
+     }
+    },
+    {
+     "title": "Ортодонтія",
+     "text": "Установка брекет-систем · Ортодонтичне лікування прозорими капами (елайнери) · Повна діагностика та лікування дітей та дорослих.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/postavyty-plastynku-na-zuby-lviv.jpg",
+      "alt": "Ортодонтія Львів"
+     }
+    },
+    {
+     "title": "Естетика та гігієна",
+     "text": "Комплексне професійне чищення з використанням ультразвуку або методу AirFlow · Відбілювання зубів.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/vidbilyuvannya-zubiv-lviv-1.jpg",
+      "alt": "Відбілювання зубів Львів"
+     }
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "id": "zberegty-zub",
+   "title": "Якщо є хоч найменша можливість зберегти зуб, ми її використовуємо",
+   "intro": "По можливості відновимо форму та функціональність зуба, без використання імплантів.",
+   "style": "cards",
+   "items": [
+    {
+     "title": "Якщо зуб зруйнований частково",
+     "text": "Відновимо зуб за допомогою сучасних методів естетичної стоматології."
+    },
+    {
+     "title": "Якщо зуб зруйновано більш ніж на 50%",
+     "text": "Відновимо структуру зуба і зробимо коронку."
+    }
+   ],
+   "image": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/suchasna-stomatologiya-u-lvovi.jpg",
+    "alt": "Сучасна стоматологія у Львові"
+   }
+  },
+  {
+   "type": "text",
+   "id": "restavraciya",
+   "title": "Художня реставрація зубів",
+   "paragraphs": [
+    "За допомогою художньої реставрації зубів можна імітувати емаль та дентин у потрібній прозорості та кольоровій гамі."
+   ]
+  },
+  {
+   "type": "quote",
+   "id": "rekomendacii",
+   "text": "82% пацієнтів приходять до нас за рекомендаціями та стають нашими друзями."
+  },
+  {
+   "type": "list",
+   "id": "pidtrymka",
+   "title": "Ви отримаєте якісне лікування на сучасному обладнанні за адекватними цінами",
+   "intro": "Гарантуємо культурне обслуговування та підтримку після лікування.",
+   "style": "check",
+   "items": [
+    {
+     "text": "Нагадаємо вам через пів року, що можна провести плановий огляд та переконатися, що із зубами все добре.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/snymok-эkrana-2023-05-10-v-16.49.25.png",
+      "alt": ""
+     }
+    },
+    {
+     "text": "Ми розуміємо, що ви дуже зайняті, тому нагадуємо про прийом за день до нього.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/snymok-эkrana-2023-05-10-v-16.50.32.png",
+      "alt": ""
+     }
+    },
+    {
+     "text": "Підтримуємо зв’язок після операції для уточнення самопочуття.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/snymok-эkrana-2023-05-10-v-16.51.59.png",
+      "alt": ""
+     }
+    },
+    {
+     "text": "Комфортні крісла допоможуть вам розслабитися та провести процедуру лікування без напруги.",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/snymok-эkrana-2023-05-10-v-16.53.10.png",
+      "alt": ""
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "riven-obslugovuvannya",
+   "title": "Стоматологія у Львові з високим рівнем обслуговування",
+   "paragraphs": [
+    "Наша стоматологія у Львові не одна, але одна з найкращих по рівню обслуговування, якості матеріалів та робіт."
+   ],
+   "image": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-lviv-vidguky.jpg",
+    "alt": "Стоматологія DentalKnysh у Львові"
+   }
+  },
+  {
+   "type": "links",
+   "id": "likari",
+   "title": "За здоров’я ваших зубів візьмуться лікарі з великим досвідом",
+   "items": [
+    {
+     "title": "Всі лікарі DentalKnysh",
+     "href": "/likari-stomatologiyi-dentalknysh-lviv/"
+    }
+   ]
+  }
+ ],
+ "faq": [],
+ "priceRefs": [
+  "stomatologiya-lviv-ciny",
+  "price-implants-ua",
+  "koronky-viniry-protezy-na-zuby-lviv-ciny",
+  "brekety-elaynery-lviv-ciny",
+  "profesiyna-chystka-zubiv-lviv-ciny"
+ ],
+ "doctors": [
+  "knysh-ii",
+  "knysh-iv",
+  "krutnyk",
+  "bonar",
+  "kushynskyi",
+  "borusevych",
+  "dorosh",
+  "kerestesh",
+  "fedkiv",
+  "horbaniuk",
+  "zhuk",
+  "zakharkiv"
+ ],
+ "related": [
+  "/implantaciya-zybiv/",
+  "/protezuvannya/",
+  "/breketi/",
+  "/elaineri/",
+  "/profesijna-chistka-zubiv/",
+  "/cini/"
+ ],
+ "cta": {
+  "title": "Залишились питання?",
+  "text": "Запишіться на консультацію або на прийом."
+ }
+}

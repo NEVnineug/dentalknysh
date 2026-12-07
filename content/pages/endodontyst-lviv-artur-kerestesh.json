@@ -1,0 +1,152 @@
+{
+  "path": "/endodontyst-lviv-artur-kerestesh/",
+  "kind": "doctor",
+  "doctorId": "kerestesh",
+  "category": "therapy",
+  "metaTitle": "Ендодонтист Львів Артур Керестеш — DentalKnysh",
+  "metaDescription": "Ендодонтист у Львові Артур Керестеш: лікування зубних каналів під мікроскопом у DentalKnysh на Стуса, 24. Освіта, сертифікати, фото-звіти робіт лікаря.",
+  "breadcrumb": [
+    {
+      "label": "Ендодонтичне лікування",
+      "href": "/endodontyche-likuvannya-lviv/"
+    }
+  ],
+  "eyebrow": "Лікування каналів під мікроскопом",
+  "h1": "Ендодонтист Львів Артур Керестеш",
+  "lead": "Лікар-стоматолог-ендодонтист Артур Васильович Керестеш спеціалізується на лікуванні зубних каналів під мікроскопом.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/artur-endodontist-dentalknysh-1.jpg",
+    "alt": "Ендодонтист Львів Артур Васильович Керестеш"
+  },
+  "facts": [],
+  "toc": true,
+  "sections": [
+    {
+      "type": "list",
+      "id": "perevagy",
+      "title": "Ендодонтисти DentalKnysh, вул. Стуса, 24",
+      "style": "check",
+      "items": [
+        {
+          "text": "Без болю"
+        },
+        {
+          "text": "Європейські протоколи лікування"
+        },
+        {
+          "text": "Подвійна гарантія"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "osvita",
+      "title": "Освіта",
+      "paragraphs": [
+        "Артур Васильович навчався в ЛНМУ ім. Данила Галицького на стоматологічному факультеті."
+      ],
+      "image": {
+        "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/01/likuvannya-zubiv-pid-mikroskopom-lviv-ciny.jpg",
+        "alt": "Лікування зубів під мікроскопом, ендодонтисти DentalKnysh"
+      }
+    },
+    {
+      "type": "quote",
+      "id": "pro-mikroskop",
+      "text": "Лікування кореневих каналів під мікроскопом без заперечень дає кращі результати. Не в кожній клініці є мікроскоп, але в майбутньому його наявність буде обов’язковою умовою. Чим краще видно поле для роботи, тим кращі результати дає лікування. Спочатку для цієї мети стоматологічні крісла доповнювали лампами, але з появою мікроскопів стоматологія вийшла на новий етап розвитку.",
+      "author": "Артур Керестеш"
+    },
+    {
+      "type": "gallery",
+      "id": "sertyfikaty",
+      "title": "Сертифікати",
+      "intro": "Більше сертифікатів лікаря можна подивитися на сторінці [Про нас](/pro-nas/) або у нас в клініці.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/sertyficat-artur-kerestesh-endodontyst-dentalknysh-2-2021-1.jpg",
+          "alt": "Керестеш Артур Васильович - сертифікат ендодонтія 21"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/sertyficat-artur-kerestesh-endodontyst-dentalknysh-3-2025-1.jpg",
+          "alt": "Керестеш Артур Васильович - сертифікат ендодонтія 25"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/sertyficat-artur-kerestesh-endodontyst-dentalknysh-7-2018-1.jpg",
+          "alt": "Керестеш Артур Васильович - сертифікат ендодонтія 18"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/sertyficat-artur-kerestesh-endodontyst-dentalknysh-5-21-1.jpg",
+          "alt": "Керестеш Артур Васильович - сертифікат ендодонтія 17"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/sertyficat-artur-kerestesh-endodontyst-dentalknysh-4-2024-1.jpg",
+          "alt": "Керестеш Артур Васильович - сертифікат ендодонтія 24"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/sertyficat-artur-kerestesh-endodontyst-dentalknysh-6-24-1.jpg",
+          "alt": "Керестеш Артур Васильович - сертифікат ендодонтія 24-2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/sertyficat-artur-kerestesh-endodontyst-dentalknysh-8-2017-1.jpg",
+          "alt": "Керестеш Артур Васильович - сертифікат ендодонтія"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "id": "zberegty-zub",
+      "text": "Якщо я бачу, що є хоч найменша можливість врятувати зуб, я докладу максимум зусиль, щоб зберегти його. Однак так виходить не завжди — буває запізно щось робити. У мене єдине прохання: приходьте хоча б раз на пів року, щоб не втрачати зуби. Карієс не встигає зруйнувати зуб за декілька місяців, тому є шанс, що ви збережете свої зуби до глибокої старості.",
+      "author": "Артур Керестеш"
+    },
+    {
+      "type": "gallery",
+      "id": "foto-zvity",
+      "title": "Фото-звіти",
+      "intro": "Більше фото-звітів — на сторінці [Лікування зубів під мікроскопом](/likuvannya-zubiv-pid-mikroscopom-lviv/).",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-likuvannya-kanaliv-v-dentalknysh-likar-petrichenko-vadym-2025-10-28-zvit-21.jpg",
+          "alt": "Фото звіт лікування зубних каналів в DentalKnysh, лікар Артур Керестеш, 2025-12-28 скрін 21"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-likuvannya-kanaliv-v-dentalknysh-likar-petrichenko-vadym-2025-10-28-zvit-22.jpg",
+          "alt": "Фото звіт лікування зубних каналів в DentalKnysh, лікар Артур Керестеш, 2025-12-28 скрін 22"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-likuvannya-kanaliv-v-dentalknysh-likar-petrichenko-vadym-2025-10-28-zvit-23.jpg",
+          "alt": "Фото звіт лікування зубних каналів в DentalKnysh, лікар Артур Керестеш, 2025-12-28 скрін 23"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-likuvannya-kanaliv-v-dentalknysh-likar-petrichenko-vadym-2025-10-28-zvit-24.jpg",
+          "alt": "Фото звіт лікування зубних каналів в DentalKnysh, лікар Артур Керестеш, 2025-12-28 скрін 24"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/01/rezultaty-endodontychnogo-likuvannya-dentalknysh-2025-01-03-foto.jpg",
+          "alt": "Результати ендодонтичного лікування скрін кт 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/01/rezultaty-endodontychnogo-likuvannya-dentalknysh-2025-01-03-foto-2.jpg",
+          "alt": "Результати ендодонтичного лікування скрін кт 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/01/rezultaty-endodontychnogo-likuvannya-dentalknysh-2025-01-03-foto-3.jpg",
+          "alt": "Результати ендодонтичного лікування скрін кт 3"
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "priceRefs": [
+    "likuvannya-zubiv-pid-microskopom-lviv-ciny"
+  ],
+  "doctors": [
+    "kerestesh"
+  ],
+  "related": [
+    "/endodontyche-likuvannya-lviv/",
+    "/likuvannya-zubiv-pid-mikroscopom-lviv/",
+    "/likuvannya-kanaliv/",
+    "/endodontyst-lviv/",
+    "/pro-nas/"
+  ]
+}

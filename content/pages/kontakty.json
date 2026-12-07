@@ -1,0 +1,158 @@
+{
+ "path": "/kontakty/",
+ "kind": "info",
+ "category": "clinic",
+ "metaTitle": "Контакти | Стоматологія DentalKnysh, Львів",
+ "metaDescription": "Контакти стоматології DentalKnysh у Львові: вул. Стуса, 24, тел. +380636798196, Viber, Telegram, WhatsApp, e-mail, графік роботи. Працюємо навіть у blackout.",
+ "breadcrumb": [
+  {
+   "label": "Інфо",
+   "href": "/info/"
+  }
+ ],
+ "eyebrow": "Стоматологія Dental Knysh у Львові",
+ "h1": "Контакти",
+ "lead": "Стоматологічна клініка DentalKnysh: вул. Стуса, 24, м. Львів. Ми працюємо навіть в BLACKOUT – у нас є генератор.",
+ "heroImage": {
+  "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/vhidni-dveri-bez-stupeney-v-dentalknysh.webp",
+  "alt": "Стоматологічна клініка DentalKnysh, м. Львів, вул. Стуса, 24 – вхід"
+ },
+ "sections": [
+  {
+   "type": "list",
+   "id": "zvyazok",
+   "title": "Адреса та телефон",
+   "style": "cards",
+   "items": [
+    {
+     "title": "Адреса",
+     "text": "вул. Стуса, 24, м. Львів. [Ми на Google мапі](https://maps.app.goo.gl/GtchuirVQKMP2U4b9)"
+    },
+    {
+     "title": "Телефон",
+     "text": "[+380636798196](tel:+380636798196)"
+    },
+    {
+     "title": "Месенджери",
+     "text": "Viber / Telegram / WhatsApp – на тому ж номері"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "id": "email",
+   "title": "Електронна пошта",
+   "style": "cards",
+   "items": [
+    {
+     "title": "Запис на прийом, консультації, до лікарів",
+     "text": "[dentalknysh@gmail.com](mailto:dentalknysh@gmail.com)"
+    },
+    {
+     "title": "Співпраця, пропозиції",
+     "text": "[info@dentalknysh.com.ua](mailto:info@dentalknysh.com.ua)"
+    },
+    {
+     "title": "Помилки на сайті",
+     "text": "[admin@dentalknysh.com.ua](mailto:admin@dentalknysh.com.ua)"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "id": "grafik",
+   "title": "Графік роботи",
+   "head": [
+    "День",
+    "Час"
+   ],
+   "rows": [
+    [
+     "Пн–Пт",
+     "09:00–20:00"
+    ],
+    [
+     "Субота",
+     "9:00–15:00"
+    ],
+    [
+     "Неділя",
+     "вихідний"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "blackout",
+   "title": "Працюємо навіть у blackout",
+   "text": "Ми працюємо навіть в BLACKOUT – у нас є генератор.",
+   "tone": "info"
+  },
+  {
+   "type": "gallery",
+   "id": "foto",
+   "title": "Як нас знайти",
+   "items": [
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/vhidni-dveri-bez-stupeney-v-dentalknysh.webp",
+     "alt": "Стоматологічна клініка DentalKnysh, м. Львів, вул. Стуса, 24, фото входу, 2026-10-20",
+     "caption": "Вхід до клініки"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/grafik-roboty-na-dveryah-dentalknysh.webp",
+     "alt": "Графік роботи стоматології на Стуса, 24 DentalKnysh",
+     "caption": "Графік роботи на дверях клініки"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/dentalknysh-on-the-map.jpg",
+     "alt": "DentalKnysh Львів на мапі",
+     "caption": "Ми на Google мапі"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "licenziya",
+   "title": "Ліцензія",
+   "text": "Ліцензія Міністерства охорони здоров’я України: Серія АД №064304 від 09.08.2012",
+   "tone": "info"
+  },
+  {
+   "type": "links",
+   "id": "socmerezhi",
+   "title": "Більше інформації",
+   "items": [
+    {
+     "title": "Instagram",
+     "href": "https://www.instagram.com/dentalknysh/"
+    },
+    {
+     "title": "Facebook",
+     "href": "https://www.facebook.com/DentalKnysh"
+    },
+    {
+     "title": "YouTube",
+     "href": "https://www.youtube.com/channel/UC-Lk5SslZtuizlGBCIt4fgA"
+    },
+    {
+     "title": "TikTok",
+     "href": "https://www.tiktok.com/@dentalknysh"
+    },
+    {
+     "title": "Стоматологія Новий Львів",
+     "text": "Як дістатися до клініки",
+     "href": "/stomatologiya-novyi-lviv/"
+    }
+   ]
+  }
+ ],
+ "faq": [],
+ "priceRefs": [],
+ "doctors": [],
+ "related": [
+  "/stomatologiya-novyi-lviv/",
+  "/stomatologia-lviv/stomatologiya-dlya-invalidiv-na-vizkah/",
+  "/pro-nas/",
+  "/cini/"
+ ]
+}

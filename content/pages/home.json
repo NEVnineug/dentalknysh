@@ -1,0 +1,577 @@
+{
+ "path": "/",
+ "kind": "landing",
+ "category": "clinic",
+ "metaTitle": "Стоматологія DentalKnysh у Львові | Дентал Книш",
+ "metaDescription": "Стоматологія DentalKnysh у Львові, вул. Стуса, 24: імплантація зубів, керамічні вініри, лікування під мікроскопом і цифрова діагностика. Працюємо з 1989 року.",
+ "breadcrumb": [],
+ "eyebrow": "Стоматологія у Львові, вул. Стуса, 24",
+ "h1": "Стоматологія DentalKnysh у Львові",
+ "lead": "Імплантація та естетична стоматологія з використанням мікроскопа та цифрових технологій.",
+ "heroImage": {
+  "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/hero-img.webp",
+  "alt": "Стоматологія DentalKnysh у Львові"
+ },
+ "heroActions": [
+  {
+   "label": "Записатися онлайн",
+   "href": "#form"
+  },
+  {
+   "label": "Переглянути послуги",
+   "href": "#services"
+  }
+ ],
+ "facts": [
+  {
+   "value": "10000",
+   "label": "естетичних реставрацій"
+  },
+  {
+   "value": "1000",
+   "label": "імплантацій"
+  },
+  {
+   "value": "10+",
+   "label": "років практики"
+  },
+  {
+   "value": "4.8★",
+   "label": "рейтинг у Google"
+  }
+ ],
+ "toc": false,
+ "sections": [
+  {
+   "type": "callout",
+   "id": "pokaznyky",
+   "title": "Про показники",
+   "text": "Показники – особистий клінічний досвід у естетиці та імплантації головного лікаря Ігоря Ігоровича Книша.",
+   "tone": "info"
+  },
+  {
+   "type": "list",
+   "id": "viniry",
+   "eyebrow": "Естетична стоматологія",
+   "title": "Керамічні вініри",
+   "intro": "Дизайн посмішки, корекція форми, кольору та пропорцій зубів за допомогою тонких керамічних накладок. Вініри підходять, коли потрібно зробити посмішку гармонійнішою, приховати сколи, щілини, змінити відтінок або форму зубів. [Детальніше про вініри](/viniry/)",
+   "style": "check",
+   "items": [
+    {
+     "text": "Вініри на зону посмішки"
+    },
+    {
+     "text": "Ультратонкі керамічні вініри"
+    },
+    {
+     "text": "Корекція форми та кольору зубів"
+    },
+    {
+     "text": "Повна естетична реабілітація посмішки"
+    }
+   ],
+   "link": {
+    "label": "Детальніше про вініри",
+    "href": "/viniry/"
+   }
+  },
+  {
+   "type": "list",
+   "id": "implantaciya",
+   "eyebrow": "Хірургія та відновлення функції",
+   "title": "Імплантація зубів",
+   "intro": "Відновлення втрачених зубів за допомогою імплантів: від одного зуба до повної реабілітації щелепи. Напрям веде Книш Ігор Ігорович – хірург-імплантолог, ортопед, головний лікар клініки DentalKnysh. [Детальніше про імплантацію](/implantaciya-zybiv/)",
+   "style": "check",
+   "items": [
+    {
+     "text": "Імплантація одного зуба"
+    },
+    {
+     "text": "All-on-4 / All-on-6"
+    },
+    {
+     "text": "Кісткова пластика"
+    },
+    {
+     "text": "Синус-ліфтинг"
+    }
+   ],
+   "link": {
+    "label": "Детальніше про імплантацію",
+    "href": "/implantaciya-zybiv/"
+   }
+  },
+  {
+   "type": "links",
+   "id": "quiz",
+   "title": "Який варіант імплантації вам підійде?",
+   "items": [
+    {
+     "title": "Пройти опитування",
+     "text": "Дайте відповіді на кілька запитань – і отримайте попередню рекомендацію з урахуванням вашої ситуації.",
+     "href": "/yakyj-variant-implantacii-pidiyde/"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "golovnyi-likar",
+   "eyebrow": "Головний лікар, хірург-імплантолог",
+   "title": "Книш Ігор Ігорович",
+   "paragraphs": [
+    "Спеціалізується на імплантації та естетичній реабілітації посмішки.",
+    "**1000+ імплантацій, 10+ років практики.** Особисто проводить складні хірургічні та естетичні кейси.",
+    "[Записатися на консультацію до головного лікаря](/zapysatysya-na-konsultacziyu-do-golovnogo-likarya-dentalknysh/)"
+   ],
+   "image": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-implantolog-hirurg-lviv-igor-knysh-dentalknysh.jpg",
+    "alt": "Книш Ігор Ігорович – головний лікар, хірург-імплантолог DentalKnysh"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "results",
+   "eyebrow": "Фото до / після",
+   "title": "Результати лікування",
+   "items": [
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/foto-zvit-vidnovlennya-shhelepy-koronky-ta-implanty-v-dentalknysh-2025-12-14-foto-1.jpg",
+     "alt": "Імплантація зубів до і після"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/foto-zvit-povna-implantaciya-zubiv-dvi-shelepy-v-dentalknysh-2025-07-20-foto-3.jpg",
+     "alt": "Результат імплантації зубів"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/01/foto-zvit-implantaciya-zubiv-dentalknysh-2025-01-26-foto-1.jpg",
+     "alt": "Фото до і після імплантації зубів"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/foto-zvit-keramichni-viniry-v-dentalknysh-2025-05-12-foto-3.jpg",
+     "alt": "Керамічні вініри до і після"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/11/foto-zvit-keramichni-viniry-2024-11-01-foto-3.jpg",
+     "alt": "Результат встановлення вінірів"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/05/foto-zvit-keramichni-viniry-dentalknysh-2024-05-17-foto-1.jpg",
+     "alt": "Фото до і після керамічних вінірів"
+    }
+   ]
+  },
+  {
+   "type": "videos",
+   "id": "video-reviews",
+   "eyebrow": "Відгуки пацієнтів",
+   "title": "Відеовідгуки про лікування",
+   "items": [
+    {
+     "url": "https://www.instagram.com/reels/C3k-jT4N-K4/",
+     "title": "Імплантація зубів",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/05/video-vidguk-igor-igorovych-knysh-stomatologiya-dentalknysh-5.webp",
+      "alt": "Відеовідгук пацієнта після імплантації зубів"
+     }
+    },
+    {
+     "url": "https://www.instagram.com/p/DJHLYtqNHz3/",
+     "title": "Відновлення зубів імплантами",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/05/video-vidguk-igor_igorovych-knysh-stomatologiya-dentalknysh-2.webp",
+      "alt": "Відгук пацієнта про імплантацію"
+     }
+    },
+    {
+     "url": "https://youtu.be/fb4vJ7QiB_Y",
+     "title": "Результат імплантації",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/05/video-vidguk-igor-igorovych-knysh-stomatologiya-dentalknysh-6.webp",
+      "alt": "Відеовідгук після встановлення імплантів"
+     }
+    },
+    {
+     "url": "https://youtu.be/6jTcAKVQqrI",
+     "title": "Керамічні вініри",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/05/video-vidguk-igor_igorovych-knysh-stomatologiya-dentalknysh-1.webp",
+      "alt": "Відеовідгук пацієнта після встановлення вінірів"
+     }
+    },
+    {
+     "url": "https://www.youtube.com/shorts/_q_mcKYyDdg",
+     "title": "Вініри на зону посмішки",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/05/video-vidguk-igor-igorovych-knysh-stomatologiya-dentalknysh-4.webp",
+      "alt": "Відгук пацієнта про керамічні вініри"
+     }
+    },
+    {
+     "url": "https://youtu.be/JUYjsc60I14",
+     "title": "Естетична реабілітація",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/05/video-vidguk-igor_igorovych-knysh-stomatologiya-dentalknysh-3.webp",
+      "alt": "Відеовідгук після естетичної реабілітації посмішки"
+     }
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "klinika",
+   "title": "Наша клініка",
+   "intro": "Комфортне перебування в нашій клініці додає пацієнтам впевненості та спокою. Завітайте до нас, переконайтеся самі.",
+   "items": [
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/06/stomatologichna-klinika-dentalknysh-stusa-24-vhid.png",
+     "alt": "Стоматологія DentalKnysh, м. Львів, вул. Стуса, 24",
+     "caption": "Вхід до клініки DentalKnysh"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/reczepcziya.jpg",
+     "alt": "Стоматологія DentalKnysh, м. Львів, вул. Стуса, 24 - рецепція",
+     "caption": "Рецепція"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/hol-stomatologiya-dentalknysh-stusa-24.jpg",
+     "alt": "Хол стоматології DentalKnysh м. Львів, вул. Стуса, 24",
+     "caption": "Диванчик в холі біля входу, де можна зручно одягнути бахіли"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/korydor.jpg",
+     "alt": "Стоматологія DentalKnysh, м. Львів, вул. Стуса, 24 зал очікування",
+     "caption": "Зал для очікування"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/kabinet.jpg",
+     "alt": "Стоматологія DentalKnysh, м. Львів, вул. Стуса, 24 кабінет №3",
+     "caption": "Кабінет DentalKnysh, Львів"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "id": "obladnannya",
+   "title": "Наше обладнання",
+   "intro": "Наша клініка дотримується європейських стандартів якості. Ми робимо все можливе, щоб мінімізувати втрати зубів пацієнтами при лікуванні, тому регулярно впроваджуємо найефективніші матеріали і найновітніше обладнання:",
+   "style": "check",
+   "items": [
+    {
+     "title": "Інтраоральні сканери",
+     "text": "Для зручного сканування відбитків зубів."
+    },
+    {
+     "title": "Комп’ютерний томограф",
+     "text": "КТ, панорамний знімок, рентген – не виходячи з клініки."
+    },
+    {
+     "title": "Стоматологічні мікроскопи",
+     "text": "Для більш точної роботи ендодонтистів при лікуванні зубних каналів."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "obladnannya-foto",
+   "title": "Обладнання клініки",
+   "intro": "Ми слідкуємо за сучасними технологіями та регулярно оновлюємо обладнання для надання послуг на найвищому рівні. Детальніше – на сторінці [Наше обладнання](/nashe-obladnannya/).",
+   "items": [
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/07/intraoralnyj-skaner-v-stomatologiyi.jpg",
+     "alt": "інтраоральний сканер Львів DentalKnysh"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/01/likuvannya-zubiv-pid-mikroskopom-lviv-ciny.jpg",
+     "alt": "лікування зубів під мікроскопом Львів, Стуса, 24 - DentalKnysh"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/12/komp-yuterna-tomografiya-lviv.jpg",
+     "alt": "Панорамний знімок зубів Львів Стуса, 24 - DentalKnysh"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "id": "services",
+   "eyebrow": "Лікування та відновлення зубів у Львові",
+   "title": "Наші послуги",
+   "intro": "Коли ви звертаєтесь у стоматологічну клініку DentalKnysh, ви отримуєте професійну консультацію, а також якісне і комфортне рішення вашої проблеми.",
+   "style": "cards",
+   "items": [
+    {
+     "title": "Діагностика",
+     "text": "Комп’ютерна томографія · Ортопантономограмма · Точковий рентген",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/icon-kt.jpg",
+      "alt": "Комп'ютерна томографія"
+     }
+    },
+    {
+     "title": "Гігієна",
+     "text": "[Професійна чистка зубів](/profesijna-chistka-zubiv/) · [Відбілювання зубів](/bleaching/)",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/gigienichna-chystka-zubiv-lviv-1.jpg",
+      "alt": "Гігієна"
+     }
+    },
+    {
+     "title": "Терапія",
+     "text": "[Лікування ясен](/likuvannya-yasen/) · [Лікування карієсу](/likuvannya-kariyesu/) · [Лікування каналів](/likuvannya-kanaliv/)",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/likuvannya-zubiv-lviv-2.jpg",
+      "alt": "Терапія"
+     }
+    },
+    {
+     "title": "Ортодонтія",
+     "text": "[Брекет-системи](/breketi/) · [Елайнери](/elaineri/)",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/brekety-lviv.jpg",
+      "alt": "Ортодонтія"
+     }
+    },
+    {
+     "title": "Хірургія",
+     "text": "[Імплантація зубів](/implantaciya-zybiv/) · [Видалення зубів](/vidalennya-zubiv/) · [Синус-ліфтинг](/synuslifting/)",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/implantaciya-zubiv-lviv-1.jpg",
+      "alt": "Хірургія"
+     }
+    },
+    {
+     "title": "Естетика",
+     "text": "[Вініри](/viniry/) · [Відбілювання](/bleaching/) · [Виправлення прикусу](/vypravlennya-prykusu/)",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidbiluvannya-zubiv-lviv-1.jpg",
+      "alt": "Естетика"
+     }
+    },
+    {
+     "title": "Ортопедія",
+     "text": "[Вініри](/viniry/) · [Протезування](/protezuvannya/) · [Мікропротезування](/mikroprotezuvannya/)",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/koronki-na-zuby-lviv-1.jpg",
+      "alt": "Ортопедія"
+     }
+    },
+    {
+     "title": "Гнатологія",
+     "text": "[Лікування скронево-нижньощелепних суглобів](/gnatologiya/)",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/likuvannya-suglobiv-gnatologiya-lviv-1.jpg",
+      "alt": "Гнатологія"
+     }
+    },
+    {
+     "title": "Дітям",
+     "text": "[Лікування зубів](/likuvannya-kariyesu/) · [Видалення зубів](/vidalennya-zubiv/) · [Вирівнювання зубів](/vypravlennya-prykusu/)",
+     "image": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/dytyacha-stomatologiya-lviv-1.jpg",
+      "alt": "Дитяча стоматологія"
+     }
+    }
+   ]
+  },
+  {
+   "type": "prices",
+   "id": "ciny",
+   "title": "Ціни на стоматологічні послуги",
+   "intro": "Всю фінансову інформацію, повідомлення про акції та деталізований прайс ми зібрали на окремій сторінці – [Ціни](/cini/). Для ознайомлення – ціни на деякі позиції:",
+   "rows": [
+    {
+     "name": "Імплантація одного зуба під ключ",
+     "price": "від 560 евро"
+    },
+    {
+     "name": "Керамічний вінір з підготовкою зуба",
+     "price": "250 евро"
+    },
+    {
+     "name": "Видалення зуба з анестезією",
+     "price": "від 37 у.о."
+    },
+    {
+     "name": "Лікування каналів з анестезією",
+     "price": "від 73 у.о."
+    }
+   ],
+   "note": "Враховуйте, будь ласка, в загальну вартість ціну консультації."
+  },
+  {
+   "type": "links",
+   "id": "ciny-za-napryamkamy",
+   "title": "Ціни за напрямками",
+   "items": [
+    {
+     "title": "Імплантація зубів, синус-ліфтинг",
+     "href": "/cini/#implant-zuba-cina"
+    },
+    {
+     "title": "Керамічні вініри, протезування",
+     "href": "/cini/#koronky-viniry-protezy-na-zuby-lviv-ciny"
+    },
+    {
+     "title": "Брекети, елайнери",
+     "href": "/cini/#brekety-elaynery-lviv-ciny"
+    },
+    {
+     "title": "Гнатологія – лікування суглобів",
+     "href": "/cini/#gnatolog-lviv-ciny"
+    },
+    {
+     "title": "Дитяча стоматологія",
+     "href": "/cini/#dytyacha-stomatologiya-lviv"
+    },
+    {
+     "title": "Рентген, КТ",
+     "href": "/cini/#panoramnyy-znimok-lviv-cina"
+    },
+    {
+     "title": "Лікування каналів під мікроскопом",
+     "href": "/cini/#likuvannya-zubiv-pid-microskopom-lviv-ciny"
+    },
+    {
+     "title": "Лікування карієсу",
+     "href": "/cini/#stomatologiya-lviv-ciny"
+    },
+    {
+     "title": "Пародонтологія – лікування ясен",
+     "href": "/cini/#price-parodontologiya"
+    },
+    {
+     "title": "Видалення зубів, нарощення кістки",
+     "href": "/cini/#vudalyty-zub-cina"
+    },
+    {
+     "title": "Гігієна",
+     "href": "/cini/#profesiyna-chystka-zubiv-lviv-ciny"
+    },
+    {
+     "title": "Відбілювання",
+     "href": "/cini/#vidbiluvannya-zubiv-lviv-ciny"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "etapy",
+   "title": "Етапи лікування",
+   "items": [
+    {
+     "title": "Консультація",
+     "text": "Первинний огляд лікаря, збір скарг та анамнезу. Визначення проблеми і попередніх варіантів лікування."
+    },
+    {
+     "title": "Діагностика",
+     "text": "Рентген або КТ, прицільні знімки, додаткові обстеження. Отримання повної клінічної картини для точного рішення."
+    },
+    {
+     "title": "План лікування",
+     "text": "Формування індивідуального плану: обсяг робіт, етапи, строки, вартість. Узгодження з пацієнтом."
+    },
+    {
+     "title": "Лікування",
+     "text": "Проведення процедур згідно плану: терапія, хірургія, імплантація або протезування. Контроль якості на кожному етапі."
+    },
+    {
+     "title": "Контроль і підтримка",
+     "text": "Післялікарський огляд, рекомендації по догляду. План профілактичних візитів для збереження результату."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "id": "garantii",
+   "title": "Гарантії та безпека",
+   "style": "check",
+   "items": [
+    {
+     "text": "Стерилізація інструментів за медичними стандартами."
+    },
+    {
+     "text": "Робота за клінічними протоколами."
+    },
+    {
+     "text": "Досвід лікарів і вузька спеціалізація."
+    },
+    {
+     "text": "Сучасне обладнання для точної діагностики та лікування."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "kontakty",
+   "title": "Наші контакти",
+   "paragraphs": [
+    "**Адреса:** м. Львів, вулиця Стуса, 24",
+    "**Графік:** Пн–Пт 9:00–20:00, Сб 10:00–15:00",
+    "**Телефон:** [+38 (063) 67-98-196](tel:+380636798196)",
+    "**Месенджери:** Telegram / Viber / WhatsApp",
+    "[Ми на Google мапі](https://maps.app.goo.gl/GtchuirVQKMP2U4b9)"
+   ],
+   "image": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/dentalknysh-on-the-map.jpg",
+    "alt": "DentalKnysh Львів на мапі"
+   }
+  }
+ ],
+ "faq": [
+  {
+   "q": "Чи боляче лікувати зуби?",
+   "a": "Сучасна стоматологія працює з ефективною анестезією. Більшість процедур проходять безболісно або з мінімальним дискомфортом."
+  },
+  {
+   "q": "Скільки коштує лікування?",
+   "a": "Вартість залежить від діагнозу та обсягу робіт. Точну суму визначає лікар після огляду і діагностики."
+  },
+  {
+   "q": "Скільки часу займає лікування?",
+   "a": "Прості процедури виконуються за 1 візит. Складні (імплантація, ортодонтія) потребують декількох етапів і часу на загоєння."
+  },
+  {
+   "q": "Чи є гарантія на лікування?",
+   "a": "Так, на більшість послуг надається гарантія. Її термін залежить від виду лікування та дотримання рекомендацій лікаря."
+  },
+  {
+   "q": "Чи можна оплатити лікування частинами?",
+   "a": "Доступні варіанти поетапної оплати або розстрочки – деталі уточнюються під час консультації."
+  },
+  {
+   "q": "Які є протипоказання до лікування?",
+   "a": "Обмеження можуть бути при загальних захворюваннях або в період загострень. Лікар враховує стан здоров’я перед початком лікування."
+  },
+  {
+   "q": "Скільки служать пломби, імпланти та вініри?",
+   "a": "Пломби – в середньому 5–10 років, імпланти та вініри – значно довше при правильному догляді та регулярних оглядах."
+  },
+  {
+   "q": "Що робити після лікування?",
+   "a": "Дотримуватись рекомендацій лікаря, проходити профілактичні огляди та професійну гігієну 1–2 рази на рік."
+  },
+  {
+   "q": "Чи потрібно робити діагностику перед лікуванням?",
+   "a": "Так, точна діагностика (огляд, рентген, КТ) дозволяє скласти правильний план лікування і уникнути ускладнень."
+  },
+  {
+   "q": "Як записатися на прийом?",
+   "a": "Запис можливий телефоном або через форму на сайті. Адміністратор підбере зручний час для візиту."
+  }
+ ],
+ "priceRefs": [],
+ "doctors": [
+  "knysh-ii"
+ ],
+ "related": [
+  "/viniry/",
+  "/implantaciya-zybiv/",
+  "/cini/",
+  "/vidguki/",
+  "/pro-nas/",
+  "/nashe-obladnannya/"
+ ],
+ "cta": {
+  "title": "Запишіться на консультацію",
+  "text": "Лікар оцінить ситуацію та запропонує рішення."
+ }
+}

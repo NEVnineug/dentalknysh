@@ -1,0 +1,626 @@
+{
+  "path": "/calkulator-vartosti-implantacii-zubiv-pid-kluch/",
+  "kind": "price",
+  "category": "implant",
+  "original": {
+    "title": "Калькулятор вартості імплантації зубів \"під ключ\" - Cтоматологія Dentalknysh",
+    "description": "Калькулятор вартості імплантаціїї зубів під ключ | Стоматологічна клініка DentalKnysh, м. Львів, вул. Стуса, 24, спробуйте порахувати самі....",
+    "canonical": "https://dentalknysh.com.ua/calkulator-vartosti-implantacii-zubiv-pid-kluch/",
+    "ogImage": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/video-vidguk-implantaciya-zubiv-lviv-dentalknysh-2025-05-02.jpg"
+  },
+  "metaTitle": "Калькулятор вартості імплантації зубів під ключ",
+  "metaDescription": "Калькулятор вартості імплантації зубів під ключ у DentalKnysh, Львів, вул. Стуса, 24: оберіть кількість імплантів, систему та коронку й порахуйте самі.",
+  "breadcrumb": [
+    {
+      "label": "Імплантація зубів",
+      "href": "/implantaciya-zybiv/"
+    }
+  ],
+  "eyebrow": "Імплантація зубів",
+  "h1": "Калькулятор вартості імплантації зубів “під ключ”",
+  "lead": "Знаємо, що важко порахувати самостійно вартість імплантації зубів під ключ, тому зробили для вашої зручності калькулятор.",
+  "facts": [
+    {
+      "value": "17 євро",
+      "label": "консультація імплантолога з планом лікування та кошторисом"
+    },
+    {
+      "value": "3–6 міс",
+      "label": "приживлювання імпланту (остеоінтеграція)"
+    }
+  ],
+  "calculator": {
+    "containerId": "impl-calc",
+    "currency": {
+      "main": "EUR",
+      "mainSymbol": "€",
+      "secondary": "UAH",
+      "secondarySymbol": "грн",
+      "note": "Усі ціни в скрипті — в євро, крім опції «Закриття шахти фотополімером», яка рахується окремо в гривнях і не конвертується/не додається до суми в євро."
+    },
+    "inputs": [
+      {
+        "id": "qty",
+        "type": "select",
+        "label": "Кількість імплантів",
+        "default": "1",
+        "options": [
+          {
+            "value": "1",
+            "label": "1 імплант"
+          },
+          {
+            "value": "2",
+            "label": "2 імпланти"
+          },
+          {
+            "value": "3",
+            "label": "3 імпланти"
+          }
+        ],
+        "hint": {
+          "elementId": "qtyHint",
+          "rules": [
+            {
+              "when": "qty === 1",
+              "text": ""
+            },
+            {
+              "when": "qty === 4",
+              "text": "Для 4+ зазвичай робимо індивідуальний план (All-on-4/6). Краще отримати розрахунок у лікаря.",
+              "reachable": false,
+              "note": "У селекті немає опції 4, тож цей текст ніколи не показується в оригіналі."
+            },
+            {
+              "when": "otherwise (qty 2 або 3)",
+              "text": "Це орієнтир (ціна може відрізнятися після КТ та планування)."
+            }
+          ]
+        }
+      },
+      {
+        "id": "implantSystem",
+        "type": "select",
+        "label": "Система імпланта",
+        "default": "r1",
+        "defaultNote": "Опції генеруються скриптом з масиву systems; жодна не позначена selected, тож за замовчуванням обрана перша (R1). getSelectedSystem() також падає на systems[0], якщо id не знайдено.",
+        "optionLabelTemplate": "${name} — ${stage1}€ + ${stage2}€",
+        "help": "У розрахунок “під ключ” входить: 1-й етап (імплант) + 2-й етап (формувач+абатмент) + коронка.",
+        "options": [
+          {
+            "value": "r1",
+            "name": "R1 (Німеччина/Ізраїль)",
+            "stage1": 250,
+            "stage2": 170,
+            "label": "R1 (Німеччина/Ізраїль) — 250€ + 170€",
+            "promo": false
+          },
+          {
+            "value": "anyone",
+            "name": "Megagen Anyone (Корея)",
+            "stage1": 290,
+            "stage2": 200,
+            "label": "Megagen Anyone (Корея) — 290€ + 200€",
+            "promo": false
+          },
+          {
+            "value": "anyridge",
+            "name": "Megagen Anyridge (Корея)",
+            "stage1": 340,
+            "stage2": 200,
+            "label": "Megagen Anyridge (Корея) — 340€ + 200€",
+            "promo": false
+          },
+          {
+            "value": "strau_ti",
+            "name": "Straumann (титановий імплант)",
+            "stage1": 550,
+            "stage2": 250,
+            "label": "Straumann (титановий імплант) — 550€ + 250€",
+            "promo": false
+          },
+          {
+            "value": "strau_zi",
+            "name": "Straumann (цирконієвий імплант)",
+            "stage1": 950,
+            "stage2": 250,
+            "label": "Straumann (цирконієвий імплант) — 950€ + 250€",
+            "promo": false
+          },
+          {
+            "value": "strau_rox_active_sale",
+            "name": "Акція: Straumann Roxolid SLA active",
+            "stage1": 550,
+            "stage2": 250,
+            "label": "Акція: Straumann Roxolid SLA active — 550€ + 250€",
+            "promo": true
+          },
+          {
+            "value": "strau_rox_sale",
+            "name": "Акція: Straumann Roxolid SLA",
+            "stage1": 500,
+            "stage2": 250,
+            "label": "Акція: Straumann Roxolid SLA — 500€ + 250€",
+            "promo": true
+          },
+          {
+            "value": "neo_helix_sale",
+            "name": "Акція: Neodent Helix GM",
+            "stage1": 280,
+            "stage2": 200,
+            "label": "Акція: Neodent Helix GM — 280€ + 200€",
+            "promo": true
+          },
+          {
+            "value": "neo_acqua",
+            "name": "Neodent Helix GM Acqua (premium)",
+            "stage1": 330,
+            "stage2": 200,
+            "label": "Neodent Helix GM Acqua (premium) — 330€ + 200€",
+            "promo": false
+          },
+          {
+            "value": "neo_zi",
+            "name": "Neodent (цирконієвий імплант)",
+            "stage1": 620,
+            "stage2": 200,
+            "label": "Neodent (цирконієвий імплант) — 620€ + 200€",
+            "promo": false
+          }
+        ]
+      },
+      {
+        "id": "crown",
+        "type": "select",
+        "label": "Коронка",
+        "default": "metal",
+        "options": [
+          {
+            "value": "metal",
+            "label": "Металокерамічна (140 €)",
+            "name": "Металокерамічна",
+            "price": 140
+          },
+          {
+            "value": "zirconia",
+            "label": "Цирконієва (230 €)",
+            "name": "Цирконієва",
+            "price": 230
+          }
+        ]
+      },
+      {
+        "id": "extras",
+        "type": "group",
+        "label": "Додатково (після КТ може знадобитися синус-ліфтинг, кісткова пластика)",
+        "items": [
+          {
+            "id": "sinus",
+            "type": "checkbox",
+            "label": "Синус-ліфтінг (600–700 €) – за потреби (1 сегмент)",
+            "copyName": "Синус-ліфтінг",
+            "min": 600,
+            "max": 700,
+            "currency": "EUR",
+            "perImplant": false
+          },
+          {
+            "id": "bone",
+            "type": "checkbox",
+            "label": "Кісткова пластика (100–300 €) – за потреби (1 сегмент)",
+            "copyName": "Кісткова пластика",
+            "min": 100,
+            "max": 300,
+            "currency": "EUR",
+            "perImplant": false
+          },
+          {
+            "id": "tempImplant",
+            "type": "checkbox",
+            "label": "Тимчасовий імплант (+100 €)",
+            "copyName": "Тимчасовий імплант",
+            "min": 100,
+            "max": 100,
+            "currency": "EUR",
+            "perImplant": true
+          },
+          {
+            "id": "photopolymer",
+            "type": "checkbox",
+            "label": "Закриття шахти фотополімером (600–900 грн) – за 1 імплант",
+            "copyName": "Фотополімер (грн)",
+            "min": 600,
+            "max": 900,
+            "currency": "UAH",
+            "perImplant": true,
+            "separateLine": true
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "systems": [
+        {
+          "id": "r1",
+          "name": "R1 (Німеччина/Ізраїль)",
+          "stage1": 250,
+          "stage2": 170
+        },
+        {
+          "id": "anyone",
+          "name": "Megagen Anyone (Корея)",
+          "stage1": 290,
+          "stage2": 200
+        },
+        {
+          "id": "anyridge",
+          "name": "Megagen Anyridge (Корея)",
+          "stage1": 340,
+          "stage2": 200
+        },
+        {
+          "id": "strau_ti",
+          "name": "Straumann (титановий імплант)",
+          "stage1": 550,
+          "stage2": 250
+        },
+        {
+          "id": "strau_zi",
+          "name": "Straumann (цирконієвий імплант)",
+          "stage1": 950,
+          "stage2": 250
+        },
+        {
+          "id": "strau_rox_active_sale",
+          "name": "Акція: Straumann Roxolid SLA active",
+          "stage1": 550,
+          "stage2": 250
+        },
+        {
+          "id": "strau_rox_sale",
+          "name": "Акція: Straumann Roxolid SLA",
+          "stage1": 500,
+          "stage2": 250
+        },
+        {
+          "id": "neo_helix_sale",
+          "name": "Акція: Neodent Helix GM",
+          "stage1": 280,
+          "stage2": 200
+        },
+        {
+          "id": "neo_acqua",
+          "name": "Neodent Helix GM Acqua (premium)",
+          "stage1": 330,
+          "stage2": 200
+        },
+        {
+          "id": "neo_zi",
+          "name": "Neodent (цирконієвий імплант)",
+          "stage1": 620,
+          "stage2": 200
+        }
+      ],
+      "stageNames": {
+        "stage1": "1-й етап (імплант)",
+        "stage2": "2-й етап (формувач+абатмент)"
+      },
+      "crowns": {
+        "metal": 140,
+        "zirconia": 230
+      },
+      "addOnsEur": [
+        {
+          "id": "sinus",
+          "min": 600,
+          "max": 700,
+          "multiplyByQty": false
+        },
+        {
+          "id": "bone",
+          "min": 100,
+          "max": 300,
+          "multiplyByQty": false
+        },
+        {
+          "id": "tempImplant",
+          "min": 100,
+          "max": 100,
+          "multiplyByQty": true
+        }
+      ],
+      "addOnsUah": [
+        {
+          "id": "photopolymer",
+          "min": 600,
+          "max": 900,
+          "multiplyByQty": true
+        }
+      ],
+      "rounding": "Number.toFixed(0) для min і max",
+      "perImplantBaseEur": [
+        {
+          "system": "r1",
+          "name": "R1 (Німеччина/Ізраїль)",
+          "metal": 560,
+          "zirconia": 650
+        },
+        {
+          "system": "anyone",
+          "name": "Megagen Anyone (Корея)",
+          "metal": 630,
+          "zirconia": 720
+        },
+        {
+          "system": "anyridge",
+          "name": "Megagen Anyridge (Корея)",
+          "metal": 680,
+          "zirconia": 770
+        },
+        {
+          "system": "strau_ti",
+          "name": "Straumann (титановий імплант)",
+          "metal": 940,
+          "zirconia": 1030
+        },
+        {
+          "system": "strau_zi",
+          "name": "Straumann (цирконієвий імплант)",
+          "metal": 1340,
+          "zirconia": 1430
+        },
+        {
+          "system": "strau_rox_active_sale",
+          "name": "Акція: Straumann Roxolid SLA active",
+          "metal": 940,
+          "zirconia": 1030
+        },
+        {
+          "system": "strau_rox_sale",
+          "name": "Акція: Straumann Roxolid SLA",
+          "metal": 890,
+          "zirconia": 980
+        },
+        {
+          "system": "neo_helix_sale",
+          "name": "Акція: Neodent Helix GM",
+          "metal": 620,
+          "zirconia": 710
+        },
+        {
+          "system": "neo_acqua",
+          "name": "Neodent Helix GM Acqua (premium)",
+          "metal": 670,
+          "zirconia": 760
+        },
+        {
+          "system": "neo_zi",
+          "name": "Neodent (цирконієвий імплант)",
+          "metal": 960,
+          "zirconia": 1050
+        }
+      ],
+      "perImplantBaseEurNote": "Обчислено з даних скрипта: stage1 + stage2 + коронка, для 1 імпланта без опцій."
+    },
+    "formula": "baseOne = system.stage1 + system.stage2 + crowns[crown]; base = baseOne × qty; min = max = base; якщо sinus: min += 600, max += 700 (НЕ множиться на qty); якщо bone: min += 100, max += 300 (НЕ множиться на qty); якщо tempImplant: min += 100×qty, max += 100×qty. Результат у € = min === max ? \"{min} €\" : \"{min}–{max} €\" (toFixed(0), en dash). Окремо, якщо photopolymer: umin = 600×qty, umax = 900×qty грн — виводиться окремим рядком і не додається до суми в €. Перерахунок на подію change будь-якого поля та одразу при завантаженні.",
+    "result": {
+      "label": "Орієнтовна вартість",
+      "initialPlaceholder": "—",
+      "totalElementId": "totalEur",
+      "totalTemplateSingle": "{min} €",
+      "totalTemplateRange": "{min}–{max} €",
+      "totalSuffixCss": " *",
+      "totalSuffixNote": "CSS #totalEur::after додає \" *\" (зірочка, що відсилає до дисклеймера).",
+      "uahElementId": "totalUah",
+      "uahTemplate": "Додатково: **{umin}–{umax} грн** (фотополімер)",
+      "uahTemplateNote": "В оригіналі: innerHTML `Додатково: <b>${umin}–${umax} грн</b> (фотополімер)`; порожній рядок, якщо фотополімер не обрано."
+    },
+    "disclaimer": "Остаточна ціна визначається після консультації та КТ. Розрахунок не є публічною офертою.",
+    "actions": [
+      {
+        "type": "link",
+        "text": "Записатися на консультацію",
+        "href": "#implant-consultation",
+        "behavior": "Плавний скрол до форми (#implant-consultation); перед цим оновлює приховане поле implant_calculation текстом розрахунку."
+      },
+      {
+        "type": "button",
+        "id": "copyBtn",
+        "text": "Скопіювати розрахунок",
+        "behavior": "navigator.clipboard.writeText(copyText); після успіху показує повідомлення на 1800 мс.",
+        "successText": "Скопійовано ✅",
+        "successDurationMs": 1800
+      }
+    ],
+    "copyText": {
+      "template": "Розрахунок імплантації (орієнтовно)\nКількість: {qty}\nСистема: {systemName}\nКоронка: {crownName}\nОпції: {extras}\nСума: {totalEur}{uahPart}\n\nОстаточна ціна — після консультації та КТ.",
+      "fields": {
+        "qty": "сире значення селекту: 1, 2 або 3",
+        "systemName": "system.name (без цін)",
+        "crownName": "metal → «Металокерамічна», zirconia → «Цирконієва»",
+        "extras": "назви обраних опцій через \", \" у порядку: Синус-ліфтінг, Кісткова пластика, Тимчасовий імплант, Фотополімер (грн); якщо нічого не обрано — «без додаткових опцій»",
+        "totalEur": "textContent #totalEur (без CSS-зірочки)",
+        "uahPart": "якщо #totalUah не порожній: \" + \" + його textContent, тобто \" + Додатково: 600–900 грн (фотополімер)\" (для qty=1); інакше порожньо"
+      }
+    },
+    "form": {
+      "anchorId": "implant-consultation",
+      "fields": [
+        {
+          "name": "your-name",
+          "type": "text",
+          "label": "Ім’я*",
+          "required": true
+        },
+        {
+          "name": "your-phone",
+          "type": "tel",
+          "label": "Телефон*",
+          "required": true
+        },
+        {
+          "name": "your-email",
+          "type": "email",
+          "label": "E-mail (необов’язково)",
+          "required": false
+        },
+        {
+          "name": "implant_calculation",
+          "type": "hidden",
+          "value": "copyText (див. вище)"
+        },
+        {
+          "name": "acceptance-294",
+          "type": "checkbox",
+          "label": "Погоджуюсь на обробку персональних даних"
+        }
+      ],
+      "submit": "Записатися на консультацію",
+      "hiddenFieldUpdate": "implant_calculation оновлюється на change будь-якого поля калькулятора, при кліку на посилання #implant-consultation та один раз при ініціалізації."
+    },
+    "quirks": [
+      "При ініціалізації updateImplantForm() викликається ДО recalc(), тому до першої зміни/кліку приховане поле містить «Сума: —».",
+      "Підказка для qty === 4 недосяжна (у селекті лише 1–3).",
+      "Синус-ліфтинг і кісткова пластика додаються один раз (1 сегмент) незалежно від кількості імплантів; тимчасовий імплант і фотополімер множаться на кількість.",
+      "Додатково на сторінці є загальний скрипт плавного скролу для всіх посилань a[href^=\"#\"] (якщо ціль існує)."
+    ]
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "id": "etapy",
+      "title": "Етапи імплантації",
+      "titleNote": "Заголовка в оригіналі немає — блок із чотирьох колонок без заголовка.",
+      "items": [
+        {
+          "title": "Консультація та КТ",
+          "meta": "30-60 хв",
+          "text": "Огляд лікаря, 3D-КТ та план лікування. Ви одразу розумієте обсяг робіт, строки та вартість."
+        },
+        {
+          "title": "Встановлення імпланту",
+          "meta": "30-60 хв",
+          "text": "Малоінвазивна процедура під місцевою анестезією. Без болю, швидке відновлення."
+        },
+        {
+          "title": "Приготування (остеоінтеграція)",
+          "meta": "3–6 міс",
+          "text": "Природний етап загоєння – приживлювання імпланту. За потреби – тимчасова коронка для естетики."
+        },
+        {
+          "title": "Фіксація постійної коронки",
+          "meta": "30-60 хв",
+          "text": "Фіксація постійної коронки. Повністю відновлена функція та естетика зуба."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "konsultaciya-i-ciny",
+      "title": "Консультація та ціни",
+      "titleNote": "Заголовка в оригіналі немає.",
+      "paragraphs": [
+        "Консультація імплантолога + стерильний набір + оптрагейт + робота в 4 руки + складання плану лікування та кошторису в стоматологічній клініці DentalKnysh коштує 17 євро. Записатися на консультацію можна у [формі нижче.](#form-ua-1)",
+        "Актуальні ціни в гривнях на імпланти, абатменти, коронки зазначено на сторінці Прайс Стоматологічної клініки DentalKnysh у розділі **[Імплантація зубів](/cini/#implant-zuba-cina)**.",
+        "Якщо у вас імплантація на 4 або більше зубів, прорахунок йде індивідуально на прийомі у лікаря. Однак для загального ознайомлення у нас на сайті є стаття з прорахунками All-on-4 та All-on-6 з двома варіантами імплантів та двома варіантами коронок **[“Вартість повного комплекту імплантації зубів All-on-6”](/implantaciya-zybiv/all-on-6-vartist-povnogo-komplektu-implantacii-zubiv/)**"
+      ],
+      "note": "В оригіналі посилання «формі нижче» веде на #form-ua-1, якого немає на цій сторінці; форма запису тут має id implant-consultation."
+    },
+    {
+      "type": "text",
+      "id": "rezultaty",
+      "title": "Результати встановлення зубних імплантів нашими спеціалістами",
+      "paragraphs": [
+        "Ми збираємо фото результатів імплантації зубів. Якщо пацієнт погоджується на публікацію, викладаємо фото звіти на окремій сторінці. Дивіться результати встановлення зубних імплантів на сторінці [Імплантація зубів Фото Звіти](/implantaciya-zybiv/implantaciya-zubiv-do-pislya/)"
+      ]
+    },
+    {
+      "type": "videos",
+      "id": "vidguky",
+      "title": "Відгуки про імплантацію в DentalKnysh",
+      "items": [
+        {
+          "url": "https://www.instagram.com/p/DJHLYtqNHz3/?hl=ru",
+          "title": "Відео відгук про імплантацію в DentalKnysh",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/video-vidguk-implantaciya-zubiv-lviv-dentalknysh-2025-05-02.jpg",
+            "alt": "Відео відгук про імплантацію в DentalKnysh"
+          }
+        },
+        {
+          "url": "https://www.instagram.com/p/C9kTB7ut-U5/",
+          "title": "Відгук про імплантацію в Стоматології DentalKnysh",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/07/video-vidguk-implantacziya-v-dentalknysh-2024-07-23.jpg",
+            "alt": "Відгук про імплантацію в Стоматології DentalKnysh"
+          }
+        },
+        {
+          "url": "https://www.instagram.com/p/C7ZRVf_NoyX/",
+          "title": "Відео відгук Імплантація зубів в DentalKnysh",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/05/video-vidguk-implantaciya-zubiv-dentalknysh-pani-z-polshi-2024-05-26-inst.jpg",
+            "alt": "Відео відгук Імплантація зубів в DentalKnysh"
+          }
+        }
+      ],
+      "note": "Більше відгуків про імплантацію зубів на сторінці **[Відгуки DentalKnysh](/vidguki/)** або на нашій сторінці в Instagram"
+    },
+    {
+      "type": "text",
+      "id": "hirurgy",
+      "title": "Наші хірурги",
+      "paragraphs": [
+        "Ігор Ігорович Книш",
+        "Ігор Віталійович Книш",
+        "Любомир Віталійович Борусевич",
+        "Більше інформації про лікарів на окремій сторінці **[Лікарі DentalKnysh](/likari-stomatologiyi-dentalknysh-lviv/)**"
+      ],
+      "images": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-implantolog-hirurg-lviv-igor-knysh-dentalknysh.jpg",
+          "alt": "Ігор Ігорович Книш"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-hirurg-implantolog-ortoped-lviv-knysh-igor-vitalijovych-dentalknysh.jpg",
+          "alt": "Ігор Віталійович Книш"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-hirurg-lviv-lyubomyr-borusevych-dentalknysh.jpg",
+          "alt": "Любомир Віталійович Борусевич"
+        }
+      ],
+      "note": "У джерелі alt зображень порожній; alt тут — підписи з-під фото. Краще рендерити через doctors."
+    }
+  ],
+  "priceRefs": [
+    "price-implants-ua",
+    "vudalyty-zub-cina"
+  ],
+  "doctors": [
+    "knysh-ii",
+    "knysh-iv",
+    "borusevych"
+  ],
+  "related": [
+    "/implantaciya-zybiv/",
+    "/implantaciya-zybiv/all-on-6-vartist-povnogo-komplektu-implantacii-zubiv/",
+    "/implantaciya-zybiv/implantaciya-zubiv-do-pislya/",
+    "/synuslifting/",
+    "/naroshuvannya-kistky-cina/",
+    "/yakyj-variant-implantacii-pidiyde/"
+  ],
+  "cta": {
+    "title": "Записатися на консультацію",
+    "text": "Остаточна ціна визначається після консультації та КТ."
+  },
+  "externalScripts": {
+    "calculatorLogic": "inline (див. calc_script.js); зовнішніх файлів із логікою калькулятора немає",
+    "pageDependencies": [
+      "https://dentalknysh.com.ua/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "https://dentalknysh.com.ua/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+      "https://dentalknysh.com.ua/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+      "https://dentalknysh.com.ua/wp-content/plugins/cf7-redirection/js/wpcf7-redirect-script.js"
+    ]
+  }
+}

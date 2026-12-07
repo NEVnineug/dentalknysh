@@ -1,0 +1,312 @@
+{
+ "name": "DentalKnysh",
+ "legalName": "Стоматологічна клініка DentalKnysh",
+ "tagline": "Імплантація та естетична стоматологія з використанням мікроскопа та цифрових технологій",
+ "familyOwned": {
+  "text": "DentalKnysh – сімейна стоматологія з 1989 року",
+  "image": {
+   "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/02/family-owned-knysh-deantistry.webp",
+   "alt": "Family Owned Dentistry"
+  },
+  "source": "footer"
+ },
+ "foundedYear": 1989,
+ "foundedText": "Працюємо з 1989 року",
+ "logo": {
+  "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/logo-210x50-1.png",
+  "alt": "Стоматологія DentalKnysh"
+ },
+ "phones": [
+  {
+   "display": "+38 (063) 67 98 196",
+   "href": "tel:+380636798196",
+   "e164": "+380636798196",
+   "messengers": [
+    "Viber",
+    "Telegram",
+    "WhatsApp"
+   ]
+  }
+ ],
+ "messengers": [
+  {
+   "name": "Viber",
+   "href": "viber://chat?number=%2B380636798196"
+  },
+  {
+   "name": "Telegram",
+   "href": "https://t.me/%2B380636798196"
+  },
+  {
+   "name": "WhatsApp",
+   "href": "https://wa.me/380636798196"
+  }
+ ],
+ "messengersSource": "Посилання з промо-сторінок (/profesiyna-hihiena-lviv-akcziyi/, /vidbiluvannya-zubiv-lviv-akcii/); на /kontakty/ і головній лише текст «Viber / Telegram / WhatsApp».",
+ "emails": [
+  {
+   "email": "dentalknysh@gmail.com",
+   "purpose": "Для запису на прийом, консультації, до лікарів",
+   "primary": true
+  },
+  {
+   "email": "info@dentalknysh.com.ua",
+   "purpose": "Щодо співпраці, пропозицій"
+  },
+  {
+   "email": "admin@dentalknysh.com.ua",
+   "purpose": "Помилки на сайті"
+  }
+ ],
+ "address": {
+  "street": "вул. Василя Стуса, 24",
+  "streetShort": "вул. Стуса, 24",
+  "city": "Львів",
+  "country": "UA",
+  "full": "м. Львів, вул. Василя Стуса, 24",
+  "landmark": "червоно-білий будинок; поруч із Новим Львовом, на шляху між центральною частиною міста та Сиховом",
+  "transport": "Трамваї №4 та №8 (вулицею Стуса); трамваї №8 обладнані майданчиками для крісел колісних",
+  "parking": "Паркувальне місце для пацієнтів – потрібно попередньо забронювати через адміністратора під час запису",
+  "accessibility": "Вхід без порогів на першому поверсі; біля входу рецепція та два кабінети для пацієнтів на кріслах колісних"
+ },
+ "map": {
+  "url": "https://maps.app.goo.gl/GtchuirVQKMP2U4b9",
+  "reviewsUrl": "https://maps.app.goo.gl/cMPHv6FtUeVNgujT9",
+  "image": {
+   "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/dentalknysh-on-the-map.jpg",
+   "alt": "DentalKnysh Львів на мапі"
+  },
+  "embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2574.3193767418443!2d24.041437176423752!3d49.81766227147823!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ae7f9adbfec35%3A0xfe70c6ccf946ad95!2z0KHRgtC-0LzQsNGC0L7Qu9C-0LPRltGPIERlbnRhbEtueXNo!5e0!3m2!1sru!2sua!4v1789909626253!5m2!1sru!2sua",
+  "geo": {
+   "lat": 49.81766227147823,
+   "lng": 24.041437176423752
+  }
+ },
+ "schedule": {
+  "weekdays": "09:00–20:00",
+  "saturday": "9:00–15:00",
+  "sunday": "вихідний",
+  "display": [
+   [
+    "Пн–Пт",
+    "09:00–20:00"
+   ],
+   [
+    "Субота",
+    "9:00–15:00"
+   ],
+   [
+    "Неділя",
+    "вихідний"
+   ]
+  ],
+  "blackout": "Ми працюємо навіть в BLACKOUT, у нас є генератор",
+  "conflicts": [
+   {
+    "value": "Субота 9:00–15:00",
+    "where": [
+     "футер усіх сторінок",
+     "/kontakty/ (видимий текст)"
+    ]
+   },
+   {
+    "value": "Сб 10:00–15:00",
+    "where": [
+     "головна – блок «Наші контакти»",
+     "JSON-LD (openingHoursSpecification) на головній, /kontakty/, /viniry/"
+    ]
+   },
+   {
+    "value": "пн-пт 9:00-19:00, сб 10:00-15:00",
+    "where": [
+     "/dytyachiy-ortodont-lviv/",
+     "/dytyachiy-stomatolog-lviv/",
+     "/endodontyche-likuvannya-lviv/",
+     "/ortodont-lviv-dentalknysh-sheluhina-valeriya/"
+    ]
+   }
+  ],
+  "note": "Обрано значення з футера та сторінки «Контакти» (Сб 9:00–15:00); потребує підтвердження клінікою."
+ },
+ "license": "Ліцензія Міністерства охорони здоров’я України: Серія АД №064304 від 09.08.2012",
+ "licenseShort": "Ліцензія МОЗ України: Серія АД №064304 від 09.08.2012",
+ "rating": {
+  "text": "Працюємо з 1989 року • 4,8★ Google • 400+ відгуків",
+  "value": "4.8",
+  "reviewCountText": "400+ відгуків",
+  "reviewCountSchema": "405",
+  "source": "головна: текст над формою запису; JSON-LD aggregateRating 4.8 / 405"
+ },
+ "recommendations": "82% пацієнтів приходять до нас за рекомендаціями",
+ "badges": [
+  {
+   "name": "UMA",
+   "text": "клініка DentalKnysh входить до ТОП-5 стоматологій міста за версією UMA",
+   "image": {
+    "src": "https://ukrmedicalaward.com/wp-content/uploads/uma-badges/2026/lviv-stomat/lviv-stomat-2026-top5-dentalknysh-300.png",
+    "alt": "DentalKnysh — топ-5 стоматологій Львова 2026 за версією UMA"
+   },
+   "href": "https://ukrmedicalaward.com/reitynh-stomatolohii/lviv/#c-sl-dentalknysh"
+  }
+ ],
+ "payment": {
+  "footer": "Приймаємо оплату через: Visa • Mastercard • LiqPay",
+  "methods": [
+   "Visa",
+   "Mastercard",
+   "LiqPay"
+  ],
+  "detail": [
+   "готівкою",
+   "банківською карткою",
+   "онлайн через платіжну систему LiqPay"
+  ],
+  "installments": "Доступні варіанти поетапної оплати або розстрочки – деталі уточнюються під час консультації",
+  "image": {
+   "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/mastercard-visa.webp",
+   "alt": "Visa, Mastercard"
+  }
+ },
+ "social": [
+  {
+   "name": "Facebook",
+   "href": "https://www.facebook.com/DentalKnysh"
+  },
+  {
+   "name": "Instagram",
+   "href": "https://www.instagram.com/dentalknysh/"
+  },
+  {
+   "name": "TikTok",
+   "href": "https://www.tiktok.com/@dentalknysh"
+  },
+  {
+   "name": "YouTube",
+   "href": "https://www.youtube.com/channel/UC-Lk5SslZtuizlGBCIt4fgA"
+  },
+  {
+   "name": "Twitter",
+   "href": "https://twitter.com/DentalKnysh"
+  }
+ ],
+ "external": {
+  "academy": "https://academy.dentalknysh.com.ua",
+  "store": "https://store.dentalknysh.com.ua"
+ },
+ "legal": [
+  {
+   "label": "Публічний договір-оферта",
+   "href": "/publichnij-dogovir-oferta-2/"
+  },
+  {
+   "label": "Політика конфіденційності",
+   "href": "/privacy/"
+  },
+  {
+   "label": "Оплата, надання послуг та повернення",
+   "href": "/oplata-y-povernennya/"
+  }
+ ],
+ "copyright": "© Стоматологічна клініка DentalKnysh. Всі права захищено. Копіювання матеріалів сайту лише з письмового дозволу адміністрації",
+ "bookingForm": {
+  "title": "Отримати консультацію або записатися на прийом",
+  "trustLine": "Працюємо з 1989 року • 4,8★ Google • 400+ відгуків",
+  "text": "Адміністратор зв’яжеться з вами у робочий час та відповість на ваші запитання"
+ },
+ "footerServices": [
+  [
+   "Імплантація зубів",
+   "/implantaciya-zybiv/"
+  ],
+  [
+   "Керамічні вініри",
+   "/viniry/"
+  ],
+  [
+   "Брекети",
+   "/breketi/"
+  ],
+  [
+   "Елайнери",
+   "/elaineri/"
+  ],
+  [
+   "Гнатологія",
+   "/gnatologiya/"
+  ],
+  [
+   "Дитяча стоматологія",
+   "/dytyachiy-stomatolog-lviv/"
+  ],
+  [
+   "Діагностика, Рентген, КТ",
+   "/panoramnyy-znimok-zubiv-lviv/"
+  ],
+  [
+   "Лікування зубів під мікроскопом",
+   "/likuvannya-zubiv-pid-mikroscopom-lviv/"
+  ],
+  [
+   "Лікування карієсу",
+   "/likuvannya-kariyesu/"
+  ],
+  [
+   "Лікування ясен",
+   "/likuvannya-yasen/"
+  ],
+  [
+   "Лікування каналів",
+   "/likuvannya-kanaliv/"
+  ],
+  [
+   "Видалення зубів",
+   "/vidalennya-zubiv/"
+  ],
+  [
+   "Синус-ліфтинг",
+   "/synuslifting/"
+  ],
+  [
+   "Нарощення кістки",
+   "/naroshuvannya-kistky-cina/"
+  ],
+  [
+   "Протезування",
+   "/protezuvannya/"
+  ],
+  [
+   "Гігієна",
+   "/profesijna-gigiyena/"
+  ],
+  [
+   "Відбілювання",
+   "/bleaching/"
+  ]
+ ],
+ "footerInfo": [
+  [
+   "Калькулятор імплантацій",
+   "/calkulator-vartosti-implantacii-zubiv-pid-kluch/"
+  ],
+  [
+   "Лікарі DentalKnysh",
+   "/likari-stomatologiyi-dentalknysh-lviv/"
+  ],
+  [
+   "Відгуки",
+   "/vidguki/"
+  ],
+  [
+   "Ціни",
+   "/cini/"
+  ],
+  [
+   "Блог",
+   "/blog/"
+  ],
+  [
+   "FAQ",
+   "/zapytannya-ta-vidpovidi-po-stomatologii/"
+  ]
+ ]
+}

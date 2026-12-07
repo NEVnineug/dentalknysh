@@ -1,0 +1,1133 @@
+{
+  "path": "/yakyj-variant-implantacii-pidiyde/",
+  "kind": "info",
+  "category": "implant",
+  "original": {
+    "title": "Який варіант імплантації вам підійде Онлайн-тест | DentalKnysh",
+    "description": "Дізнайтеся, який варіант імплантації вам підійде. Пройдіть короткий онлайн-тест і дізнайтеся, які методи варто обговорити з лікарем.",
+    "canonical": "https://dentalknysh.com.ua/yakyj-variant-implantacii-pidiyde/",
+    "ogImage": "https://dentalknysh.com.ua/wp-content/uploads/2026/09/test-ykii-variant-implantacii-vam-pidiyde.jpg"
+  },
+  "metaTitle": "Який варіант імплантації вам підійде? Онлайн-тест",
+  "metaDescription": "Дізнайтеся, який варіант імплантації вам підійде. Пройдіть короткий онлайн-тест DentalKnysh і дізнайтеся, які методи варто обговорити з лікарем у Львові.",
+  "breadcrumb": [
+    {
+      "label": "Імплантація зубів",
+      "href": "/implantaciya-zybiv/"
+    }
+  ],
+  "breadcrumbNote": "На сторінці-джерелі хлібних крихт немає; батьківський розділ додано за темою.",
+  "eyebrow": "Онлайн-тест",
+  "h1": "Який варіант імплантації вам підійде?",
+  "lead": "Дайте відповідь на кілька запитань – і дізнайтеся, які варіанти варто обговорити з лікарем.",
+  "quiz": {
+    "containerId": "dkImplantQuiz",
+    "startQuestion": "q1",
+    "logicType": "branching",
+    "logic": "Без балів (scores). Кожна відповідь має або `next` (id наступного питання), або `result` (id результату). Клік на відповідь: answers[questionId] = answer.value; якщо є result → показати результат; інакше якщо є next → показати питання next. Історія питань зберігається в стеку history; «← Назад» показується, якщо history.length > 1: знімає поточне питання зі стеку, видаляє його відповідь і показує попереднє (без повторного додавання в історію). Для результатів fullByJaw / dentureByJaw / optionsByJaw текст будується динамічно з answers.allJaw: upper → «на верхній щелепі», lower → «на нижній щелепі», both → «на обох щелепах», інше → ''. Невідомий id результату → results.combined. «Пройти ще раз» скидає answers і history та показує q1 (trust-смуга, вже вставлена в trust-slot, лишається).",
+    "progress": {
+      "description": "Прогрес-бар = question.progress (%), на результаті = 100. Текст ліворуч: 100 → «Готово», 15 → «Початок», інакше → «Прогрес». Праворуч: «{percent}%».",
+      "labels": {
+        "start": "Початок",
+        "inProgress": "Прогрес",
+        "done": "Готово"
+      },
+      "initialHtmlLabel": "Початок"
+    },
+    "jawText": {
+      "upper": "на верхній щелепі",
+      "lower": "на нижній щелепі",
+      "both": "на обох щелепах",
+      "default": ""
+    },
+    "ui": {
+      "answerArrow": "›",
+      "back": "← Назад",
+      "resultLabel": "Ваш результат",
+      "consultationNote": "Остаточний план лікування лікар визначить на консультації після огляду та діагностики.",
+      "consultationNoteBold": true,
+      "cta": "Записатися на консультацію з імплантації",
+      "restart": "Пройти ще раз",
+      "trustBarOnResult": {
+        "intro": "DentalKnysh — це",
+        "items": [
+          "1000+ імплантацій",
+          "10+ років досвіду",
+          "4,8 ★ Google"
+        ],
+        "note": "Вставляється в .dk-quiz__trust-slot (над прогрес-баром) лише при показі результату."
+      }
+    },
+    "disclaimer": "Результат має інформаційний характер і не замінює консультацію лікаря.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Скільки зубів потрібно відновити?",
+        "progress": 15,
+        "answers": [
+          {
+            "text": "Один зуб",
+            "value": "single",
+            "icon": "1",
+            "next": "singleRemoved"
+          },
+          {
+            "text": "Кілька зубів",
+            "value": "multiple",
+            "icon": "2+",
+            "next": "multipleLocation"
+          },
+          {
+            "text": "Більшість зубів",
+            "value": "majority",
+            "icon": "◒",
+            "next": "majoritySituation"
+          },
+          {
+            "text": "Усі зуби на одній або обох щелепах",
+            "value": "all",
+            "icon": "⌣",
+            "next": "allJaw"
+          },
+          {
+            "text": "Я вже користуюся знімним протезом",
+            "value": "denture",
+            "icon": "≋",
+            "next": "dentureProblem"
+          },
+          {
+            "text": "Ситуація комбінована",
+            "value": "combined",
+            "icon": "✦",
+            "next": "combinedSituation"
+          }
+        ]
+      },
+      {
+        "id": "singleRemoved",
+        "question": "Зуб уже видалений?",
+        "progress": 55,
+        "answers": [
+          {
+            "text": "Так",
+            "value": "yes",
+            "result": "single"
+          },
+          {
+            "text": "Ні, зуб ще є",
+            "value": "no",
+            "result": "singlePresent"
+          }
+        ]
+      },
+      {
+        "id": "multipleLocation",
+        "question": "Як розташовані зуби, які потрібно відновити?",
+        "progress": 45,
+        "answers": [
+          {
+            "text": "Кілька зубів поруч",
+            "value": "together",
+            "next": "multipleCondition"
+          },
+          {
+            "text": "У різних ділянках",
+            "value": "separate",
+            "next": "multipleCondition"
+          },
+          {
+            "text": "І поруч, і в різних ділянках",
+            "value": "mixed",
+            "next": "multipleCondition"
+          }
+        ]
+      },
+      {
+        "id": "multipleCondition",
+        "question": "В якому стані решта власних зубів?",
+        "progress": 75,
+        "answers": [
+          {
+            "text": "Переважно здорові або їх можна зберегти",
+            "value": "healthy",
+            "result": "multiplePreserve"
+          },
+          {
+            "text": "Є багато проблемних зубів, але частину хотілося б зберегти",
+            "value": "someSave",
+            "result": "combined"
+          },
+          {
+            "text": "Більшість зубів сильно зруйновані або рухливі",
+            "value": "poor",
+            "next": "preference"
+          }
+        ]
+      },
+      {
+        "id": "majoritySituation",
+        "question": "Яка ситуація зараз?",
+        "progress": 45,
+        "answers": [
+          {
+            "text": "Частина зубів уже відсутня",
+            "value": "missing",
+            "next": "majorityCondition"
+          },
+          {
+            "text": "Більшість зубів ще є, але потребують лікування",
+            "value": "problematic",
+            "result": "evaluateOwn"
+          },
+          {
+            "text": "Користуюся знімним протезом",
+            "value": "denture",
+            "next": "preference"
+          },
+          {
+            "text": "Ситуація складніша або комбінована",
+            "value": "combined",
+            "result": "combined"
+          }
+        ]
+      },
+      {
+        "id": "majorityCondition",
+        "question": "В якому стані зуби, які ще залишилися?",
+        "progress": 70,
+        "answers": [
+          {
+            "text": "Переважно здорові або їх можна зберегти",
+            "value": "healthy",
+            "result": "preserveOwn"
+          },
+          {
+            "text": "Є багато проблемних зубів, але частину хотілося б зберегти",
+            "value": "someSave",
+            "result": "combined"
+          },
+          {
+            "text": "Більшість зубів сильно зруйновані або рухливі",
+            "value": "poor",
+            "next": "preference"
+          }
+        ]
+      },
+      {
+        "id": "allJaw",
+        "question": "На якій щелепі потрібно відновити зуби?",
+        "progress": 50,
+        "answers": [
+          {
+            "text": "На верхній",
+            "value": "upper",
+            "next": "fullPreference"
+          },
+          {
+            "text": "На нижній",
+            "value": "lower",
+            "next": "fullPreference"
+          },
+          {
+            "text": "На обох",
+            "value": "both",
+            "next": "fullPreference"
+          }
+        ]
+      },
+      {
+        "id": "fullPreference",
+        "question": "Який результат для вас бажаний?",
+        "progress": 80,
+        "answers": [
+          {
+            "text": "Незнімні зуби — максимально схожі на власні",
+            "value": "fixed",
+            "result": "fullByJaw"
+          },
+          {
+            "text": "Надійно зафіксований протез, який можна знімати для догляду",
+            "value": "removable",
+            "result": "dentureByJaw"
+          },
+          {
+            "text": "Головне — відновити можливість нормально жувати",
+            "value": "chewing",
+            "result": "optionsByJaw"
+          },
+          {
+            "text": "Хочу розглянути різні варіанти та порівняти їх",
+            "value": "compare",
+            "result": "optionsByJaw"
+          }
+        ]
+      },
+      {
+        "id": "dentureProblem",
+        "question": "Що найбільше не влаштовує у протезі?",
+        "progress": 45,
+        "answers": [
+          {
+            "text": "Погано тримається",
+            "value": "unstable",
+            "next": "preference"
+          },
+          {
+            "text": "Незручно жувати",
+            "value": "chewing",
+            "next": "preference"
+          },
+          {
+            "text": "Дискомфорт або натирання",
+            "value": "discomfort",
+            "next": "preference"
+          },
+          {
+            "text": "Хочу незнімні зуби",
+            "value": "fixed",
+            "result": "fullFromDenture"
+          },
+          {
+            "text": "Інша ситуація",
+            "value": "other",
+            "next": "preference"
+          }
+        ]
+      },
+      {
+        "id": "combinedSituation",
+        "question": "Яка ситуація найбільше схожа на вашу?",
+        "progress": 55,
+        "answers": [
+          {
+            "text": "Частина зубів відсутня, частина потребує лікування",
+            "value": "mixed",
+            "result": "combined"
+          },
+          {
+            "text": "Є кілька різних проблем у різних ділянках",
+            "value": "different",
+            "result": "combined"
+          },
+          {
+            "text": "Важко виділити одну основну проблему",
+            "value": "complex",
+            "result": "combined"
+          }
+        ]
+      },
+      {
+        "id": "preference",
+        "question": "Який результат для вас бажаний?",
+        "progress": 85,
+        "answers": [
+          {
+            "text": "Незнімні зуби — максимально схожі на власні",
+            "value": "fixed",
+            "result": "full"
+          },
+          {
+            "text": "Надійно зафіксований протез, який можна знімати для догляду",
+            "value": "removable",
+            "result": "denture"
+          },
+          {
+            "text": "Головне — відновити можливість нормально жувати",
+            "value": "chewing",
+            "result": "options"
+          },
+          {
+            "text": "Хочу розглянути різні варіанти та порівняти їх",
+            "value": "compare",
+            "result": "options"
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "single",
+        "title": "Для вашої ситуації варто розглянути імплантацію одного зуба",
+        "paragraphs": [
+          "Імплант встановлюється на місці втраченого зуба та слугує опорою для коронки. Такий варіант дозволяє відновити зуб без обточування сусідніх здорових зубів.",
+          "Якщо зуб відсутній понад 6 місяців, об’єм кісткової тканини міг зменшитися. Перед імплантацією лікар оцінює КТ і визначає, чи потрібне додаткове відновлення кістки."
+        ]
+      },
+      {
+        "id": "singlePresent",
+        "title": "Спочатку варто оцінити, чи можна зберегти власний зуб",
+        "paragraphs": [
+          "Ви зазначили, що зуб ще не видалений. Перед плануванням імплантації важливо оцінити стан зуба та прогноз його збереження.",
+          "Якщо зуб можна надійно відновити, лікар розгляне варіанти його збереження. Якщо прогноз несприятливий, одним із варіантів відновлення після видалення може бути імплант із коронкою."
+        ]
+      },
+      {
+        "id": "multiplePreserve",
+        "title": "Для вашої ситуації можна розглянути відновлення відсутніх зубів на імплантах",
+        "paragraphs": [
+          "Якщо решту власних зубів можна зберегти, імпланти можуть використовуватися саме для відновлення відсутніх зубів.",
+          "Залежно від їх кількості та розташування це можуть бути окремі імпланти або конструкція з опорою на кілька імплантів.",
+          "Якщо зуби відсутні понад 6 місяців, об’єм кісткової тканини міг зменшитися. Перед імплантацією лікар оцінює КТ і визначає, чи потрібне додаткове відновлення кістки."
+        ]
+      },
+      {
+        "id": "preserveOwn",
+        "title": "Можна розглянути відновлення відсутніх зубів зі збереженням власних",
+        "paragraphs": [
+          "Якщо частину власних зубів можна зберегти, не обов’язково замінювати весь зубний ряд.",
+          "Імпланти можуть використовуватися для відновлення відсутніх зубів, а придатні до збереження власні зуби залишаються.",
+          "Якщо зуби відсутні понад 6 місяців, перед імплантацією важливо оцінити об’єм кісткової тканини за КТ."
+        ]
+      },
+      {
+        "id": "evaluateOwn",
+        "title": "Спочатку варто оцінити, які власні зуби можна надійно зберегти",
+        "paragraphs": [
+          "Якщо більшість зубів ще є, але потребують лікування, спочатку важливо визначити прогноз кожного зуба.",
+          "Після діагностики лікар зможе визначити, які зуби доцільно лікувати та зберігати, а які ділянки потребують іншого способу відновлення.",
+          "План лікування може поєднувати збереження власних зубів із відновленням відсутніх зубів."
+        ]
+      },
+      {
+        "id": "fullFromDenture",
+        "title": "Можна розглянути незнімне відновлення зубів на імплантах",
+        "paragraphs": [
+          "Якщо ви користуєтеся знімним протезом, але хочете перейти до незнімних зубів, одним із можливих напрямків є комплексне відновлення з опорою на імпланти.",
+          "Можливість такого лікування та тип конструкції визначають після оцінки клінічної ситуації."
+        ]
+      },
+      {
+        "id": "full",
+        "title": "Варто розглянути комплексне відновлення зубів на імплантах",
+        "paragraphs": [
+          "Якщо більшість зубів відсутні або мають несприятливий прогноз, одним із можливих варіантів може бути комплексне відновлення зубного ряду на імплантах.",
+          "Залежно від клінічної ситуації лікар може розглядати All-on-4, All-on-6 або інший варіант протезування на імплантах."
+        ]
+      },
+      {
+        "id": "denture",
+        "title": "Можна розглянути протез із фіксацією на імплантах",
+        "paragraphs": [
+          "Імпланти можуть використовуватися для більш надійної фіксації протеза та покращення його стабільності під час жування.",
+          "Конструкція залишається знімною для догляду, але фіксується значно стабільніше, ніж звичайний знімний протез."
+        ]
+      },
+      {
+        "id": "options",
+        "title": "Для вашої ситуації варто порівняти декілька варіантів відновлення",
+        "paragraphs": [
+          "Залежно від стану власних зубів, кісткової тканини та бажаного типу конструкції можливі різні способи відновлення.",
+          "На консультації можна порівняти варіанти та визначити, який із них відповідає вашій клінічній ситуації."
+        ]
+      },
+      {
+        "id": "combined",
+        "title": "У вашій ситуації можливі декілька варіантів відновлення зубів",
+        "paragraphs": [
+          "Якщо частину власних зубів можна зберегти, лікування може поєднувати їх збереження з відновленням відсутніх зубів за допомогою імплантів або конструкцій з опорою на них.",
+          "Які саме зуби доцільно зберегти та який варіант відновлення підійде, можна визначити після діагностики."
+        ]
+      },
+      {
+        "id": "fullByJaw",
+        "dynamic": true,
+        "titleTemplate": "Можна розглянути незнімне відновлення зубів {jawText} на імплантах",
+        "paragraphTemplates": [
+          "Якщо зуби відсутні {jawText}, одним із можливих напрямків є незнімне відновлення зубного ряду з опорою на імпланти.",
+          "Залежно від клінічної ситуації лікар може розглядати All-on-4, All-on-6 або інший варіант протезування на імплантах."
+        ],
+        "rendered": {
+          "upper": {
+            "title": "Можна розглянути незнімне відновлення зубів на верхній щелепі на імплантах",
+            "paragraphs": [
+              "Якщо зуби відсутні на верхній щелепі, одним із можливих напрямків є незнімне відновлення зубного ряду з опорою на імпланти.",
+              "Залежно від клінічної ситуації лікар може розглядати All-on-4, All-on-6 або інший варіант протезування на імплантах."
+            ]
+          },
+          "lower": {
+            "title": "Можна розглянути незнімне відновлення зубів на нижній щелепі на імплантах",
+            "paragraphs": [
+              "Якщо зуби відсутні на нижній щелепі, одним із можливих напрямків є незнімне відновлення зубного ряду з опорою на імпланти.",
+              "Залежно від клінічної ситуації лікар може розглядати All-on-4, All-on-6 або інший варіант протезування на імплантах."
+            ]
+          },
+          "both": {
+            "title": "Можна розглянути незнімне відновлення зубів на обох щелепах на імплантах",
+            "paragraphs": [
+              "Якщо зуби відсутні на обох щелепах, одним із можливих напрямків є незнімне відновлення зубного ряду з опорою на імпланти.",
+              "Залежно від клінічної ситуації лікар може розглядати All-on-4, All-on-6 або інший варіант протезування на імплантах."
+            ]
+          }
+        }
+      },
+      {
+        "id": "dentureByJaw",
+        "dynamic": true,
+        "titleTemplate": "Можна розглянути протез із фіксацією на імплантах {jawText}",
+        "paragraphTemplates": [
+          "Якщо потрібне відновлення зубів {jawText}, імпланти можуть використовуватися для надійної фіксації знімної конструкції.",
+          "Тип конструкції та необхідну кількість імплантів лікар визначає після огляду та діагностики."
+        ],
+        "rendered": {
+          "upper": {
+            "title": "Можна розглянути протез із фіксацією на імплантах на верхній щелепі",
+            "paragraphs": [
+              "Якщо потрібне відновлення зубів на верхній щелепі, імпланти можуть використовуватися для надійної фіксації знімної конструкції.",
+              "Тип конструкції та необхідну кількість імплантів лікар визначає після огляду та діагностики."
+            ]
+          },
+          "lower": {
+            "title": "Можна розглянути протез із фіксацією на імплантах на нижній щелепі",
+            "paragraphs": [
+              "Якщо потрібне відновлення зубів на нижній щелепі, імпланти можуть використовуватися для надійної фіксації знімної конструкції.",
+              "Тип конструкції та необхідну кількість імплантів лікар визначає після огляду та діагностики."
+            ]
+          },
+          "both": {
+            "title": "Можна розглянути протез із фіксацією на імплантах на обох щелепах",
+            "paragraphs": [
+              "Якщо потрібне відновлення зубів на обох щелепах, імпланти можуть використовуватися для надійної фіксації знімної конструкції.",
+              "Тип конструкції та необхідну кількість імплантів лікар визначає після огляду та діагностики."
+            ]
+          }
+        }
+      },
+      {
+        "id": "optionsByJaw",
+        "dynamic": true,
+        "titleTemplate": "Для відновлення зубів {jawText} варто порівняти декілька варіантів",
+        "paragraphTemplates": [
+          "Можливі незнімні та умовно-знімні або знімні конструкції з опорою на імпланти.",
+          "Оптимальний варіант залежить від стану кісткової тканини, клінічної ситуації та ваших побажань щодо майбутньої конструкції."
+        ],
+        "rendered": {
+          "upper": {
+            "title": "Для відновлення зубів на верхній щелепі варто порівняти декілька варіантів",
+            "paragraphs": [
+              "Можливі незнімні та умовно-знімні або знімні конструкції з опорою на імпланти.",
+              "Оптимальний варіант залежить від стану кісткової тканини, клінічної ситуації та ваших побажань щодо майбутньої конструкції."
+            ]
+          },
+          "lower": {
+            "title": "Для відновлення зубів на нижній щелепі варто порівняти декілька варіантів",
+            "paragraphs": [
+              "Можливі незнімні та умовно-знімні або знімні конструкції з опорою на імпланти.",
+              "Оптимальний варіант залежить від стану кісткової тканини, клінічної ситуації та ваших побажань щодо майбутньої конструкції."
+            ]
+          },
+          "both": {
+            "title": "Для відновлення зубів на обох щелепах варто порівняти декілька варіантів",
+            "paragraphs": [
+              "Можливі незнімні та умовно-знімні або знімні конструкції з опорою на імпланти.",
+              "Оптимальний варіант залежить від стану кісткової тканини, клінічної ситуації та ваших побажань щодо майбутньої конструкції."
+            ]
+          }
+        }
+      }
+    ],
+    "resultsNote": "У джерелі в результатах немає окремих полів «рекомендований варіант» чи посилань — лише title і текст. Згадані методи: All-on-4, All-on-6 (у full, fullByJaw).",
+    "fallbackResult": "combined",
+    "allPaths": [
+      {
+        "answers": [
+          "q1=single",
+          "singleRemoved=yes"
+        ],
+        "result": "single"
+      },
+      {
+        "answers": [
+          "q1=single",
+          "singleRemoved=no"
+        ],
+        "result": "singlePresent"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=together",
+          "multipleCondition=healthy"
+        ],
+        "result": "multiplePreserve"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=together",
+          "multipleCondition=someSave"
+        ],
+        "result": "combined"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=together",
+          "multipleCondition=poor",
+          "preference=fixed"
+        ],
+        "result": "full"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=together",
+          "multipleCondition=poor",
+          "preference=removable"
+        ],
+        "result": "denture"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=together",
+          "multipleCondition=poor",
+          "preference=chewing"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=together",
+          "multipleCondition=poor",
+          "preference=compare"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=separate",
+          "multipleCondition=healthy"
+        ],
+        "result": "multiplePreserve"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=separate",
+          "multipleCondition=someSave"
+        ],
+        "result": "combined"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=separate",
+          "multipleCondition=poor",
+          "preference=fixed"
+        ],
+        "result": "full"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=separate",
+          "multipleCondition=poor",
+          "preference=removable"
+        ],
+        "result": "denture"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=separate",
+          "multipleCondition=poor",
+          "preference=chewing"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=separate",
+          "multipleCondition=poor",
+          "preference=compare"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=mixed",
+          "multipleCondition=healthy"
+        ],
+        "result": "multiplePreserve"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=mixed",
+          "multipleCondition=someSave"
+        ],
+        "result": "combined"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=mixed",
+          "multipleCondition=poor",
+          "preference=fixed"
+        ],
+        "result": "full"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=mixed",
+          "multipleCondition=poor",
+          "preference=removable"
+        ],
+        "result": "denture"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=mixed",
+          "multipleCondition=poor",
+          "preference=chewing"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=multiple",
+          "multipleLocation=mixed",
+          "multipleCondition=poor",
+          "preference=compare"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=missing",
+          "majorityCondition=healthy"
+        ],
+        "result": "preserveOwn"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=missing",
+          "majorityCondition=someSave"
+        ],
+        "result": "combined"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=missing",
+          "majorityCondition=poor",
+          "preference=fixed"
+        ],
+        "result": "full"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=missing",
+          "majorityCondition=poor",
+          "preference=removable"
+        ],
+        "result": "denture"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=missing",
+          "majorityCondition=poor",
+          "preference=chewing"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=missing",
+          "majorityCondition=poor",
+          "preference=compare"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=problematic"
+        ],
+        "result": "evaluateOwn"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=denture",
+          "preference=fixed"
+        ],
+        "result": "full"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=denture",
+          "preference=removable"
+        ],
+        "result": "denture"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=denture",
+          "preference=chewing"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=denture",
+          "preference=compare"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=majority",
+          "majoritySituation=combined"
+        ],
+        "result": "combined"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=upper",
+          "fullPreference=fixed"
+        ],
+        "result": "fullByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=upper",
+          "fullPreference=removable"
+        ],
+        "result": "dentureByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=upper",
+          "fullPreference=chewing"
+        ],
+        "result": "optionsByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=upper",
+          "fullPreference=compare"
+        ],
+        "result": "optionsByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=lower",
+          "fullPreference=fixed"
+        ],
+        "result": "fullByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=lower",
+          "fullPreference=removable"
+        ],
+        "result": "dentureByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=lower",
+          "fullPreference=chewing"
+        ],
+        "result": "optionsByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=lower",
+          "fullPreference=compare"
+        ],
+        "result": "optionsByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=both",
+          "fullPreference=fixed"
+        ],
+        "result": "fullByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=both",
+          "fullPreference=removable"
+        ],
+        "result": "dentureByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=both",
+          "fullPreference=chewing"
+        ],
+        "result": "optionsByJaw"
+      },
+      {
+        "answers": [
+          "q1=all",
+          "allJaw=both",
+          "fullPreference=compare"
+        ],
+        "result": "optionsByJaw"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=unstable",
+          "preference=fixed"
+        ],
+        "result": "full"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=unstable",
+          "preference=removable"
+        ],
+        "result": "denture"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=unstable",
+          "preference=chewing"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=unstable",
+          "preference=compare"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=chewing",
+          "preference=fixed"
+        ],
+        "result": "full"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=chewing",
+          "preference=removable"
+        ],
+        "result": "denture"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=chewing",
+          "preference=chewing"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=chewing",
+          "preference=compare"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=discomfort",
+          "preference=fixed"
+        ],
+        "result": "full"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=discomfort",
+          "preference=removable"
+        ],
+        "result": "denture"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=discomfort",
+          "preference=chewing"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=discomfort",
+          "preference=compare"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=fixed"
+        ],
+        "result": "fullFromDenture"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=other",
+          "preference=fixed"
+        ],
+        "result": "full"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=other",
+          "preference=removable"
+        ],
+        "result": "denture"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=other",
+          "preference=chewing"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=denture",
+          "dentureProblem=other",
+          "preference=compare"
+        ],
+        "result": "options"
+      },
+      {
+        "answers": [
+          "q1=combined",
+          "combinedSituation=mixed"
+        ],
+        "result": "combined"
+      },
+      {
+        "answers": [
+          "q1=combined",
+          "combinedSituation=different"
+        ],
+        "result": "combined"
+      },
+      {
+        "answers": [
+          "q1=combined",
+          "combinedSituation=complex"
+        ],
+        "result": "combined"
+      }
+    ],
+    "allPathsNote": "Обчислено обходом дерева з даних скрипта (усі можливі послідовності відповідей → результат).",
+    "resultReachCount": {
+      "single": 1,
+      "singlePresent": 1,
+      "multiplePreserve": 3,
+      "combined": 8,
+      "full": 9,
+      "denture": 9,
+      "options": 18,
+      "preserveOwn": 1,
+      "evaluateOwn": 1,
+      "fullByJaw": 3,
+      "dentureByJaw": 3,
+      "optionsByJaw": 6,
+      "fullFromDenture": 1
+    },
+    "ctaBehavior": "Клік по CTA: показує приховану форму .dk-quiz-form-wrap (display:block), заповнює приховані поля quiz_result = result.title, quiz_path = тексти обраних відповідей по history через \" → \", quiz_answers = JSON.stringify(answers) (напр. {\"q1\":\"all\",\"allJaw\":\"upper\",\"fullPreference\":\"fixed\"}), і плавно скролить до форми.",
+    "form": {
+      "initiallyHidden": true,
+      "fields": [
+        {
+          "name": "your-name",
+          "type": "text",
+          "label": "Ваше ім’я",
+          "required": true
+        },
+        {
+          "name": "your-phone",
+          "type": "tel",
+          "label": "Номер телефону",
+          "required": true
+        },
+        {
+          "name": "quiz_result",
+          "type": "hidden"
+        },
+        {
+          "name": "quiz_path",
+          "type": "hidden"
+        },
+        {
+          "name": "quiz_answers",
+          "type": "hidden"
+        }
+      ],
+      "submit": "Надіслати заявку на консультацію"
+    }
+  },
+  "homePromo": {
+    "source": "home.html — промо-картка .dk-quiz-promo (сам квіз на головній не вбудований, лише посилання)",
+    "badge": "ІНТЕРАКТИВНИЙ ТЕСТ · 1 ХВ",
+    "title": "Який варіант імплантації вам підійде?",
+    "text": "Дайте відповіді на кілька запитань – і отримайте попередню рекомендацію з урахуванням вашої ситуації.",
+    "button": {
+      "text": "Пройти тест →",
+      "href": "/yakyj-variant-implantacii-pidiyde/"
+    }
+  },
+  "sections": [],
+  "sectionsNote": "На сторінці-джерелі, крім H1, вступу, квізу та форми, немає інших page-specific текстових блоків.",
+  "related": [
+    "/implantaciya-zybiv/",
+    "/calkulator-vartosti-implantacii-zubiv-pid-kluch/",
+    "/implantaciya-zybiv/all-on-6-vartist-povnogo-komplektu-implantacii-zubiv/"
+  ],
+  "doctors": [],
+  "priceRefs": [
+    "price-implants-ua"
+  ],
+  "cta": {
+    "title": "Записатися на консультацію з імплантації",
+    "text": "Остаточний план лікування лікар визначить на консультації після огляду та діагностики."
+  },
+  "externalScripts": {
+    "quizLogic": "inline (див. quiz_script.js); зовнішніх файлів із логікою квізу немає",
+    "pageDependencies": [
+      "https://dentalknysh.com.ua/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+      "https://dentalknysh.com.ua/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+      "https://dentalknysh.com.ua/wp-content/plugins/cf7-redirection/js/wpcf7-redirect-script.js"
+    ]
+  }
+}

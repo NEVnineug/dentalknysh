@@ -1,0 +1,67 @@
+{
+  "path": "/zapysatysya-na-konsultacziyu-do-golovnogo-likarya-dentalknysh/",
+  "kind": "doctor",
+  "doctorId": "knysh-ii",
+  "category": "clinic",
+  "metaTitle": "Запис на консультацію до головного лікаря DentalKnysh",
+  "metaDescription": "Запис на консультацію до головного лікаря DentalKnysh Ігоря Ігоровича Книша: хірург, ортопед, імплантолог. Вартість консультації — як у всіх спеціалістів.",
+  "breadcrumb": [
+    {
+      "label": "Лікарі",
+      "href": "/likari-stomatologiyi-dentalknysh-lviv/"
+    }
+  ],
+  "eyebrow": "Головний лікар DentalKnysh",
+  "h1": "Записатися на консультацію до головного лікаря DentalKnysh",
+  "lead": "Ігор Ігорович Книш — стоматолог-хірург, ортопед та імплантолог найвищої кваліфікації. Понад 10 років досвіду в лікуванні, збереженні та відновленні зубів.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/golovnyj-likar-stomatologichnoyi-kliniky-dentalknysh-igor-igorovych-knysh.jpg",
+    "alt": "Головний лікар стоматологічної клініки DentalKnysh Ігор Ігорович Книш"
+  },
+  "facts": [
+    {
+      "value": "10+ років",
+      "label": "досвіду"
+    }
+  ],
+  "toc": false,
+  "sections": [
+    {
+      "type": "list",
+      "id": "specializaciya",
+      "title": "Спеціалізація",
+      "style": "check",
+      "intro": "Щотижня Ігор Ігорович проводить хірургічні операції та імплантації.",
+      "items": [
+        {
+          "text": "Встановлення керамічних вінірів"
+        },
+        {
+          "text": "Імплантація зубів"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "vartist",
+      "title": "Вартість консультації",
+      "tone": "info",
+      "text": "Вартість консультації Головного лікаря така сама, як і у всіх спеціалістів нашої клініки. Детальна інформація — у [прайсі стоматологічних послуг DentalKnysh](/cini/)."
+    }
+  ],
+  "faq": [],
+  "priceRefs": [],
+  "doctors": [
+    "knysh-ii"
+  ],
+  "related": [
+    "/igor-igorovych-knysh/",
+    "/viniry/",
+    "/implantaciya-zybiv/",
+    "/cini/"
+  ],
+  "cta": {
+    "title": "Форма для запису на консультацію до Головного лікаря",
+    "text": "Заповніть форму та натисніть «Надіслати» — адміністратор зв’яжеться з вами, щоб узгодити зручну дату й час консультації з Головним лікарем."
+  }
+}

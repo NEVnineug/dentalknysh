@@ -1,0 +1,265 @@
+{
+  "path": "/stomatolog-hirurg-lviv-vidguky/",
+  "kind": "doctor",
+  "doctorId": "knysh-ii",
+  "category": "surgery",
+  "metaTitle": "Стоматолог хірург Львів: відгуки — Ігор Книш",
+  "metaDescription": "Стоматолог-хірург у Львові Ігор Ігорович Книш: понад 1000 імплантацій, видалення вісімок, синус-ліфтинг. Освіта, сертифікати, відео-відгуки, фото-звіти.",
+  "breadcrumb": [
+    {
+      "label": "Хірургічна стоматологія",
+      "href": "/xirurgiya/"
+    }
+  ],
+  "eyebrow": "Хірургічна стоматологія",
+  "h1": "Лікар стоматолог хірург у Львові: відгуки",
+  "lead": "DentalKnysh спеціалізується на хірургії: синус-ліфтингу, видаленні та імплантації зубів. Наші хірурги роблять по декілька операцій на тиждень, тому мають великий досвід.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-implantolog-hirurg-lviv-igor-knysh-dentalknysh.jpg",
+    "alt": "Стоматолог-хірург, імплантолог Ігор Ігорович Книш, Львів"
+  },
+  "facts": [
+    {
+      "value": "1000+",
+      "label": "імплантацій провів Ігор Ігорович"
+    },
+    {
+      "value": "500+",
+      "label": "видалених вісімок, зокрема атипових"
+    },
+    {
+      "value": "10+ років",
+      "label": "хірургічного досвіду"
+    }
+  ],
+  "toc": true,
+  "sections": [
+    {
+      "type": "text",
+      "id": "pro-likarya",
+      "title": "Знайомтеся: Ігор Ігорович Книш",
+      "paragraphs": [
+        "Головний лікар стоматології DentalKnysh, стоматолог-хірург-ортопед, імплантолог з досвідом понад 10 років. Кожного тижня проводить операції.",
+        "Клініка DentalKnysh спеціалізується на хірургії: підняття гайморової пазухи ([синус-ліфтинг](/synuslifting/)), [видалення](/vidalennya-zubiv/) та [імплантація зубів](/implantaciya-zybiv/implantaciya-zubiv-do-pislya/). У нас є багато фотоматеріалів з хірургії, а також відео-відгуки пацієнтів, які лікувалися в клініці."
+      ]
+    },
+    {
+      "type": "quote",
+      "id": "slovo-likarya",
+      "text": "Видалення вісімок, у тому числі атипових, я перестав рахувати п’ять років тому, коли їх було вже понад 500. Імплантацій провів уже більше 1000. Навіть якщо у вас алергія на анестетики — підберемо такий, з яким можна буде провести операцію. Якщо маєте страх перед операціями, для цього теж є рішення. Приходьте на консультацію: запропонуємо 2–3 плани лікування, і ви самі оберете, який для вас кращий.",
+      "author": "Ігор Ігорович Книш"
+    },
+    {
+      "type": "text",
+      "id": "osvita",
+      "title": "Освіта",
+      "paragraphs": [
+        "Ігор Ігорович Книш навчався у Львові в ЛНМУ ім. Данила Галицького на стоматологічному факультеті.",
+        "Окрім щоденного розвитку практичних навичок під час операцій з видалення зубів, імплантації, кісткової пластики та синус-ліфтингу протягом останніх 10 років, Ігор Ігорович постійно вдосконалюється: регулярно проходить курси підвищення кваліфікації в Україні та за кордоном, а також у суміжних напрямах."
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "sertyfikaty",
+      "title": "Сертифікати",
+      "intro": "Більше сертифікатів Ігоря Ігоровича можна побачити у нас в клініці.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-knysh-igor-igorovych-11.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-knysh-igor-igorovych-15.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 4"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/06/sertyfikat-igor-igorovych-knysh-2025-06-30.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 7"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-knysh-igor-igorovych-12.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-knysh-igor-igorovych-16.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 5"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-knysh-igor-igorovych-14.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 3"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/06/sertyfikat-igor-igorovych-knysh-2025-06-29.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 6"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "dodatkove-navchannya",
+      "title": "Додаткове навчання",
+      "intro": "Ігор Ігорович постійно розвиває свої навички в стоматологічній хірургії та імплантології: регулярно відвідує стоматологічні форуми, вебінари, навчається у всесвітньо відомих спеціалістів.",
+      "items": [
+        {
+          "title": "White Summer Forum у Львові",
+          "meta": "2026",
+          "text": "Участь у форумі разом з лікарями DentalKnysh Любомиром Борусевичем та Богданою Дорош (04.07.2026). Сертифікат про навчання в Algirdas Puisys — всесвітньо відомого лектора з Литви, провідного стоматолога-пародонтолога та імплантолога, доктора медичних наук (05.07.2026)."
+        },
+        {
+          "title": "White Summer Forum у Львові",
+          "meta": "2025",
+          "text": "Навчання у Паоло Касентіні (Paolo Casentini) на форумі у Львові."
+        },
+        {
+          "title": "Маріус Штайгман (Marius Steigmann)",
+          "text": "Дводенний теоретично-практичний курс «Моделювання м’яких тканин під час кісткової аугментації». Маріус Штайгман — всесвітньо відомий хірург-стоматолог з Німеччини, профіль — хірургія м’яких тканин та кісткова аугментація. Професор в Університеті Мічигану, Бостонському університеті та Університеті Пенсільванії, почесний професор університету «Карол Давіла» в Бухаресті. В Україні проводить навчання для стоматологів спільно з компанією Up&Do."
+        },
+        {
+          "title": "Пауло Мало (Paulo Maló)",
+          "text": "Навчання у видатного португальського стоматолога-хірурга, творця методики імплантації All-on-4. Пауло Мало здобув освіту в Лісабонському університеті; у 1995 році розпочав співпрацю зі шведською компанією Nobel Biocare, і саме в рамках цього партнерства народилася методика All-on-4 — прорив у відновленні повної зубної дуги у пацієнтів з повною або майже повною відсутністю зубів."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "navchannya-foto",
+      "title": "Навчання: фото та сертифікати",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/07/ihor-knysh-lubomyr-brusevych-ta-bohdana-dorosh-na-white-summer-forum-2026-07-05.webp",
+          "alt": "Ігор Ігорович Книш (праворуч), Любомир Борусевич (ліворуч), Богдана Дорош (в центрі), лікарі DentalKnysh на White Summer Forum, 2026-07-04",
+          "caption": "Ігор Ігорович Книш (праворуч), Любомир Борусевич (ліворуч), Богдана Дорош (в центрі), на White Summer Forum, 2026-07-04"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/07/sertyficat-knysh-ihor-ihorovych-2026-07-05-algirdas-puisys.webp",
+          "alt": "Сертифікат Ігоря Ігоровича Книша, хірурга та головного лікаря DentalKnysh про навчання в Algirdas Puisys, провідного стоматолога-пародонтолога та імплантолога, доктора медичних наук, 2026-07-05",
+          "caption": "Сертифікат Ігоря Ігоровича Книша про навчання в Algirdas Puisys, провідного стоматолога-пародонтолога та імплантолога, доктора медичних наук 2026-07-05"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/07/ihor-ihorovych-knysh-nanavchanni-v-algirdas-puisys-2026-07-05.webp",
+          "alt": "Algirdas Puisys - всесвітньо відомий лектор з Литви (ліворуч) та Ігор Ігорович Книш (праворуч), головний лікар DentalKnysh",
+          "caption": "Algirdas Puisys – всесвітньо відомий лектор з Литви (ліворуч) та Ігор Ігорович Книш (праворуч)"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/ihor-igorovych-knysh-na-white-summer-forum.jpg",
+          "alt": "Хірург DentalKnysh Ігор Ігорович Книш на White Summer Forum",
+          "caption": "Ігор Ігорович Книш, хірург DentalKnysh на White Summer Forum"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/na-navchanni-v-paolo-casentini.jpg",
+          "alt": "Паоло Касентіні (Paolo Casentini) на форумі у Львові",
+          "caption": "Паоло Касентіні на форумі у Львові"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/paolo-casentini-vystup-na-white-summer-forum.jpg",
+          "alt": "Виступ Паоло Касентіні (Paolo Casentini) на White Summer Forum",
+          "caption": "Виступ Паоло Касентіні на White Summer Forum"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/06/sertyfikat-igorya-igorovycha-knysha-vid-vsesvitno-vidomogo-likarya-z-nimechchyny-mariusa-shtajgmana.jpg",
+          "alt": "Сертифікат Ігоря Ігоровича Книша з навчання в Маріуса Штайгмана",
+          "caption": "Сертифікат Ігоря Ігоровича Книша з навчання в Маріуса Штайгмана"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/06/igor-igorovych-knysh-na-navchanni-u-mariusa-shtajgmana-2025-06-30.jpg",
+          "alt": "Маріус Штайгман (ліворуч) та Ігор Книш (праворуч)",
+          "caption": "Маріус Штайгман (ліворуч) та Ігор Книш (праворуч)"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/photo_2025-05-05-22.07.18.jpeg",
+          "alt": "Paulo Malo (ліворуч) і Ігор Книш (посередині)",
+          "caption": "Paulo Malo (ліворуч) і Ігор Книш (посередині)"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/sertyfikat-pro-navchannya-v-paulo-malo-igor-igorovych-knysh-dentalknysh.jpg",
+          "alt": "",
+          "caption": "Сертифікат Ігоря Ігоровича Книша після навчання в Paulo Malo"
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "id": "vidguky",
+      "title": "Стоматолог хірург Львів – Ігор Ігорович Книш – відгуки",
+      "intro": "Ми просимо пацієнтів, які пройшли видалення або імплантацію, дати не тільки відгук, а й згоду на його публікацію. Завдяки цьому ви можете подивитися відео-відгуки та прийняти зважене рішення.",
+      "items": [
+        {
+          "url": "https://www.instagram.com/p/C9kTB7ut-U5/",
+          "title": "Відео-відгук пацієнта",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/07/video-vidguk-implantacziya-v-dentalknysh-2024-07-23.jpg",
+            "alt": "Стоматолог Імплантолог Львів відео відгук 1"
+          }
+        },
+        {
+          "url": "https://youtu.be/JUYjsc60I14?si=sihwnzC6v7EFDCdM",
+          "title": "Відео-відгук пацієнта",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/11/vidguk-dentalknysh-2024-11-20.jpg",
+            "alt": "Стоматолог Імплантолог Львів відео відгуки 2"
+          }
+        },
+        {
+          "url": "https://www.instagram.com/p/C7ZRVf_NoyX/",
+          "title": "Відео-відгук пацієнта",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/05/video-vidguk-implantaciya-zubiv-dentalknysh-pani-z-polshi-2024-05-26-inst.jpg",
+            "alt": "Стоматолог Імплантолог Львів відео відгук 3"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/rRvlGXxNhBw?feature=share",
+          "title": "Відео-відгук пацієнта",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguk-vydalennya-visimky-video.jpg",
+            "alt": "стоматолог хирург львів відео відгук 2"
+          }
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "foto-zvity",
+      "title": "Фото-звіти",
+      "intro": "Більше фото результатів роботи Ігоря Ігоровича — на сторінці [Відгуки](/vidguky/) або в нашому Instagram.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguk-vydalennya-visimky-foto-2.jpg",
+          "alt": "стоматолог хирург львів відгук 3"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/01/vidguk-dentalknysh-2024-01-18-ishuk-oksana.jpg",
+          "alt": "стоматолог хирург львів відгуки 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/10/implantaciya-zubiv-lviv-fotpzvit-2024-10-06-foto-1.jpg",
+          "alt": "Фото звіт імплантації зубів 2025, 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/09/2023-09-05-skan-kt-12-implantiv-dentalknysh.jpg",
+          "alt": "Фото звіт імплантації зубів 2025, 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/12/implantaciya-zubiv-dentalknysh-vidguky-foto.jpg",
+          "alt": "Фото звіт імплантації зубів 2025, 3"
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "priceRefs": [
+    "vudalyty-zub-cina",
+    "price-implants-ua"
+  ],
+  "doctors": [
+    "knysh-ii"
+  ],
+  "related": [
+    "/xirurgiya/",
+    "/vidalennya-zubiv/",
+    "/synuslifting/",
+    "/implantaciya-zybiv/implantaciya-zubiv-do-pislya/",
+    "/vidguki/",
+    "/igor-igorovych-knysh/"
+  ]
+}

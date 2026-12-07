@@ -1,0 +1,622 @@
+{
+  "path": "/implantaciya-zybiv/",
+  "kind": "service",
+  "category": "implant",
+  "metaTitle": "Імплантація зубів у Львові | DentalKnysh",
+  "metaDescription": "Імплантація зубів у DentalKnysh, Львів: системи R1, Straumann, Neodent, MegaGen. Етапи й терміни, протипоказання, вартість. Знижка 10% військовим і пенсіонерам.",
+  "breadcrumb": [
+    {
+      "label": "Послуги",
+      "href": "/vsi-poslugi/"
+    }
+  ],
+  "eyebrow": "Імплантологія",
+  "h1": "Імплантація зубів",
+  "lead": "Сучасний спосіб відновити втрачені зуби з приживлюваністю до 97–99% за даними American Academy of Implant Dentistry (AAID). Сама процедура триває 30–60 хвилин, а весь шлях від консультації до постійної коронки — в середньому 3–6 місяців.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/02/implantaciya-zubiv-v-dentalknysh-lviv-ukraina-1024x690.webp",
+    "alt": "Імплантація зубів у DentalKnysh"
+  },
+  "facts": [
+    {
+      "value": "30–60 хв",
+      "label": "триває встановлення імпланта"
+    },
+    {
+      "value": "3–6 міс",
+      "label": "від консультації до постійної коронки"
+    },
+    {
+      "value": "99,8%",
+      "label": "успішних імплантацій"
+    },
+    {
+      "value": "з 1989",
+      "label": "року лікуємо"
+    }
+  ],
+  "toc": true,
+  "sections": [
+    {
+      "type": "text",
+      "id": "opys",
+      "title": "Що таке імплантація зубів",
+      "paragraphs": [
+        "Імплант — це титановий штифт, який вживлюють у кістку щелепи замість кореня втраченого зуба. Останніми роками, крім титанових, з’явилися й [цирконієві імпланти](/czyrkoniyevyj-implant-czina-lviv/). На імплант фіксують коронку, яка відновлює видиму частину зуба.",
+        "Сьогодні це найдосконаліший метод відновлення відсутніх зубів: функціональність зуба відновлюється повністю, а сусідні зуби не зачіпаються.",
+        "Ми працюємо з імплантами, що добре себе зарекомендували: R1 (Німеччина / Ізраїль), ImplantSwiss (Швейцарія), Alfa Dent (Німеччина) і Straumann (Швейцарія, преміум-клас). На етапі протезування використовуємо високоякісні коронки з металокераміки, кераміки та цирконію."
+      ],
+      "image": {
+        "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/implantaciya-zubiv-lviv-1.jpg",
+        "alt": "Імплант зуба"
+      }
+    },
+    {
+      "type": "brands",
+      "id": "vydy",
+      "title": "Види зубних імплантів",
+      "intro": "Імпланти, які ми радимо та використовуємо в роботі.",
+      "items": [
+        {
+          "name": "R1",
+          "origin": "Німеччина / Ізраїль",
+          "image": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/implant-r1.jpg",
+            "alt": "R1 — виробник зубних імплантів, Німеччина/Ізраїль"
+          }
+        },
+        {
+          "name": "Straumann",
+          "origin": "Швейцарія",
+          "image": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/implant-straumann.jpg",
+            "alt": "Straumann — виробник зубних імплантів, Швейцарія"
+          }
+        },
+        {
+          "name": "NeoDent",
+          "origin": "Straumann Group, Швейцарія",
+          "image": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/02/neodent-straumann-group.webp",
+            "alt": "Neodent — Straumann Group, виробник зубних імплантів, Швейцарія"
+          }
+        },
+        {
+          "name": "MegaGen",
+          "origin": "Корея",
+          "image": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/implant-megagen.jpg",
+            "alt": "MegaGen — виробник зубних імплантів, Корея"
+          }
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "etapy",
+      "title": "Етапи і тривалість",
+      "intro": "Кількість, послідовність і тривалість процедур у кожному випадку індивідуальні.",
+      "items": [
+        {
+          "title": "Консультація та 3D-КТ",
+          "text": "Без 3D-знімка лікар не може точно визначити план лікування і передбачити вартість імплантації.",
+          "meta": "30–60 хв"
+        },
+        {
+          "title": "Встановлення імпланта",
+          "text": "Під місцевою анестезією в кістку щелепи встановлюють імплант із титанового сплаву. Залежно від кількості імплантів і складності робіт цей етап може тривати до трьох годин.",
+          "meta": "30–60 хв"
+        },
+        {
+          "title": "Остеоінтеграція",
+          "text": "Імплант зростається з кістковою тканиною. Терміни приживлення в кожної людини різні.",
+          "meta": "2–4 місяці"
+        },
+        {
+          "title": "Формувач ясен",
+          "text": "Після приживлення імпланта встановлюють формувач ясен (близько 30 хвилин), а через тиждень-півтора — абатмент.",
+          "meta": "7–14 днів"
+        },
+        {
+          "title": "Постійна коронка",
+          "text": "На абатмент фіксують металокерамічну або цирконієву коронку — зазвичай у той самий день, коли встановлюють абатмент.",
+          "meta": "фінальний етап"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "etapy-ilyustraciyi",
+      "title": "Етапи імплантації в ілюстраціях",
+      "intro": "Чому так довго чекати перед встановленням абатмента? Процес приживлення імпланта — остеоінтеграція, тобто зрощення імпланта з кістковою тканиною — займає від 2 до 5 місяців.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/1.jpeg",
+          "alt": "Етапи імплантації: консультація та 3D-КТ, встановлення імпланта, остеоінтеграція, формувач ясен, абатмент і коронка, закриття шахти фотополімером",
+          "caption": "Від консультації та 3D-КТ до коронки на абатменті"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/7.jpeg",
+          "alt": "1-й хірургічний етап імплантації зубів",
+          "caption": "1-й хірургічний етап — встановлення імпланта"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/2.jpeg",
+          "alt": "2-й хірургічний етап імплантації зубів",
+          "caption": "2-й хірургічний етап — формувач ясен і абатмент"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/6.jpeg",
+          "alt": "3-й ортопедичний етап імплантації зубів",
+          "caption": "3-й ортопедичний етап — коронка"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/09/etapy-implantacziyi-zubiv-dentalknysh-1024x537.jpg",
+          "alt": "Звичайна імплантація зубів: етапи з термінами (інфографіка)",
+          "caption": "Етапи і процеси встановлення зубних імплантів"
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "id": "video",
+      "title": "Відео про імплантацію зубів",
+      "items": [
+        {
+          "url": "https://youtu.be/m9Pg57cggyk",
+          "title": "Для чого відновлювати втрачені зуби",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/dlya-chogo-vidnovlyuvaty-vtracheni-zuby.png",
+            "alt": "Для чого відновлювати втрачені зуби"
+          }
+        },
+        {
+          "url": "https://youtu.be/mahi48vJryE",
+          "title": "Імплантація зубів — опис процедури",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/implantacziya-zubiv-opys-proczedury.png",
+            "alt": "Імплантація зубів — опис процедури"
+          }
+        },
+        {
+          "url": "https://youtu.be/IZ5mjCr5l50",
+          "title": "Хірургічний етап імплантації",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/hirurgichnyj-etap-implantacziyi.png",
+            "alt": "Хірургічний етап імплантації"
+          }
+        },
+        {
+          "url": "https://youtu.be/ChDC7lYhSPU",
+          "title": "Заключні етапи імплантації",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/zaklyuchni-etapy-implantacziyi.png",
+            "alt": "Заключні етапи імплантації"
+          }
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "id": "protypokazannya",
+      "title": "Протипоказання",
+      "columns": [
+        {
+          "title": "Тимчасові",
+          "items": [
+            "Гострі запальні процеси",
+            "Вагітність (II–III триместр — індивідуально)"
+          ]
+        },
+        {
+          "title": "Відносні / потребують підготовки",
+          "items": [
+            "Цукровий діабет (неконтрольований)",
+            "Остеопороз",
+            "Куріння"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "protypokazannya-dokladno",
+      "title": "Повний перелік протипоказань",
+      "text": "Детальніше про протипоказання до імплантації — в окремій статті: [Зубні імпланти: протипоказання](/zubni-implanty-protypokazannya/).",
+      "tone": "info"
+    },
+    {
+      "type": "list",
+      "id": "ryzyky",
+      "title": "Можливі ризики та ускладнення",
+      "intro": "За даними National Institute of Dental and Craniofacial Research (NIDCR), у більшості випадків ризики мінімізуються завдяки діагностиці та дотриманню протоколу.",
+      "style": "bullet",
+      "items": [
+        {
+          "text": "Набряк та дискомфорт у перші 2–5 днів"
+        },
+        {
+          "text": "Запалення при недотриманні рекомендацій"
+        },
+        {
+          "text": "Відторгнення (менше 3%)"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "id": "alternatyvy",
+      "title": "Альтернативи імплантації",
+      "style": "bullet",
+      "items": [
+        {
+          "text": "Зубний міст"
+        },
+        {
+          "text": "Знімні протези"
+        },
+        {
+          "text": "Умовно-знімні конструкції"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "id": "alternatyvy-pidsumok",
+      "text": "Імплант — єдиний варіант, що не потребує обточування сусідніх зубів."
+    },
+    {
+      "type": "list",
+      "id": "strahy",
+      "title": "Найчастіші страхи",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Боляче?",
+          "text": "Ні, процедура проходить під анестезією."
+        },
+        {
+          "title": "Коли можна їсти?",
+          "text": "У день процедури, з обмеженнями."
+        },
+        {
+          "title": "Скільки загоюється?",
+          "text": "2–5 днів активного дискомфорту."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "id": "doglyad",
+      "title": "Догляд за імплантами",
+      "intro": "Весь догляд за імплантованими зубами — це гігієна порожнини рота:",
+      "style": "check",
+      "items": [
+        {
+          "text": "Чистити зуби щіткою двічі на день"
+        },
+        {
+          "text": "Полоскати рот після їжі"
+        },
+        {
+          "text": "Користуватися зубною ниткою"
+        },
+        {
+          "text": "Відвідувати стоматолога 2 рази на рік для профілактичного огляду"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "test",
+      "title": "Який варіант імплантації вам підійде?",
+      "text": "Інтерактивний тест · 1 хв. Дайте відповіді на кілька запитань — і отримайте попередню рекомендацію з урахуванням вашої ситуації. [Пройти тест →](/yakyj-variant-implantacii-pidiyde/)",
+      "tone": "info"
+    },
+    {
+      "type": "split",
+      "id": "vartist",
+      "title": "Ціна: що входить",
+      "columns": [
+        {
+          "title": "У вартість зазвичай входить",
+          "items": [
+            "Імплант",
+            "Хірургічний етап",
+            "Анестезія"
+          ]
+        },
+        {
+          "title": "Оплачується окремо",
+          "items": [
+            "КТ",
+            "Кісткова пластика (за потреби)",
+            "Коронка"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "koshtorys",
+      "title": "Як формується кошторис",
+      "intro": "Порахувати вартість можна самостійно в [онлайн-калькуляторі](/calkulator-vartosti-implantacii-zubiv-pid-kluch/). Для правильного розрахунку враховуйте такі складові:",
+      "items": [
+        {
+          "title": "Консультація",
+          "text": "Консультація імплантолога + стерильний набір + робота в 4 руки; складання плану лікування та кошторису (якщо ще не маєте); використання оптрагейту."
+        },
+        {
+          "title": "Додатково після консультації",
+          "text": "Комп’ютерна томографія (обов’язково); синус-ліфтинг — підняття дна гайморової пазухи (за показами); кісткова пластика (за показами)."
+        },
+        {
+          "title": "Імплантація",
+          "text": "Перший хірургічний етап (імплант + анестезія); другий етап імплантації (формувач + абатмент)."
+        },
+        {
+          "title": "Після імплантації",
+          "text": "Тимчасовий імплант (за показами); коронка (обов’язково); закриття шахти імпланта фотополімером (обов’язково)."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "vartist-dokladno",
+      "title": "Розрахунки та ціни",
+      "items": [
+        {
+          "title": "Калькулятор імплантацій",
+          "text": "Попередній розрахунок вартості самостійно.",
+          "href": "/calkulator-vartosti-implantacii-zubiv-pid-kluch/"
+        },
+        {
+          "title": "Повний комплект (All-on-4, All-on-6) або одна щелепа",
+          "text": "Приклади розрахунків повної імплантації на одну та дві щелепи.",
+          "href": "/implantaciya-zybiv/all-on-6-vartist-povnogo-komplektu-implantacii-zubiv/"
+        },
+        {
+          "title": "Вартість імплантації одного зуба",
+          "href": "/cina-implanta-zuba/"
+        },
+        {
+          "title": "Ціни на зубні імпланти для військових",
+          "href": "/cini/ciny-na-zubni-implanty-dlya-viyskovyh/"
+        },
+        {
+          "title": "Вартість зубних імплантів для пенсіонерів та людей похилого віку",
+          "href": "/cini/ciny-na-zubni-implanty-dlya-ludey-pohylogo-viku/"
+        },
+        {
+          "title": "Як спланувати бюджет на імплантацію",
+          "href": "/yak-splanuvaty-byudzhet-na-implantacziyu-zubiv/"
+        },
+        {
+          "title": "Прайс на стоматологічні послуги",
+          "text": "Усі ціни на імплантацію та імпланти різних виробників.",
+          "href": "/cini/"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "garantiya",
+      "title": "Подвійна гарантія",
+      "text": "Гарантія на імплантацію та на матеріали. Лікуємо з 1989 року, 99,8% успішних імплантацій.",
+      "tone": "info"
+    },
+    {
+      "type": "gallery",
+      "id": "foto",
+      "title": "Результати імплантації: фото",
+      "intro": "Більше фото звітів — на сторінці [Імплантація зубів до/після](/implantaciya-zybiv/implantaciya-zubiv-do-pislya/).",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/foto-zvit-implantaciya-zubiv-dentalknysh-2024-06-20-foto-1.jpg",
+          "alt": "Фото звіт: імплантація обох щелеп в DentalKnysh, фото 1",
+          "caption": "Імплантація двох щелеп, або як миттєво помолодшати на 20 років"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/foto-zvit-implantaciya-zubiv-dentalknysh-2024-06-20-foto-2.jpg",
+          "alt": "Фото звіт: імплантація обох щелеп в DentalKnysh, фото 2",
+          "caption": "Імплантація двох щелеп, або як миттєво помолодшати на 20 років"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/foto-zvit-implantaciya-zubiv-dentalknysh-2024-06-20-foto-3.jpg",
+          "alt": "Фото звіт: імплантація обох щелеп в DentalKnysh, фото 3",
+          "caption": "Імплантація двох щелеп, або як миттєво помолодшати на 20 років"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/implantaciya-zubiv-vidguky-dentalknysh-2024-06-08-foto-1.jpg",
+          "alt": "Імплантація зубів, верхня щелепа, DentalKnysh",
+          "caption": "Імплантація верхньої щелепи та двох щелеп"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/implantaciya-zubiv-vidguky-dentalknysh-2024-cherven-foto-1.jpg",
+          "alt": "КТ, імплантація зубів, DentalKnysh",
+          "caption": "Імплантація верхньої щелепи та двох щелеп"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/implantaciya-zubiv-vidguky-dentalknysh-2024-06-09-foto-3.jpg",
+          "alt": "Імплантація зубів, верхня та нижня щелепи, DentalKnysh",
+          "caption": "Імплантація верхньої щелепи та двох щелеп"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/implantaciya-zubiv-vidguky-dentalknysh-2024-06-foto-1.jpg",
+          "alt": "Імплантація зубів DentalKnysh, КТ",
+          "caption": "Імплантація верхньої щелепи та двох щелеп"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/implantaciya-zubiv-vidguky-dentalknysh-2024-06-09-foto-1.jpg",
+          "alt": "Імплантація зубів, верхня та нижня щелепи, ліва сторона, DentalKnysh",
+          "caption": "Імплантація верхньої щелепи та двох щелеп"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/implantaciya-zubiv-vidguky-dentalknysh-2024-06-09-foto-2.jpg",
+          "alt": "Імплантація зубів, верхня та нижня щелепи, права сторона, DentalKnysh",
+          "caption": "Імплантація верхньої щелепи та двох щелеп"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/foto-zvit-implanty-koronky-viniry-dentalknysh-2024-02-15-foto-1-826x1024.jpg",
+          "alt": "Фото звіт: імпланти, коронки, вініри в DentalKnysh, фото 1",
+          "caption": "Імпланти, коронки, вініри"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/foto-zvit-implanty-koronky-viniry-dentalknysh-2024-02-15-foto-2.jpg",
+          "alt": "Фото звіт: імпланти, коронки, вініри в DentalKnysh, фото 2",
+          "caption": "Імпланти, коронки, вініри"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/foto-zvit-implanty-koronky-viniry-dentalknysh-2024-02-15-foto-3-817x1024.jpg",
+          "alt": "Фото звіт: імпланти, коронки, вініри в DentalKnysh, фото 3",
+          "caption": "Імпланти, коронки, вініри"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/foto-zvit-implantacziya-dentalknysh-2024002-06-skan-kt.jpg",
+          "alt": "Фото звіт лікування пародонтиту та імплантації в DentalKnysh, скан КТ",
+          "caption": "Пародонтологічне лікування та імплантація повної верхньої щелепи: за одну операцію видалили всі необхідні зуби (великі запальні процеси та кісти на верхівках коренів), встановили 10 імплантів і тимчасовий пластмасовий протез, щоб пацієнт не ходив без зубів, поки імпланти приживуться. Через 6 місяців тимчасовий протез замінили на постійну незнімну конструкцію з циркону."
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/foto-zvit-implantacziya-dentalknysh-2024002-06-foto-1.jpg",
+          "alt": "Фото звіт лікування пародонтиту та імплантації в DentalKnysh, фото 1",
+          "caption": "Пародонтологічне лікування та імплантація повної верхньої щелепи (10 імплантів, постійна конструкція з циркону)"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/foto-zvit-implantacziya-dentalknysh-2024002-06-foto-2.jpg",
+          "alt": "Фото звіт лікування пародонтиту та імплантації в DentalKnysh, фото 2",
+          "caption": "Пародонтологічне лікування та імплантація повної верхньої щелепи (10 імплантів, постійна конструкція з циркону)"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/foto-zvit-implantacziya-dentalknysh-2024002-06-foto-3.jpg",
+          "alt": "Фото звіт лікування пародонтиту та імплантації в DentalKnysh, фото 3",
+          "caption": "Пародонтологічне лікування та імплантація повної верхньої щелепи (10 імплантів, постійна конструкція з циркону)"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/foto-zvit-implantacziya-lviv-dentalknysh-2024-01-31-foto-1.jpg",
+          "alt": "Фото звіт імплантації обох щелеп (28 цирконієвих коронок на 12 імплантах), фото 1",
+          "caption": "Імплантація обох щелеп: 28 цирконієвих коронок на 12 імплантах"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/foto-zvit-implantacziya-lviv-dentalknysh-2024-01-31-foto-2.jpg",
+          "alt": "Фото звіт імплантації обох щелеп (28 цирконієвих коронок на 12 імплантах), фото 2",
+          "caption": "Імплантація обох щелеп: 28 цирконієвих коронок на 12 імплантах"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/foto-zvit-implantacziya-lviv-dentalknysh-2024-01-31-foto-3.jpg",
+          "alt": "Фото звіт імплантації обох щелеп (28 цирконієвих коронок на 12 імплантах), фото 3",
+          "caption": "Імплантація обох щелеп: 28 цирконієвих коронок на 12 імплантах"
+        }
+      ]
+    },
+    {
+      "type": "reviews",
+      "id": "vidguky",
+      "title": "Відгуки пацієнтів",
+      "items": [
+        {
+          "author": "Симеон",
+          "text": "Привіт, мене звати Симеон, я приїхав до Львова з Великобританії на початку вересня 2023 року для імплантації зубів. Мій пасинок, який живе в Україні, провів багато досліджень, щоб знайти хірурга-стоматолога з повагою. Після контактів із численними закладами він нарешті знайшов ДенталКниш у Львові. Подібно до будь-якої подорожі в іншу країну на лікування, це може викликати у вас почуття невпевненості та страху, що все може піти не так, як ви планували, особливо коли ви витрачаєте кілька тисяч фунтів на лікування. Але після зустрічі з моїм майбутнім хірургом-стоматологом Ігорем Ігоровичем Книшем мої побоювання явно не виправдалися. Було обговорено та впроваджено чіткий план догляду. Мені встановили дванадцять імплантів, шість на верхній і шість на нижній щелепі. Це все йшло за планом і насправді не так болісно чи не так неприємно, як ви могли собі уявити, я був абсолютно здивований. Ці імплантати повинні були бути на місці протягом чотирьох місяців, щоб забезпечити зрощення кісток; встановлено тимчасові зубні протези. Я повернувся в Україну в січні 2024 року на виготовлення та встановлення постійних зубів. Вони були виготовлені з цирконію, і це мені порадив Ігор. Кінцеві результати приголомшливі. Я просто в захваті. DentalKnysh — це універсальна стоматологічна хірургія, де ви зможете вирішити будь-які ваші стоматологічні потреби, увесь персонал дуже професійний і надзвичайно приємний. Ігор Книш молодий, але надзвичайно талановитий і чудовий хірург, і я можу з упевненістю сказати, що такої якісної роботи за такі низькі ціни ви не отримаєте більше ніде в Україні."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "vidguky-foto",
+      "title": "Відгуки у фото",
+      "intro": "Більше відгуків — відео, дописи в соцмережах і месенджерах — на сторінці [Відгуки](/vidguki/).",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/vidguk-implantacziya-zubiv-lviv-dentalknysh-2024-02-17.jpg",
+          "alt": "Відгук: імплантація зубів DentalKnysh, 2024-01-25"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/vidguk-implantacziya-zubiv-lviv-dentalknysh-2024-02-17-photo-of-text-293x1024.jpg",
+          "alt": "Відгук: імплантація зубів DentalKnysh, 2024-01-25, скрін"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/02/vidguk-implantaciya-2023-02-06.jpg",
+          "alt": "Відгук DentalKnysh: імплантація, 2023-02-06"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/foto-vidguk-implantacziya-2.jpg",
+          "alt": "Фото-відгук: імплантація зубів"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/foto-vidguk-implantacziya-1.jpg",
+          "alt": "Фото-відгук: імплантація зубів"
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "id": "video-vidguky",
+      "title": "Відеовідгуки",
+      "items": [
+        {
+          "url": "https://www.instagram.com/p/C7ZRVf_NoyX/",
+          "title": "Відгук: імплантація зубів, пацієнтка з Польщі",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/05/video-vidguk-implantaciya-zubiv-dentalknysh-pani-z-polshi-2024-05-26-inst.jpg",
+            "alt": "Відгук: імплантація зубів DentalKnysh, 2024-05-28"
+          }
+        },
+        {
+          "url": "https://youtu.be/Ydrc1RSTAQw",
+          "title": "Відеовідгук про імплантацію зубів",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/video-vidguky-implantacziya.jpg",
+            "alt": "Відеовідгук: імплантація зубів"
+          }
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Скільки служить імплант?",
+      "a": "15–25 років і більше."
+    },
+    {
+      "q": "Чи видно, що це не свій зуб?",
+      "a": "Ні, коронка повністю імітує натуральний зуб."
+    },
+    {
+      "q": "Чи можна імплантацію одразу після видалення?",
+      "a": "Так, за показами."
+    },
+    {
+      "q": "Чи можна ставити імпланти у старшому віці?",
+      "a": "Так. Вік сам по собі не є протипоказанням. Важливі загальний стан здоров’я, щільність кісткової тканини та відсутність неконтрольованих хронічних захворювань."
+    },
+    {
+      "q": "Який відсоток приживлюваності імплантів?",
+      "a": "За даними Європейської асоціації з остеоінтеграції (EAO), за умови правильної діагностики та дотримання протоколів рівень успішної інтеграції сучасних імплантів перевищує 95–98%."
+    },
+    {
+      "q": "Що буде, якщо імплант не приживеться?",
+      "a": "Такі випадки трапляються рідко (до 3%). Імплант видаляють, відновлюють кістку, після чого можливе повторне встановлення за індивідуальним планом."
+    }
+  ],
+  "priceRefs": [
+    "price-implants-ua",
+    "panoramnyy-znimok-lviv-cina",
+    "vudalyty-zub-cina"
+  ],
+  "doctors": [
+    "knysh-ii",
+    "knysh-iv",
+    "borusevych"
+  ],
+  "related": [
+    "/implantaciya-zybiv/all-on-6-vartist-povnogo-komplektu-implantacii-zubiv/",
+    "/implantaciya-zybiv/implantaciya-zubiv-do-pislya/",
+    "/synuslifting/",
+    "/naroshuvannya-kistky-cina/",
+    "/czyrkoniyevyj-implant-czina-lviv/",
+    "/zubni-implanty-protypokazannya/"
+  ],
+  "cta": {
+    "title": "Запишіться на консультацію",
+    "text": "Лікар оцінить ситуацію, покаже КТ та складе персональний план лікування з точною вартістю."
+  }
+}

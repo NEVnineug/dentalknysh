@@ -1,0 +1,197 @@
+{
+  "path": "/bleaching/",
+  "kind": "service",
+  "category": "aesthetic",
+  "metaTitle": "Відбілювання зубів у Львові — ціни | DentalKnysh",
+  "metaDescription": "Професійне відбілювання зубів у Львові за системами Magic Smile і Flash: на 2–11 тонів за одну процедуру (1 год 30 хв). Ефект — в середньому 1 рік. Ціни.",
+  "breadcrumb": [
+    {
+      "label": "Естетична стоматологія",
+      "href": "/estetichna-stomatologiya/"
+    }
+  ],
+  "eyebrow": "Естетична стоматологія",
+  "h1": "Відбілювання зубів у Львові",
+  "lead": "Професійне відбілювання за методами Magic Smile та Flash — безпечна, безболісна та ефективна процедура, яка дає змогу відбілити зуби на 2–11 тонів.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidbilyuvannya-zubiv-lviv-cziny-1024x520.jpg",
+    "alt": "Відбілювання зубів у Львові, DentalKnysh"
+  },
+  "facts": [
+    {
+      "value": "2–11 тонів",
+      "label": "світлішими можуть стати зуби"
+    },
+    {
+      "value": "1 год 30 хв",
+      "label": "триває одна процедура"
+    },
+    {
+      "value": "≈1 рік",
+      "label": "в середньому тримається ефект"
+    }
+  ],
+  "toc": true,
+  "sections": [
+    {
+      "type": "list",
+      "id": "perevagy",
+      "title": "Відбілювання у DentalKnysh",
+      "style": "check",
+      "items": [
+        {
+          "text": "Сучасні технології"
+        },
+        {
+          "text": "Довготривалий ефект"
+        },
+        {
+          "text": "Лікуємо з 1989 року"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "magic-smile",
+      "title": "Інноваційне відбілювання Magic Smile",
+      "paragraphs": [
+        "Ми використовуємо сертифіковану в Україні американську систему Magic Smile: запатентований гель (44% пероксид карбаміду) та спеціальна LED-лампа Magic Light Pro.",
+        "Гель максимально ефективно та безболісно видаляє пігмент, що з часом утворюється на зубах. Magic Smile не ушкоджує емаль, не впливає на хімічну структуру зубів та їхню міцність."
+      ],
+      "aside": "Відбілювання максимально щадне — без абразивів, кислот і ультрафіолету."
+    },
+    {
+      "type": "text",
+      "id": "flash",
+      "title": "Відбілювання за німецькою системою Flash",
+      "paragraphs": [
+        "Ми спеціалізуємося на відбілюванні, постійно відстежуємо новинки та відвідуємо семінари. З новинок — лампа для відбілювання зубів за німецькою системою Flash."
+      ]
+    },
+    {
+      "type": "text",
+      "id": "tryvalist",
+      "title": "Тривалість процедури",
+      "paragraphs": [
+        "Білосніжну усмішку ви отримаєте всього за одну процедуру тривалістю 1 годину 30 хвилин — без шкоди для зубів.",
+        "Ефект тримається в середньому 1 рік. Процедуру можна повторювати щорічно без шкоди для здоров’я зубів."
+      ],
+      "image": {
+        "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/skilky-chasu-vidbilyuvannya-zubiv-.png",
+        "alt": "Скільки часу триває відбілювання зубів"
+      }
+    },
+    {
+      "type": "split",
+      "id": "bila-dieta",
+      "title": "«Біла дієта» після відбілювання",
+      "columns": [
+        {
+          "title": "Чого уникати",
+          "items": [
+            "Продукти з барвниками (штучними і натуральними): кава, чорний чай, шоколад, буряк, морква, полуниця, гранат, вино, газована вода тощо",
+            "Куріння сигарет і кальяну"
+          ]
+        },
+        {
+          "title": "Скільки тривають обмеження",
+          "items": [
+            "Перші 3 дні — повна відмова від цих продуктів",
+            "Після 3 днів їх уже можна вживати, але бажано обмежити ще на 7–10 днів"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "id": "yak-chasto",
+      "title": "Як часто можна відбілювати зуби",
+      "text": "З цього питання і я, і всі наші терапевти-стоматологи, які спеціалізуються на професійному відбілюванні зубів, в результаті багаторічних спостережень можемо з упевненістю сказати, що достатньо раз на рік (а то й рідше) зробити процедуру Magic Smile або Flash, щоб підтримувати білу посмішку.",
+      "author": "Юлія Крутник, лікар-стоматолог-терапевт DentalKnysh"
+    },
+    {
+      "type": "prices",
+      "id": "ciny",
+      "title": "Ціни на відбілювання",
+      "intro": "Актуальні ціни на різні види відбілювання зубів у DentalKnysh.",
+      "rows": [
+        {
+          "name": "Використання оптрагейту",
+          "price": "100 грн"
+        },
+        {
+          "name": "Відбілювання зубів: американська система Magic Smile (2 щелепи)",
+          "price": "5900 грн",
+          "note": "♥️ Акція, замість 6700 грн"
+        },
+        {
+          "name": "Відбілювання зубів: німецька система Flash (2 щелепи)",
+          "price": "8900 грн",
+          "note": "♥️ Акція, замість 11000 грн"
+        }
+      ],
+      "note": "Ціни на всі послуги — на сторінці [Ціни](/cini/). Записатися на відбілювання можна в месенджерах (Viber, Telegram, WhatsApp: +380636798196) або через форму на сторінці."
+    },
+    {
+      "type": "gallery",
+      "id": "rezultaty",
+      "title": "Результати відбілювання",
+      "intro": "Більше результатів — у нашому [Instagram](https://www.instagram.com/dentalknysh/).",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidbilyuvannya-zubiv-rezultat-foto-2.png",
+          "alt": "Відбілювання зубів: результат, фото 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidbilyuvannya-zubiv-rezultat-foto-1.png",
+          "alt": "Відбілювання зубів: результат, фото 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidbilyuvannya-zubiv-rezultat-foto-3.png",
+          "alt": "Відбілювання зубів: результат, фото 3"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidbilyuvannya-zubiv-rezultat-foto-4.png",
+          "alt": "Відбілювання зубів: результат, фото 4"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidbilyuvannya-zubiv-rezultat-foto-5.png",
+          "alt": "Відбілювання зубів: результат, фото 5"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "vidguky",
+      "title": "Відгуки пацієнтів",
+      "intro": "Більше відгуків — на сторінці [Відгуки](/vidguki/) або в нашому Instagram.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidbilyuvannya-zubiv-vidguky-1.jpg",
+          "alt": "Відгук про відбілювання зубів у DentalKnysh, 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidbilyuvannya-zubiv-vidguky-2.jpg",
+          "alt": "Відгук про відбілювання зубів у DentalKnysh, 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidbilyuvannya-zubiv-vidguky-3.jpg",
+          "alt": "Відгук про відбілювання зубів у DentalKnysh, 3"
+        }
+      ]
+    }
+  ],
+  "priceRefs": [
+    "vidbiluvannya-zubiv-lviv-ciny"
+  ],
+  "doctors": [
+    "krutnyk"
+  ],
+  "related": [
+    "/vidbiluvannya-zubiv-lviv-akcii/",
+    "/estetichna-stomatologiya/",
+    "/profesijna-chistka-zubiv/",
+    "/viniry/",
+    "/blog/vidbiluuchi-smuzhki-mozhut-poshkodyty-zuby/"
+  ]
+}

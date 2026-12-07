@@ -1,0 +1,355 @@
+{
+ "path": "/pro-nas/",
+ "kind": "info",
+ "category": "clinic",
+ "metaTitle": "Про DentalKnysh | Стоматологічна клініка у Львові",
+ "metaDescription": "Про клініку DentalKnysh у Львові, вул. Стуса, 24: працюємо з 1989 року, команда хірургів, ортопедів, ортодонтів, ендодонтистів, сертифікати лікарів і відгуки.",
+ "breadcrumb": [],
+ "eyebrow": "Лікарі клініки DentalKnysh",
+ "h1": "Про нас",
+ "lead": "DentalKnysh працює з 1989 року. Спеціалізуємося на хірургічній та ортопедичній стоматології і надаємо широкий спектр стоматологічних послуг для дорослих і дітей.",
+ "heroImage": {
+  "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/kolektyv-dentalknysh-lviv.jpg",
+  "alt": "Колектив стоматологічної клініки DentalKnysh у Львові, 2025"
+ },
+ "facts": [
+  {
+   "value": "1989",
+   "label": "рік, з якого ми працюємо"
+  }
+ ],
+ "toc": true,
+ "sections": [
+  {
+   "type": "text",
+   "id": "komanda",
+   "title": "Наша команда",
+   "paragraphs": [
+    "У нас працює команда фахівців, включаючи хірургів, ортопедів, імплантологів, терапевтів, ортодонта, гнатолога, ендодонтистів, гігієністів.",
+    "Ми працюємо і з дорослими, і з дітьми."
+   ]
+  },
+  {
+   "type": "quote",
+   "id": "motto",
+   "text": "Дбаємо про здоров’я зубів та створюємо гарні посмішки",
+   "author": "Головний лікар, Книш І. І.",
+   "image": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/01/sign.png",
+    "alt": "Підпис головного лікаря"
+   }
+  },
+  {
+   "type": "list",
+   "id": "specializaciya",
+   "title": "Наша спеціалізація",
+   "intro": "Ми працюємо з 1989 року. Спеціалізуємося на:",
+   "style": "cards",
+   "items": [
+    {
+     "title": "Хірургічна стоматологія",
+     "text": "Імплантація зубів, синус-ліфтинг, видалення зубів мудрості та інше."
+    },
+    {
+     "title": "Ортопедична стоматологія",
+     "text": "Керамічна реставрація (вініри), протезування зубів на імплантатах та інше."
+    },
+    {
+     "title": "Інші напрями",
+     "text": "Терапевтична, естетична, дитяча стоматологія, ортодонтія і гнатологія."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "licenziya",
+   "title": "Стоматологічна клініка DentalKnysh",
+   "text": "Ліцензія Міністерства охорони здоров’я України: Серія АД №064304 від 09.08.2012",
+   "tone": "info"
+  },
+  {
+   "type": "links",
+   "id": "nashi-specialisty",
+   "title": "Наші спеціалісти",
+   "items": [
+    {
+     "title": "Детальніше про всіх наших фахівців",
+     "href": "/likari-stomatologiyi-dentalknysh-lviv/"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "id": "kvalifikaciya",
+   "title": "Підвищення кваліфікації",
+   "intro": "Наші фахівці регулярно проходять навчання для підвищення кваліфікації:",
+   "style": "check",
+   "items": [
+    {
+     "text": "курси"
+    },
+    {
+     "text": "майстер-класи"
+    },
+    {
+     "text": "теоретичні та практичні семінари"
+    },
+    {
+     "text": "практикуми"
+    },
+    {
+     "text": "лекції"
+    },
+    {
+     "text": "онлайн-вебінари"
+    }
+   ],
+   "image": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/likari-stomatologii-dentyalknysh-sertyfikaty-2023.jpg",
+    "alt": "Лікарі стоматології DentalKnysh з сертифікатами, 2023"
+   }
+  },
+  {
+   "type": "text",
+   "id": "navchannya",
+   "title": "Навчання – наше все",
+   "paragraphs": [
+    "Лікарі-стоматологи DentalKnysh не лише самі регулярно відвідують стоматологічні конгреси, конференції, круглі столи, школи, а й постійно беруть участь в організації та проведенні навчання для стоматологів з різних напрямків."
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "navchannya-foto",
+   "title": "Постійне вдосконалення",
+   "items": [
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/09/vidguk-kurs-gnatologiya-dentalknysh-2023-09-17-lyubomyr.jpg",
+     "alt": "Любомир Борусевич на врученні сертифікату з Гнатології 2023-09-17"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/09/kurs-gnatologiya-dentalknysh-vidguky-2023.jpg",
+     "alt": "Гнатолог DentalKnysh Трускавецький Остап проводить курс з гнатології"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/09/vidguk-kurs-z-gnatologiyi-dentalknysh-2023-09-16-yuliya-k.jpg",
+     "alt": "Лікар стоматолог DentalKnysh Юлія Крутник на врученні сертифікату з Гнатології 2023-09-17"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/12/navchannya-dlya-stomatologiv-gnatologiya-akademiya-dentalknysh-2024-foto-4.jpg",
+     "alt": "Навчання для стоматологів гнатологів Академія DentalKnysh, 2024, фото 4"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/12/navchannya-dlya-stomatologiv-gnatologiya-akademiya-dentalknysh-2024-foto-2.jpg",
+     "alt": "Навчання для стоматологів гнатологів Академія DentalKnysh, 2024, фото 2"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/12/navchannya-dlya-stomatologiv-gnatologiya-akademiya-dentalknysh-2024-foto-3.jpg",
+     "alt": "Навчання для стоматологів гнатологів Академія DentalKnysh, 2024, фото 3"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/12/navchannya-dlya-stomatologiv-endodontiya-akademiya-dentalknysh-2024-foto-1.jpg",
+     "alt": "Навчання для стоматологів ендодонтистів Академія DentalKnysh, 2024, фото 1"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/12/navchannya-dlya-stomatologiv-endodontiya-akademiya-dentalknysh-2024-foto-2.jpg",
+     "alt": "Навчання для стоматологів ендодонтистів Академія DentalKnysh, 2024, фото 2"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/12/navchannya-dlya-stomatologiv-gnatologiya-akademiya-dentalknysh-2024-foto-5.jpg",
+     "alt": "Навчання для стоматологів гнатологів Академія DentalKnysh, 2024, фото 5"
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "sertyfikaty",
+   "title": "Сертифікати наших лікарів",
+   "intro": "І це ще не все, більше сертифікатів ви зможете побачити у нашій клініці.",
+   "items": [
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-26.jpg",
+     "alt": "Сертифікат -26"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-23.jpg",
+     "alt": "Сертифікат -23"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-22.jpg",
+     "alt": "Сертифікат -22"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-20.jpg",
+     "alt": "Сертифікат -20"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-19.jpg",
+     "alt": "Сертифікат -19"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/stomatolog-ortodont-valeryya-sheluhyna-lvov-sertyfykat-1.jpg",
+     "alt": "Сертифікат 3 2023-03 стоматолог ортодонт Валерія Шелухіна"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/stomatolog-ortodont-valeryya-sheluhyna-lvov-sertyfykat-2.jpg",
+     "alt": "Сертифікат 4 2023-03 стоматолог ортодонт Валерія Шелухіна"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/stomatolog-ortodont-valeryya-sheluhyna-lvov-sertyfykat-5.jpg",
+     "alt": "Сертифікат 5 2023-03 стоматолог ортодонт Валерія Шелухіна"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/stomatolog-anna-bogomolova-lvov-sertyfykat-1.jpg",
+     "alt": "Сертифікат 1 2023-03 стоматолог Анна Богомолова"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/stomatolog-ortodont-valeryya-sheluhyna-lvov-sertyfykat-3.jpg",
+     "alt": "Сертифікат 1 2023-03 стоматолог ортодонт Валерія Шелухіна"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/stomatolog-ortodont-valeryya-sheluhyna-lvov-sertyfykat-4.jpg",
+     "alt": "Сертифікат 2 2023-03 стоматолог ортодонт Валерія Шелухіна"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-2.jpg",
+     "alt": "Сертифікат -2"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-3.jpg",
+     "alt": "Сертифікат -3"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-4.jpg",
+     "alt": "Сертифікат -4"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-5.jpg",
+     "alt": "Сертифікат -5"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-6.jpg",
+     "alt": "Сертифікат -6"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-8.jpg",
+     "alt": "Сертифікат -8"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-14.jpg",
+     "alt": "Сертифікат -14"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-12.jpg",
+     "alt": "Сертифікат -12"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-21.jpg",
+     "alt": "Сертифікат -21"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-18.jpg",
+     "alt": "Сертифікат -18"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-15.jpg",
+     "alt": "Сертифікат -15"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-16.jpg",
+     "alt": "Сертифікат -16"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-17.jpg",
+     "alt": "Сертифікат -17"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-25.jpg",
+     "alt": "Сертифікат -25"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-24.jpg",
+     "alt": "Сертифікат -24"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-13.jpg",
+     "alt": "Сертифікат -13"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-11.jpg",
+     "alt": "Сертифікат -11"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-10.jpg",
+     "alt": "Сертифікат -10"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-9.jpg",
+     "alt": "Сертифікат -9"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/sertifikat-7.jpg",
+     "alt": "Сертифікат -7"
+    }
+   ]
+  },
+  {
+   "type": "reviews",
+   "id": "vidguky",
+   "title": "Що кажуть про нас наші пацієнти",
+   "items": [
+    {
+     "author": "Дмитро Вацлавський",
+     "text": "Шостий рік користуюсь послугами цієї стоматології! Були чистки, відбілювання, видалення проблемного зуба мудрості, пломбування та лікування! Всі послуги були зроблені на вищому рівні та безболісно. Рекомендую всім своїм близьким та друзям і сам регулярно відвідую",
+     "location": "Львів, Україна",
+     "photo": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/dmytro-vaczlavskyj.jpg",
+      "alt": "Дмитро Вацлавський"
+     }
+    },
+    {
+     "author": "Oksana Oliynuchok",
+     "text": "Дуже задоволена стоматологією DentalKnysh. Видиляли там усі свої зуби мудрості, а також проводила професійну гігієну та лікування зубчиків. Все на вищому рівні. Рекомендую!)))",
+     "location": "Львів, Україна",
+     "photo": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/oksana-olijnychok.jpg",
+      "alt": "Оксана Олійничок"
+     }
+    }
+   ]
+  },
+  {
+   "type": "links",
+   "id": "bilshe-vidgukiv",
+   "title": "Більше відгуків про нашу роботу",
+   "items": [
+    {
+     "title": "Відгуки про DentalKnysh",
+     "href": "/vidguki/"
+    }
+   ]
+  }
+ ],
+ "faq": [],
+ "priceRefs": [],
+ "doctors": [
+  "knysh-ii",
+  "knysh-iv",
+  "krutnyk",
+  "bonar",
+  "kushynskyi",
+  "borusevych",
+  "dorosh",
+  "kerestesh",
+  "fedkiv",
+  "horbaniuk",
+  "zhuk",
+  "zakharkiv"
+ ],
+ "related": [
+  "/likari-stomatologiyi-dentalknysh-lviv/",
+  "/vidguki/",
+  "/nashe-obladnannya/",
+  "/kontakty/",
+  "/cini/"
+ ]
+}

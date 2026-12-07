@@ -1,0 +1,186 @@
+{
+  "path": "/czyrkoniyevyj-implant-czina-lviv/",
+  "kind": "service",
+  "category": "implant",
+  "metaTitle": "Цирконієвий імплант: ціна у Львові | DentalKnysh",
+  "metaDescription": "Цирконієві імпланти Straumann та Neodent у DentalKnysh, Львів: переваги діоксиду цирконію над титаном, естетика, рішення при алергії на титан, ціна.",
+  "breadcrumb": [
+    {
+      "label": "Імплантація зубів",
+      "href": "/implantaciya-zybiv/"
+    }
+  ],
+  "eyebrow": "Імплантологія",
+  "h1": "Цирконієвий імплант",
+  "lead": "Імпланти з діоксиду цирконію встановлюють за європейськими протоколами на високоякісному обладнанні. Це ідеальне рішення для пацієнтів з алергією на титан і для естетично значущих зон.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/02/cyrconievi-implanty-zubiv-lviv.jpg",
+    "alt": "Цирконієві імпланти зубів"
+  },
+  "toc": true,
+  "sections": [
+    {
+      "type": "split",
+      "id": "tytan-vs-cyrkoniy",
+      "title": "Титан чи цирконій",
+      "columns": [
+        {
+          "title": "Недоліки титанових імплантів",
+          "items": [
+            "Не завжди дозволяють отримати ідеальний естетичний результат",
+            "Можуть викликати алергізацію організму",
+            "Нерідко є ймовірність відторгнення конструкції та ризик негативних наслідків після операції"
+          ]
+        },
+        {
+          "title": "Переваги цирконієвих імплантів",
+          "items": [
+            "Бездоганна естетика",
+            "Гранична міцність",
+            "Відмінна первинна стабілізація",
+            "Максимальний період експлуатації"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "materiyal",
+      "title": "Діоксид цирконію",
+      "paragraphs": [
+        "Діоксид цирконію — сучасний, довговічний і безпечний для організму стоматологічний матеріал. З нього виготовляють дентальні імпланти та протезні конструкції."
+      ]
+    },
+    {
+      "type": "list",
+      "id": "koly",
+      "title": "Ще дві важливі причини обрати цирконієвий імплант",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Негайне навантаження",
+          "text": "Для негайного та прискореного навантаження."
+        },
+        {
+          "title": "Естетична зона",
+          "text": "Ідеальне рішення для естетично значущих зон."
+        }
+      ]
+    },
+    {
+      "type": "brands",
+      "id": "straumann-neodent",
+      "title": "Швейцарські цирконієві імпланти Straumann та Neodent",
+      "intro": "Кожен преміальний бренд зубних імплантів сьогодні має власне рішення для високоестетичних непомітних реставрацій — коренеподібні імпланти з білого діоксиду цирконію. У нашій клініці використовуються цирконієві конструкції преміальної якості Straumann та Neodent (Straumann Group).",
+      "items": [
+        {
+          "name": "Straumann",
+          "origin": "Швейцарія"
+        },
+        {
+          "name": "Neodent",
+          "origin": "Straumann Group, Швейцарія"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "id": "perevagy",
+      "title": "Чому цирконієвий імплант непомітний",
+      "style": "check",
+      "items": [
+        {
+          "text": "Розробка підходить для всіх типів кісток."
+        },
+        {
+          "text": "Швидке утворення кістки завдяки мікрошорсткій поверхні."
+        },
+        {
+          "text": "Білий колір імпланта та комплектуючих не просвічує через ясна та протези і не викликає синюшності — імплант залишається непомітним навіть при тонких яснах."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "vyrobnyctvo",
+      "title": "Виробництво Straumann та Neodent",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/02/neodent-straumann-in-swiss-1024x749.jpg",
+          "alt": "Neodent та Straumann у Швейцарії"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/02/zavod-neodent-swiss-1024x720.jpg",
+          "alt": "Завод Neodent"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/02/zavod-z-vygotovlennya-circonievyh-implativ-1024x758.jpg",
+          "alt": "Завод з виготовлення цирконієвих імплантів"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/02/circonievi-implanty-straumann-neodent.jpg",
+          "alt": "Цирконієві імпланти Straumann та Neodent"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "dosvid",
+      "title": "Досвід і підхід",
+      "paragraphs": [
+        "Встановленням цирконієвих імплантів займаються фахівці з високими професійними навичками — досвід наших хірургів-імплантологів понад 10 років.",
+        "Ми застосовуємо сучасні підходи до діагностики та знеболення й інноваційне обладнання. Це дозволяє розраховувати на успішний і тривалий результат лікування, коротший період реабілітації та комфортні процедури."
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "do-pislya",
+      "title": "Імплантація до та після",
+      "intro": "Якщо порівняти фото людини до і після імплантації, різниця — п’ятнадцять-двадцять років. Більше фото — на сторінці [Імплантація зубів до/після](/implantaciya-zybiv/implantaciya-zubiv-do-pislya/); публікуємо фото пацієнтів, які дозволили це зробити.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/01/foto-zvit-implantaciya-zubiv-dentalknysh-2025-01-26-foto-2.jpg",
+          "alt": "Імплантація зубів до/після, фото 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/10/implantaciya-zubiv-lviv-fotpzvit-2024-10-06-foto-3.jpg",
+          "alt": "Імплантація зубів до/після, фото 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/05/foto-zvit-implantacziya-zubiv-dentalknysh-2024-05-18-foto-1.jpg",
+          "alt": "Імплантація зубів до/після, фото 3"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/6-implantiv-foto-zvit-2023-08-22-foto-2-883x1024.jpg",
+          "alt": "Імплантація зубів до/після, фото 4"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "cina",
+      "title": "Ціна цирконієвих імплантів",
+      "text": "Цирконієві імпланти дорожчі за титанові, але й переваг у них більше. Щоб уникнути помилок, усі ціни винесено на окрему сторінку — актуальна ціна в розділі [Імплантологія](/cini/#price-implants-ua).",
+      "tone": "info"
+    },
+    {
+      "type": "quote",
+      "id": "perevireno",
+      "text": "Матеріал перевірено лікарем на відповідність сучасним принципам стоматологічної практики. Перевірено 17.10.2026.",
+      "author": "Ігор Ігорович Книш, головний лікар DentalKnysh"
+    }
+  ],
+  "priceRefs": [
+    "price-implants-ua"
+  ],
+  "doctors": [
+    "knysh-ii"
+  ],
+  "related": [
+    "/implantaciya-zybiv/",
+    "/cini/shveycarski-zubni-implant-cina/",
+    "/implantaciya-zybiv/all-on-6-vartist-povnogo-komplektu-implantacii-zubiv/",
+    "/cina-implanta-zuba/",
+    "/implantaciya-zybiv/implantaciya-zubiv-do-pislya/"
+  ]
+}

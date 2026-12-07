@@ -1,0 +1,151 @@
+{
+  "path": "/dytyachiy-ortodont-lviv/",
+  "kind": "doctor",
+  "category": "kids",
+  "metaTitle": "Дитячий ортодонт у Львові | DentalKnysh",
+  "metaDescription": "Дитячий ортодонт у Львові — Валерія Бонар (Шелухіна), член Асоціації ортодонтів України, рейтинг 9,7 з 10. DentalKnysh, Стуса, 24. Фото лікування.",
+  "breadcrumb": [
+    {
+      "label": "Ортодонтія",
+      "href": "/ortodontiya/"
+    }
+  ],
+  "eyebrow": "Дитяча ортодонтія",
+  "h1": "Дитячий ортодонт у Львові",
+  "lead": "Валерія Бонар (Шелухіна) — дитячий ортодонт стоматологічної клініки DentalKnysh на Стуса, 24, член Асоціації ортодонтів України.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-ortodont-lviv-valeriya-sheluhina-dentalknysh-721x1024.jpg",
+    "alt": "Дитячий ортодонт Львів Валерія Бонар (Шелухіна)"
+  },
+  "facts": [
+    {
+      "value": "9,7 з 10",
+      "label": "рейтинг лікаря"
+    },
+    {
+      "value": "пн–пт 9:00–19:00",
+      "label": "сб 10:00–15:00, прийом за записом"
+    }
+  ],
+  "toc": false,
+  "sections": [
+    {
+      "type": "table",
+      "id": "pro-likarya",
+      "title": "Про лікаря",
+      "head": [
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Освіта",
+          "ЛНМУ ім. Д. Галицького"
+        ],
+        [
+          "Спеціалізація",
+          "Ортодонт"
+        ],
+        [
+          "Мови",
+          "Українська, англійська"
+        ],
+        [
+          "Членство",
+          "Асоціація ортодонтів України"
+        ],
+        [
+          "Графік",
+          "Пн–пт 9:00–19:00, сб 10:00–15:00; прийом за записом"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "id": "pidhid",
+      "title": "Дитячий стоматолог — це покликання",
+      "paragraphs": [
+        "Не кожен стоматолог зможе працювати з дітьми. Діти — мабуть, найвибагливіша аудиторія. Батьки хочуть, щоб зуби були здорові, а посмішка ідеальна, але щоб похід до стоматолога не перетворювався на каторгу для всіх учасників процесу.",
+        "Наш дитячий ортодонт Валерія Бонар не завдасть клопоту ні вам, ні дитині: діти її люблять і готові ходити до неї регулярно. Дорослі, до речі, також із задоволенням відвідують Валерію для вирівнювання зубів."
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "foto-proces",
+      "title": "Процес лікування: вирівнювання зубів у дитини брекетами",
+      "intro": "Фотозвіт, 2024-08-11.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/08/vyrivnuvannya-zubiv-za-dopomogou-breketiv-v-dytyny-foto-zvit-do-pisla-dentalknysh-2024-08-12-foto-1-.jpg",
+          "alt": "Вирівнювання зубів у дитини брекет-системою, 2024-08-11, фото 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/08/image.jpeg",
+          "alt": "Вирівнювання зубів у дитини брекет-системою, 2024-08-11, фото 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/08/vyrivnuvannya-zubiv-za-dopomogou-breketiv-v-dytyny-foto-zvit-do-pisla-dentalknysh-2024-08-12-foto-4.jpg",
+          "alt": "Вирівнювання зубів у дитини брекет-системою, 2024-08-11, фото 3"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/08/vyrivnuvannya-zubiv-za-dopomogou-breketiv-v-dytyny-foto-zvit-do-pisla-dentalknysh-2024-08-12-foto-2.jpg",
+          "alt": "Вирівнювання зубів у дитини брекет-системою, 2024-08-11, фото 4"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/08/vyrivnuvannya-zubiv-za-dopomogou-breketiv-v-dytyny-foto-zvit-do-pisla-dentalknysh-2024-08-12-foto-5.jpg",
+          "alt": "Вирівнювання зубів у дитини брекет-системою, 2024-08-11, фото 5"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "foto-rezultaty",
+      "title": "Результати вирівнювання зубів брекетами",
+      "intro": "Фотозвіт, 2025-04-15. Більше результатів — на сторінці [Брекети](/breketi/).",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/04/rezultaty-likuvannya-breketamy-dentalknysh-2025-04-15-foto-1-1.jpg",
+          "alt": "Результати лікування брекетами в DentalKnysh, 2025-04-15, фото 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/04/rezultaty-likuvannya-breketamy-dentalknysh-2025-04-15-foto-2.jpg",
+          "alt": "Результати лікування брекетами в DentalKnysh, 2025-04-15, фото 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/04/rezultaty-likuvannya-breketamy-dentalknysh-2025-04-15-foto-3-1.jpg",
+          "alt": "Результати лікування брекетами в DentalKnysh, 2025-04-15, фото 3"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/04/rezultaty-likuvannya-breketamy-dentalknysh-2025-04-15-foto-4.jpg",
+          "alt": "Результати лікування брекетами в DentalKnysh, 2025-04-15, фото 4"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/04/rezultaty-likuvannya-breketamy-dentalknysh-2025-04-15-foto-5-1.jpg",
+          "alt": "Результати лікування брекетами в DentalKnysh, 2025-04-15, фото 5"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/04/rezultaty-likuvannya-breketamy-dentalknysh-2025-04-15-foto-6.jpg",
+          "alt": "Результати лікування брекетами в DentalKnysh, 2025-04-15, фото 6"
+        }
+      ]
+    }
+  ],
+  "priceRefs": [
+    "brekety-elaynery-lviv-ciny",
+    "dytyacha-stomatologiya-lviv"
+  ],
+  "doctors": [
+    "bonar"
+  ],
+  "related": [
+    "/ortodontiya/",
+    "/breketi/",
+    "/koly-vesty-dytynu-do-ortodonta/",
+    "/dytyachiy-stomatolog-lviv/",
+    "/ortodont-lviv-dentalknysh-sheluhina-valeriya/"
+  ],
+  "cta": {
+    "title": "Подбайте про свою дитину",
+    "text": "Проконсультуйтеся з ортодонтом сьогодні — не відкладайте важливе на потім."
+  }
+}

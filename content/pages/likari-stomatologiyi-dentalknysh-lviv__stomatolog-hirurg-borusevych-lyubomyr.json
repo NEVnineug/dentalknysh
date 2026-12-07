@@ -1,0 +1,207 @@
+{
+  "path": "/likari-stomatologiyi-dentalknysh-lviv/stomatolog-hirurg-borusevych-lyubomyr/",
+  "kind": "doctor",
+  "doctorId": "borusevych",
+  "category": "surgery",
+  "metaTitle": "Стоматолог хірург Борусевич Любомир — DentalKnysh",
+  "metaDescription": "Любомир Борусевич — стоматолог-хірург, ортопед DentalKnysh у Львові, вул. Стуса, 24. Працює з 2016 року: видалення, імплантація, реставрація. Сертифікати.",
+  "breadcrumb": [
+    {
+      "label": "Лікарі",
+      "href": "/likari-stomatologiyi-dentalknysh-lviv/"
+    }
+  ],
+  "eyebrow": "Лікар-стоматолог-хірург, ортопед",
+  "h1": "Стоматолог хірург Борусевич Любомир",
+  "lead": "Любомир Віталійович Борусевич — лікар-стоматолог-хірург, ортопед високої кваліфікації. Працює стоматологом-хірургом з 2016 року, має досвід у лікуванні, реставрації, видаленні та імплантації зубів.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-hirurg-lviv-lyubomyr-borusevych-dentalknysh.jpg",
+    "alt": "Стоматолог-хірург Любомир Борусевич, DentalKnysh, Львів"
+  },
+  "facts": [
+    {
+      "value": "з 2016",
+      "label": "працює стоматологом-хірургом"
+    },
+    {
+      "value": "9,7 з 10",
+      "label": "рейтинг лікаря"
+    }
+  ],
+  "toc": true,
+  "sections": [
+    {
+      "type": "list",
+      "id": "profil",
+      "title": "Про лікаря",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Спеціалізація",
+          "text": "Хірург, ортопед"
+        },
+        {
+          "title": "Освіта",
+          "text": "ЛНМУ ім. Данила Галицького"
+        },
+        {
+          "title": "Мови",
+          "text": "Українська"
+        },
+        {
+          "title": "Досвід",
+          "text": "Стоматолог-хірург з 2016 року, досвід роботи понад 5 років"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "specializaciya",
+      "title": "Спеціалізація",
+      "paragraphs": [
+        "Стоматологічна клініка DentalKnysh спеціалізується на хірургії: підняття гайморової пазухи ([синус-ліфтинг](/synuslifting/)), [видалення](/vidalennya-zubiv/) та [імплантація зубів](/implantaciya-zybiv/implantaciya-zubiv-do-pislya/). Наші стоматологи-хірурги роблять по декілька операцій на тиждень, тому мають великий досвід.",
+        "У нас є багато фотоматеріалів з хірургії, а також [відео-відгуки](/vidguki/) пацієнтів, які лікувалися в нашій клініці."
+      ]
+    },
+    {
+      "type": "text",
+      "id": "osvita",
+      "title": "Освіта",
+      "paragraphs": [
+        "Любомир Віталійович Борусевич навчався у Львові в ЛНМУ ім. Данила Галицького на стоматологічному факультеті.",
+        "Окрім щоденного розвитку практичних навичок під час операцій з видалення зубів, імплантації, кісткової пластики та синус-ліфтингу протягом останніх 5 років, лікар постійно вдосконалюється: регулярно проходить курси підвищення кваліфікації з хірургічної стоматології, а також у суміжних напрямах."
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "navchannya",
+      "title": "Навчання та фахові форуми",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/07/ihor-knysh-lubomyr-brusevych-ta-bohdana-dorosh-na-white-summer-forum-2026-07-05.webp",
+          "alt": "Ігор Ігорович Книш (праворуч), Любомир Борусевич (ліворуч), Богдана Дорош (по центрі), лікарі DentalKnysh на White Summer Forum, 2026-07-04",
+          "caption": "Любомир Борусевич (ліворуч), Богдана Дорош (в центрі) та Ігор Ігорович Книш (праворуч) на White Summer Forum, 2026-07-04"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/ihor-igorovych-knysh-ta-borusevych-lubomyr-na-white-summer-forum.jpg",
+          "alt": "Любомир Борусевич (ліворуч) та Ігор Книш (праворуч) на White Summer Forum у Львові",
+          "caption": "Любомир Віталійович Борусевич (ліворуч) та Ігор Ігорович Книш (праворуч) на White Summer Forum у Львові"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/sertyficate-borusevych-foto-15.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич на навчанні, фото 1",
+          "caption": "Лікар-стоматолог-хірург Любомир Борусевич (праворуч) на навчанні"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/sertyficate-borusevych-foto-16.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич на навчанні, фото 2",
+          "caption": "Любомир Борусевич (в центрі) із Вячеславом Станковим"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "sertyfikaty",
+      "title": "Сертифікати",
+      "intro": "Більше сертифікатів Любомира Віталійовича можна побачити у нас в клініці.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-luchano-piczura-2.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат Лучано Піцура 2025 р"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/sertyfikat-lubomyr-borusevych-z-implantacii-2026-08-23-n1.webp",
+          "alt": "Сертифікат Борусевич Любомир з імплантації 23.08.2026"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/sertyfikat-lubomyr-borusevych-z-ortopedii-2026-03-07-n1.webp",
+          "alt": "Сертифікат Борусевич Любомир з ортопедії 03.07.2026, с1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/sertyfikat-lubomyr-borusevych-z-ortopedii-2026-03-07-n2.webp",
+          "alt": "Сертифікат Борусевич Любомир з ортопедії 03.07.2026, с2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-luchano-piczura-1.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат Лучано Піцура"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-dentalknysh-2024-2.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат 2024"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/dental-certificate-borusevych-2024-1042-101667-4.jpg",
+          "alt": "Сертифікат лікар-стоматолог-хірург Любомир Борусевич, 4"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-dentalknysh-2023-2.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат СНЩС 2023"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-dentalknysh-25.jpg",
+          "alt": "Сертифікат Лікар-стоматолог-хірург Любомир Борусевич Рентгенодіагностика"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/dental-certificate-borusevich-2024-1042-01667.jpg",
+          "alt": "Сертифікат лікар-стоматолог-хірург Любомир Борусевич, 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/dental-certificate-borusevych-2024-1042-101667-6.jpg",
+          "alt": "Сертифікат лікар-стоматолог-хірург Любомир Борусевич, 6"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/dental-certificate-borusevich-2024-1042-101667-2.jpg",
+          "alt": "Сертифікат лікар-стоматолог-хірург Любомир Борусевич, 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-dentalknysh-2025.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат 2021"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-dentalknysh-2023.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат 23-2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-dentalknysh-2019.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат 2019"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-2018.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат 2018"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-dentalknysh-28.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-2022.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат 2022"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/dental-certificate-borusevych-2024-1042-101667-3.jpg",
+          "alt": "Сертифікат лікар-стоматолог-хірург Любомир Борусевич, 3"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/sertyfikat-borusevych-lyubomyr-dentalknysh-2024.jpg",
+          "alt": "Лікар-стоматолог-хірург Любомир Борусевич сертифікат 2024"
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "priceRefs": [
+    "vudalyty-zub-cina",
+    "price-implants-ua",
+    "koronky-viniry-protezy-na-zuby-lviv-ciny"
+  ],
+  "doctors": [
+    "borusevych"
+  ],
+  "related": [
+    "/xirurgiya/",
+    "/vidalennya-zubiv/",
+    "/implantaciya-zybiv/",
+    "/synuslifting/",
+    "/vidguki/"
+  ]
+}

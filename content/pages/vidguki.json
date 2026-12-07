@@ -1,0 +1,693 @@
+{
+ "path": "/vidguki/",
+ "kind": "gallery",
+ "category": "clinic",
+ "metaTitle": "Відгуки | Стоматологія DentalKnysh, Львів",
+ "metaDescription": "Відгуки пацієнтів стоматології DentalKnysh у Львові: відеовідгуки, фото відгуки, відгуки з Google та Instagram про імплантацію, вініри, брекети, лікування.",
+ "breadcrumb": [
+  {
+   "label": "Інфо",
+   "href": "/info/"
+  }
+ ],
+ "eyebrow": "Що кажуть пацієнти",
+ "h1": "Відгуки DentalKnysh",
+ "lead": "Відгуки про лікарів стоматологічної клініки DentalKnysh: відео, фото, Google та Instagram. Нижче ми розмістили частину відгуків про нашу роботу.",
+ "toc": true,
+ "sections": [
+  {
+   "type": "text",
+   "id": "chomu-vazhlyvo",
+   "title": "Чому важливо читати відгуки",
+   "paragraphs": [
+    "Використовуючи відгуки, можна визначити взаємовідносини між пацієнтами та персоналом клініки. Хороші відгуки – це завжди гідний рівень обслуговування та якості послуг.",
+    "Ви навряд чи довірили б своє здоров’я дилетантам. У нашій роботі вирішення проблем наших пацієнтів на першому місці. Можете бути впевненими в якості роботи та використовуваних матеріалів.",
+    "Дивіться, читайте, слухайте та ласкаво просимо!"
+   ]
+  },
+  {
+   "type": "videos",
+   "id": "video-vidguky",
+   "title": "Відео відгуки",
+   "items": [
+    {
+     "url": "https://youtube.com/shorts/4l_tL3sPlPE",
+     "title": "Відео відгук на встановлення керамічних вінірів в DentalKnysh 2026-07-21",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/07/video-vidguk-na-vstanovlennya-keramichnyh-viniriv-v-dentalknysh-2026-07-21.webp",
+      "alt": "Відео відгук на встановлення керамічних вінірів в DentalKnysh 2026-07-21"
+     }
+    },
+    {
+     "url": "https://youtube.com/shorts/_q_mcKYyDdg",
+     "title": "Відео відгук пацієнта з Нью Йорку, 8 вінірів, DentalKnysh Львів, 2023-12-29",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/12/video-review-8-ceramic-veneers-dentalknysh-2023-12-29-video.jpg",
+      "alt": "Відео відгук пацієнта з Нью Йорку, 8 вінірів, DentalKnysh Львів, 2023-12-29"
+     }
+    },
+    {
+     "url": "https://www.instagram.com/p/C7ZRVf_NoyX/",
+     "title": "Відео відгук імплантація зубів DentalKnysh 2024-05-26",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/05/video-vidguk-implantaciya-zubiv-dentalknysh-pani-z-polshi-2024-05-26-inst.jpg",
+      "alt": "Відео відгук імплантація зубів DentalKnysh 2024-05-26"
+     }
+    },
+    {
+     "url": "https://www.instagram.com/p/DJHLYtqNHz3/",
+     "title": "Відео відгук з імплантації зубів Львів DentalKnysh 2025-05-04",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/video-vidguk-implantaciya-zubiv-lviv-dentalknysh-2025-05-02.jpg",
+      "alt": "Відео відгук з імплантації зубів Львів DentalKnysh 2025-05-04"
+     }
+    },
+    {
+     "url": "https://www.instagram.com/p/C9kTB7ut-U5/",
+     "title": "Відео відгуки імплантація зубів в ДенталКниш 2024-07-23",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/07/video-vidguk-implantacziya-v-dentalknysh-2024-07-23.jpg",
+      "alt": "Відео відгуки імплантація зубів в ДенталКниш 2024-07-23"
+     }
+    },
+    {
+     "url": "https://youtu.be/oYKixUIPAHM",
+     "title": "Відео відгук: Гнатологія, вініри, DentalKnysh",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/video-vidguk-dentalknysh-2023-03-24.jpg",
+      "alt": "Відео відгук DentalKnysh вініри гнатологія 2023-03-24"
+     }
+    },
+    {
+     "url": "https://www.instagram.com/reel/C3k-jT4N-K4/",
+     "title": "Відео відгук DentalKnysh 2024-02-20",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/03/video-vidguk-dentalknysh-2024-02-20.jpg",
+      "alt": "Відео відгук DentalKnysh 2024-02-20"
+     }
+    },
+    {
+     "url": "https://youtu.be/6jTcAKVQqrI",
+     "title": "Відео відгук DentalKnysh ортодонт ортопед 2023-12-04",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/12/video-vidguk-dentalknysh-ortodont-ortoped-2023-12-04.jpg",
+      "alt": "Відео відгук DentalKnysh ортодонт ортопед 2023-12-04"
+     }
+    },
+    {
+     "url": "https://youtu.be/JUYjsc60I14",
+     "title": "Відгук ортодонт DentalKnysh 2024-11-20",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/11/vidguk-dentalknysh-2024-11-20.jpg",
+      "alt": "Відгук ортодонт DentalKnysh 2024-11-20"
+     }
+    },
+    {
+     "url": "https://youtube.com/shorts/8CG_1SOxJCc",
+     "title": "Відгук, гнатолог",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/11/video-vidguk-z-gnatologiyi-dentalknysh.jpg",
+      "alt": "відео відгук DentalKnysh гнатолог, лікування скронево нижньо щелепного суглобу Львів"
+     }
+    },
+    {
+     "url": "https://youtu.be/GfC12CBKJZA",
+     "title": "Відеовідгук DentalKnysh, 2022-02-25",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-dentalknysh-2022-02-25.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2022-02-25"
+     }
+    },
+    {
+     "url": "https://youtube.com/shorts/yu9U65S1NNc",
+     "title": "Відео відгук: дитина на прийомі в DentalKnysh 2023-10-28",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/10/video-vidguk-dytyna-na-pryjomi-dentalknysh-2023-10-28.jpg",
+      "alt": "Відео відгук: дитина на прийомі в DentalKnysh 2023-10-28"
+     }
+    },
+    {
+     "url": "https://youtube.com/shorts/78YW9ehxES8",
+     "title": "Відео відгук DentalKnysh 2023-03-22",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/video-vidguk-dentalknysh-2023-03-22.jpg",
+      "alt": "Відео відгук DentalKnysh 2023-03-22"
+     }
+    },
+    {
+     "url": "https://youtu.be/LU54m09aYW0",
+     "title": "Відеовідгук DentalKnysh, 2022-03-13",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-dentalknysh-2022-03-13.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2022-03-13"
+     }
+    },
+    {
+     "url": "https://youtu.be/fb4vJ7QiB_Y",
+     "title": "Відеовідгук DentalKnysh, 2023-01-22",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-dentalknysh-2023-01-22.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2023-01-22"
+     }
+    },
+    {
+     "url": "https://www.youtube.com/shorts/rRvlGXxNhBw",
+     "title": "Відеовідгук DentalKnysh, 2023-05-03",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-dentalknysh-2023-05-03.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2023-05-03"
+     }
+    },
+    {
+     "url": "https://www.instagram.com/p/CrTV50HgkG_/",
+     "title": "Відеовідгук DentalKnysh, 2023-04-17",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/video-vidguk-dentalknysh-2023-04-17.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2023-04-17"
+     }
+    },
+    {
+     "url": "https://www.youtube.com/shorts/ozyESyirV1E",
+     "title": "Відеовідгук DentalKnysh, 2022-05-30",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-dentalknysh-2022-05-30.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2022-05-30"
+     }
+    },
+    {
+     "url": "https://www.youtube.com/shorts/_fSdIogDgw0",
+     "title": "Відеовідгук DentalKnysh, 2022-05-15",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-dentalknysh-2022-05-15.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2022-05-15"
+     }
+    },
+    {
+     "url": "https://youtu.be/lYuWB8CHTvw",
+     "title": "Відеовідгук DentalKnysh, 2023-01-15",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-dentalknysh-2023-01-15.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2023-01-15"
+     }
+    },
+    {
+     "url": "https://www.instagram.com/p/DBIpo4VNnvI/",
+     "title": "Відео відгук стоматологія DentalKnysh 2024-10-15",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/10/vidguk-stomatologiya-dentalknysh-2024-10-15.jpg",
+      "alt": "Відео відгук стоматологія DentalKnysh 2024-10-15"
+     }
+    },
+    {
+     "url": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/video-vidguk-dentalknysh-2023-04-03.mp4",
+     "title": "Відеовідгук DentalKnysh, 2023-04-03",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/video-vidguk-dentalknysh-2023-04-04-pl.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2023-04-03"
+     }
+    },
+    {
+     "url": "https://youtube.com/shorts/Yn904XU4lNU",
+     "title": "Відео відгук DentalKnysh 2023-03-23",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/video-vidguk-dentalknysh-2023-03-23.jpg",
+      "alt": "Відео відгук DentalKnysh 2023-03-23"
+     }
+    },
+    {
+     "url": "https://www.youtube.com/shorts/iCLhWfcZQ9M",
+     "title": "Відеовідгук DentalKnysh, 2022-03-28",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-dentalknysh-2022-03-28.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2022-03-28"
+     }
+    },
+    {
+     "url": "https://www.youtube.com/shorts/1ES8LTK9MUM",
+     "title": "Відеовідгук DentalKnysh, 2022-06-30",
+     "thumb": {
+      "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-dentalknysh-2022-06-30.jpg",
+      "alt": "Відеовідгук DentalKnysh, 2022-06-30"
+     }
+    }
+   ]
+  },
+  {
+   "type": "links",
+   "id": "youtube",
+   "title": "Більше відеовідгуків",
+   "items": [
+    {
+     "title": "Більше відео відгуків в YouTube",
+     "href": "https://www.youtube.com/channel/UC-Lk5SslZtuizlGBCIt4fgA"
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "google-vidguky",
+   "title": "Google відгуки",
+   "intro": "[Більше відгуків читати в Google](https://maps.app.goo.gl/cMPHv6FtUeVNgujT9)",
+   "items": [
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/06/dentalknish-rating-on-google-maps.webp",
+     "alt": "Рейтинг DentalKnysh на Google Maps"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-gugl-stomatologiya-dentalknysh-2_1.jpg",
+     "alt": "відгуки гугл стоматологія dentalknysh 2"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/15-246.jpg",
+     "alt": "відгуки гугл стоматологія dentalknysh 6"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-gugl-stomatologiya-dentalknysh-3_1.jpg",
+     "alt": "відгуки гугл стоматологія dentalknysh 3"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-gugl-stomatologiya-dentalknysh-4_1.jpg",
+     "alt": "відгуки гугл стоматологія dentalknysh 4"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-gugl-stomatologiya-dentalknysh-5_1.jpg",
+     "alt": "відгуки гугл стоматологія dentalknysh 5"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/15-245.jpg",
+     "alt": "відгуки гугл стоматологія dentalknysh 7"
+    }
+   ]
+  },
+  {
+   "type": "reviews",
+   "id": "vidguk-symeon",
+   "title": "Відгук пацієнта з Великобританії",
+   "items": [
+    {
+     "author": "Симеон",
+     "text": "Привіт, мене звати Симеон, я приїхав до Львова в Україні з Великобританії на початку вересня 2023 року для імплантації зубів. Мій пасинок, який живе в Україні, провів багато досліджень, щоб знайти хірурга-стоматолога з повагою. Після контактів із численними закладами він нарешті знайшов ДенталКниш у Львові.\n\nПодібно до будь-якої подорожі в іншу країну на лікування, це може викликати у вас почуття невпевненості та страху, що все може піти не так, як ви планували, особливо коли ви витрачаєте кілька тисяч фунтів на лікування.\n\nАле після зустрічі з моїм майбутнім хірургом-стоматологом Ігорем Ігоровичем Книшем мої побоювання явно не виправдалися. Було обговорено та впроваджено чіткий план догляду.\n\nМені встановили дванадцять імплантів, шість на верхній і шість на нижній щелепі. Це все йшло за планом і насправді не так болісно чи не так неприємно, як ви могли собі уявити, я був абсолютно здивований. Ці імплантати повинні були бути на місці протягом чотирьох місяців, щоб забезпечити зрощення кісток; встановлено тимчасові зубні протези.\n\nЯ повернувся в Україну в січні 2024 року на виготовлення та встановлення постійних зубів. Вони були виготовлені з цирконію, і це мені порадив Ігор. Кінцеві результати приголомшливі (перегляньте зображення). Я просто в захваті.\n\nDentalKnysh — це універсальна стоматологічна хірургія, де ви зможете вирішити будь-які ваші стоматологічні потреби, увесь персонал дуже професійний і надзвичайно приємний. Ігор Книш молодий, але надзвичайно талановитий і чудовий хірург, і я можу з упевненістю сказати, що такої якісної роботи за такі низькі ціни ви не отримаєте більше ніде в Україні.\n\nСимеон.",
+     "source": "Імплантація зубів, пацієнт з Великобританії",
+     "images": [
+      {
+       "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/vidguk-implantacziya-zubiv-lviv-dentalknysh-2024-02-17-photo-of-text.jpg",
+       "alt": "Відгук імплантація зубів в ДенталКниш 2024-02-17 скан"
+      },
+      {
+       "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/vidguk-implantacziya-zubiv-lviv-dentalknysh-2024-02-17.jpg",
+       "alt": "Відгук імплантація зубів в ДенталКниш 2024-02-17 фото"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "foto-vidguky",
+   "title": "Фото відгуки",
+   "intro": "[Більше відгуків в Instagram](https://www.instagram.com/dentalknysh/)",
+   "items": [
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-dentalknysh-2022-04-12.jpg",
+     "alt": "Відгук DentalKnysh"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/06/vidguk-dentalknysh-2026-06-15.webp",
+     "alt": "Відгук DentalKnysh 2026-06-15"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/vidguk-keramichni-viniry-v-dentalknysh-2025-12-03-foto.jpeg",
+     "alt": "Відгук з інстаграму подяка DentalKnysh за гарні зубки 2025-12-03"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/12/vidguk-vydalennya-zubiv-koronky-likuvannya-kanaliv-v-dentalknysh-2025-12-03-skrin.jpeg",
+     "alt": "Відгук лікування зубів в DentalKnysh 2025-12-01"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/09/vidguk-dentalknysh-2025-09-01.jpg",
+     "alt": "Відгук DentalKnysh в інстаграм 2025-09-01"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/vidguk-likar-kushinskiy-dentalknysh-2025-06-28.jpeg",
+     "alt": "Стоматолог ендодонтист DentalKnysh Кушинський Дмитро відгук 2025-06-28, фото з пацієнтом"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/vidguk-kushinskiy-dentalknysh-2025-06-28.jpg",
+     "alt": "Стоматолог ендодонтист DentalKnysh Кушинський Дмитро відгук в інстаграм, 2025-07-06"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/pegas.jpg",
+     "alt": "Павло Наконечний та Пегас",
+     "caption": "Павло Наконечний та Пегас. Пегас – це пес, який чемно чекав свого господаря. В кадр Пегас не потрапив, тому взяли його фото на сторінці пацієнта в Інстаграм. Дякуємо, що завітали до нас!"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/04/vidguky-dentalknysh-2025-04-04.jpg",
+     "alt": "Відгук лікування в DentalKnysh 2025-04-04"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/dytyachyj-stomatolog-lviv-vidguky.jpg",
+     "alt": "Дитячий лікар стоматолог Львів DentalKnysh відгук 2025-02-16"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/01/vidguk-keramichni-viniry-dentalknysh-2025-01-13.jpeg",
+     "alt": "Відгук керамічні вініри в DentalKnysh 2025-01-13"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/03/vidguk-brekety-dentalknysh-2025-03-14.jpg",
+     "alt": "Відгук брекети стоматологія DentalKnysh 2025-03-14"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/01/vidguk-dytyachiy-stomatolog-lviv-dentalknysh-2025-01-18.jpg",
+     "alt": "Дитячий стоматолог Львів відгук DentalKnysh 2025-01-18"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/vidguk-stomatologiya-dentalknysh-lviv-2025-02-16.jpg",
+     "alt": "Стоматолог Львів DentalKnysh відгук 2025-02-16"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/vidguk-dytyachiy-likar-stomatolog-dentalknysh-lviv-2025-02-16.jpg",
+     "alt": "Дитячий лікар стоматолог DentalKnysh відгук 2025-02-16"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/vidguk-stomatologiya-dentalknysh-2024-06-29.jpg",
+     "alt": "Відгук Стоматологія DentalKnysh 2024-06-29"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/03/vidguk-stomatologiya-dentalknysh-2025-03-14.jpg",
+     "alt": "Відгук стоматологія DentalKnysh 2025-03-14"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/01/vidguk-dentalknysh-lviv-2024-06-12.jpg",
+     "alt": "Відгук керамічні вініри в DentalKnysh 2024-06-12"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/01/vidguk-keramichni-viniry-dentalknysh-2025-01-15.jpg",
+     "alt": "Відгук керамічні вініри в DentalKnysh 2025-01-15"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/07/vidguky-keramichni-viniry-lviv-dentalknysh-2024-07-15.jpg",
+     "alt": "Фото відгук керамічні вініри DentalKnysh Львів 2024-07-16"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/07/vidguky-keramichni-viniry-lviv-dentalknysh-2024-07-16.jpg",
+     "alt": "Фото відгук керамічні вініри DentalKnysh Львів 2024-07-18"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/07/foto-zvit-keramichni-viniry-dentalknysh-lviv-2024-07-17.jpg",
+     "alt": "Фото відгук керамічні вініри DentalKnysh Львів 2024-07-16 фото"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/07/foto-zvit-keramichni-viniry-dentalknysh-lviv-2024-07-17-foto-1.jpg",
+     "alt": "Фото відгук керамічні вініри DentalKnysh Львів 2024-07-16 фото звіт",
+     "caption": "Керамічні вініри. Дякуємо нашій пацієнтці за дозвіл на розміщення фото!"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/06/brekety-dentalknysh-lviv-vidguky-2024-06-24.jpg",
+     "alt": "Брекети в DentalKnysh відгуки 2024-06-25"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/05/vidguk-brekety-ortodont-dentalknysh-2024-05-28.jpg",
+     "alt": "Відгук брекети ортодонт Львів DentalKnysh 2024-05-28"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/03/vidguk-v-instagram-keramichni-viniry-verhnya-shhelepa-ta-vidbilyuvannya-nyzhni-zuby-dentalknysh-2024-03-02.jpg",
+     "alt": "Відгук: керамічні вініри - верхня щелепа та відбілювання - нижні зуби, DentalKnysh 2024-03-02"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/03/vidguk-vydalennya-4-zubiv-v-dentalknysh-2024-03-15.jpg",
+     "alt": "Відгук про видалення 4 зубів за один візит в DentalKnysh 2024-03-14"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/vidguk-implantacziya-zubiv-lviv-dentalknysh-2024-02-17-photo-of-text-439x1536.jpg",
+     "alt": "Відгук імплантація зубів в ДенталКниш 2024-02-17 скан"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/02/vidguk-implantacziya-zubiv-lviv-dentalknysh-2024-02-17.jpg",
+     "alt": "Відгук імплантація зубів в ДенталКниш 2024-02-17 фото"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/09/vidguk-keramichni-viniry-dentalknysh-2023-09-20.jpg",
+     "alt": "Відгук керамічні вініри DentalKnysh 2023-09-19"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/01/vidguk-dentalknysh-2024-01-18-ishuk-oksana.jpg",
+     "alt": "Відгук лікування зубів, імплантація в DentalKnysh 2024-01-19"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/01/vidguk-implantacziya-verhnoyi-shhelepy-dentalknysh-2024-01-09.jpg",
+     "alt": "Відгук імплантація верхньої щелепи (14 цирконієвих коронок на 6 імплантах) DentalKnysh 2024-01-09"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/10/dentalknysh-vidguk-2023-10-10.jpg",
+     "alt": "ендодонтичне лікування dentalknysh відгук 2023-10-10"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/10/ortodont-sheluhina-valeriya-lviv-dentalknysh-vidguk-2023-10-16-part1.jpg",
+     "alt": "Відгук від 2023-10-16 на роботу ортодонта - Валерія Шелухіна, DentalKnysh, Львів), частина 1"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/10/vidguk-ortodont-lviv-dentalknysh-2023-10-16-part3.jpg",
+     "alt": "Відгук від 2023-10-16 на роботу ортодонта - Валерія Шелухіна, DentalKnysh, Львів), частина 4"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/10/vidguk-ortodont-lviv-dentalknysh-2023-10-16-part4.jpg",
+     "alt": "Відгук від 2023-10-16 на роботу ортодонта - Валерія Шелухіна, DentalKnysh, Львів), частина 3"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/10/ortodont-sheluhina-valeriya-lviv-dentalknysh-vidguk-2023-10-16-part2.jpg",
+     "alt": "Відгук від 2023-10-16 на роботу ортодонта - Валерія Шелухіна, DentalKnysh, Львів), частина 2"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/06/foto-vidguk-instagram-dentalknysh-2023-06-08.jpg",
+     "alt": "Відгук ортодонтія в DentalKnysh 2023-06-08"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/06/foto-vidguk-instagram-dentalknysh-2023-06-09.jpg",
+     "alt": "Відгук вініри в DentalKnysh 2023-06-09"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/08/vidguk-keramichni-viniry-dentalknysh-2023-07-30.jpg",
+     "alt": "Фото відгук DentalKnysh"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/dentalknysh-foto-vidguk-viniry-2023-03-12.jpg",
+     "alt": "DentalKnysh фото відгук вініри 2023-03-12"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/02/vidguk-implantaciya-2023-02-06.jpg",
+     "alt": "Відгук імплантація в DentalKnysh 2023-02-06"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/vidguk-dentalknysh-2023-04-02.jpg",
+     "alt": "Відгук імплантація в DentalKnysh 2023-04-03"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/10/foto-zvit-viniry-21-sht-1-2022-09-29.jpg",
+     "alt": "Відгук DentalKnysh: 2022-09-29 керамічні вініри"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/vidguk-viniry-8-sht-dentalknysh-2023-04-03-foto1.jpg",
+     "alt": "Відгук вініри в DentalKnysh 2023-04-04"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/10/foto-zvit-viniry-25-sht-1-2022-09-30-1.jpg",
+     "alt": "Відгук DentalKnysh: 2022-09-30 керамічні вініри"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/gnatologiya-viniry-vidguk-2023-02-28-dentalknysh.jpg",
+     "alt": "Фото відгук DentalKnysh"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/01/fotozvit-keramichni-viniry-10sht-2023-01-25-foto-1-vidguk.jpg",
+     "alt": "Фото відгук DentalKnysh"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/foto-vidguky-dentalknysh-1.jpg",
+     "alt": "Фото відгук DentalKnysh"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-2_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-1"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-1_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-2"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-5_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-3"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-3_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-4"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-8_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-5"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-4_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-6"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-6_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-7"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-7_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-8"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-30_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-30"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-31_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-31"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-29_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-29"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-28_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-28"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-32_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-32"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-33_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-33"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-34_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-34"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-11_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-11"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-10_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-10"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-9_1.jpg",
+     "alt": "Фото відгук DentalKnysh"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-35_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-36"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-12_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-12"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-13_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-13"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-14_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-14"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-15_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-15"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-16_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-16"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-36_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-36"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-37_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-37"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-38_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-38"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-17_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-17"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-19_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-18"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-18_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-19"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-40_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-40"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-41_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-41"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-42_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-42"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-43_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-43"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-27_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-27"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/foto-vidguky-dentalknysh-2.jpg",
+     "alt": "Фото відгук Дентал Книш"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-22_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-22"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-23_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-23"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-20_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-20"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-26_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-26"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-44_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-44"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-25_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-25"
+    },
+    {
+     "src": "https://dentalknysh.com.ua/wp-content/uploads/2022/01/vidguky-stomatologiya-dentalknysh-24_1.jpg",
+     "alt": "Відгуки-стоматологія-DentalKnysh- Стуса-24-24"
+    }
+   ]
+  }
+ ],
+ "faq": [],
+ "priceRefs": [],
+ "doctors": [],
+ "related": [
+  "/pro-nas/",
+  "/likari-stomatologiyi-dentalknysh-lviv/",
+  "/viniry/",
+  "/implantaciya-zybiv/",
+  "/kontakty/"
+ ]
+}

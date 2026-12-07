@@ -1,0 +1,109 @@
+{
+ "path": "/info/",
+ "kind": "info",
+ "category": "clinic",
+ "metaTitle": "Інфо – Стоматологія DentalKnysh, Львів",
+ "metaDescription": "Інформація про стоматологію DentalKnysh у Львові, вул. Стуса, 24: лікарі, відгуки, контакти, ціни, послуги, блог, FAQ, курси для лікарів та інтернет-магазин.",
+ "breadcrumb": [],
+ "eyebrow": "Інфо DentalKnysh",
+ "h1": "Інфо",
+ "lead": "Інформація щодо стоматологічної клініки DentalKnysh у Львові на Стуса, 24: про лікарів, спеціалізацію, досвід, рейтинги, відгуки, оцінки, сертифікати. Посилання на нашу Академію – курси для стоматологів по вінірах, імплантації, гнатології, а також товари в нашому інтернет-магазині.",
+ "sections": [
+  {
+   "type": "links",
+   "id": "rozdily",
+   "title": "Розділи",
+   "items": [
+    {
+     "title": "Про DentalKnysh",
+     "text": "Лікарі, спеціалізація, досвід",
+     "href": "/pro-nas/"
+    },
+    {
+     "title": "Відгуки",
+     "text": "Що про нас пишуть та говорять",
+     "href": "/vidguki/"
+    },
+    {
+     "title": "Контакти",
+     "text": "Телефони, адреса, месенджери",
+     "href": "/kontakty/"
+    },
+    {
+     "title": "Курси для стоматологів",
+     "text": "Чому можна навчитися у нас",
+     "href": "https://academy.dentalknysh.com.ua"
+    },
+    {
+     "title": "Блог",
+     "text": "Цікава інформація по стоматології",
+     "href": "/blog/"
+    },
+    {
+     "title": "Запитання та відповіді",
+     "text": "Поширені запитання пацієнтів",
+     "href": "/zapytannya-ta-vidpovidi-po-stomatologii/"
+    },
+    {
+     "title": "Послуги",
+     "text": "Які послуги надаємо",
+     "href": "/vsi-poslugi/"
+    },
+    {
+     "title": "Ціни",
+     "text": "Скільки коштують наші послуги",
+     "href": "/cini/"
+    },
+    {
+     "title": "Інтернет-магазин",
+     "text": "Асортимент товарів",
+     "href": "https://store.dentalknysh.com.ua"
+    }
+   ]
+  },
+  {
+   "type": "links",
+   "id": "korysne",
+   "title": "Корисне",
+   "items": [
+    {
+     "title": "Калькулятор імплантацій",
+     "href": "/calkulator-vartosti-implantacii-zubiv-pid-kluch/"
+    },
+    {
+     "title": "Лікарі DentalKnysh",
+     "href": "/likari-stomatologiyi-dentalknysh-lviv/"
+    },
+    {
+     "title": "Публічний договір-оферта",
+     "href": "/publichnij-dogovir-oferta-2/"
+    },
+    {
+     "title": "Політика конфіденційності",
+     "href": "/privacy/"
+    },
+    {
+     "title": "Оплата, надання послуг та повернення",
+     "href": "/oplata-y-povernennya/"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "pdf-gaid",
+   "title": "Отримати PDF на e-mail",
+   "text": "Залиште свої контакти, і ми надішлемо вам гайд, який допоможе уникнути помилок та зайвих витрат при виборі стоматолога.",
+   "tone": "info"
+  }
+ ],
+ "faq": [],
+ "priceRefs": [],
+ "doctors": [],
+ "related": [
+  "/pro-nas/",
+  "/vidguki/",
+  "/kontakty/",
+  "/cini/",
+  "/zapytannya-ta-vidpovidi-po-stomatologii/"
+ ]
+}

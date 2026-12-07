@@ -1,0 +1,312 @@
+{
+  "path": "/stomatolog-implantolog-lviv-vidguky/",
+  "kind": "doctor",
+  "doctorId": "knysh-ii",
+  "category": "implant",
+  "metaTitle": "Стоматолог імплантолог Львів: відгуки — Ігор Книш",
+  "metaDescription": "Стоматолог-імплантолог у Львові Ігор Ігорович Книш: щотижневі операції з імплантації, навчання у провідних лікарів, сертифікати, відео-відгуки та фото-звіти.",
+  "breadcrumb": [
+    {
+      "label": "Імплантація зубів",
+      "href": "/implantaciya-zybiv/"
+    }
+  ],
+  "eyebrow": "Імплантація зубів",
+  "h1": "Стоматолог імплантолог у Львові: відгуки",
+  "lead": "DentalKnysh спеціалізується на імплантації зубів. Наші імплантологи роблять по декілька операцій на тиждень, тому мають великий досвід з імплантації.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-implantolog-hirurg-lviv-igor-knysh-dentalknysh.jpg",
+    "alt": "Стоматолог-імплантолог Ігор Ігорович Книш, Львів"
+  },
+  "facts": [
+    {
+      "value": "10+ років",
+      "label": "досвіду в імплантації"
+    }
+  ],
+  "toc": true,
+  "sections": [
+    {
+      "type": "text",
+      "id": "pro-likarya",
+      "title": "Знайомтеся: Ігор Ігорович Книш",
+      "paragraphs": [
+        "Головний лікар стоматологічної клініки DentalKnysh, лікар-стоматолог-хірург, імплантолог з досвідом понад 10 років. Кожного тижня проводить операції з імплантації зубів.",
+        "У нас є багато фотоматеріалів про імплантацію, а також відео-відгуки пацієнтів, які ставили імпланти в нашій клініці."
+      ]
+    },
+    {
+      "type": "quote",
+      "id": "slovo-likarya",
+      "text": "Раніше, щоб відновити втрачений зуб, доводилося обпилювати сусідні здорові зуби, щоб зафіксувати мостоподібний протез. Зараз немає необхідності руйнувати здорові зуби, щоб відновити втрачений. Термін служби мостів набагато менший, ніж в імплантів, тому з часом доводилося робити нові мости — це було затратно і за грошима, і за часом. Імпланти дозволили повертати не тільки зовнішній вигляд відновлених зубів, а й функціональність: імпланти можна навантажувати більше, ніж мости.",
+      "author": "Ігор Ігорович Книш"
+    },
+    {
+      "type": "text",
+      "id": "osvita",
+      "title": "Освіта",
+      "paragraphs": [
+        "Ігор Ігорович Книш навчався у Львові в ЛНМУ ім. Данила Галицького на стоматологічному факультеті.",
+        "Окрім щоденного розвитку практичних навичок під час операцій з імплантації зубів, кісткової пластики та синус-ліфтингу протягом останніх 10 років, Ігор Ігорович постійно вдосконалюється в напрямі імплантації: регулярно проходить курси підвищення кваліфікації в Україні та за кордоном, а також у суміжних напрямах."
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "sertyfikaty",
+      "title": "Сертифікати",
+      "intro": "Більше сертифікатів Ігоря Ігоровича можна побачити у нас в клініці.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/sertyfikat-igor-igorovych-knysh-z-estetychnoi-stomatologii-2026-7-05-n1.webp",
+          "alt": "Сертифікат з естетичної стоматології Ігор Ігорович Книш 05.07.2026"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/sertyfikat-igor-igorovych-knysh-z-implantacii-2026-10-30-n1.webp",
+          "alt": "Сертифікат з імплантації Ігор Ігорович Книш 30.10.2026, с1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/sertyfikat-igor-igorovych-knysh-z-implantacii-2026-10-30-n2.webp",
+          "alt": "Сертифікат з імплантації Ігор Ігорович Книш 30.10.2026, с2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-knysh-igor-igorovych-11.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-knysh-igor-igorovych-15.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 4"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/06/sertyfikat-igor-igorovych-knysh-2025-06-30.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 7"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-knysh-igor-igorovych-12.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-knysh-igor-igorovych-16.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 5"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-knysh-igor-igorovych-14.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 3"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/06/sertyfikat-igor-igorovych-knysh-2025-06-29.jpg",
+          "alt": "Сертифікат Ігор Ігорович Книш 2025 рік, 6"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "navchannya",
+      "title": "Навчання у найкращих",
+      "intro": "Ігор Ігорович регулярно відвідує вебінари, майстер-класи та навчання не тільки українських, а й закордонних спеціалістів.",
+      "items": [
+        {
+          "title": "Лучано Піцурра (Luciano Pitzurra)",
+          "meta": "2025",
+          "text": "Теоретично-практичний курс з пародонтології та імплантології від лектора з Італії. Лучано Піцурра працює пародонтологом та імплантологом у Kliniek voor Parodontologie Amsterdam, є докторантом (PhDc) в ACTA в Амстердамі; отримав нагороду EFP за післядипломне дослідження впливу збагаченого тромбоцитами фібрину (PRF) на загоєння ран."
+        },
+        {
+          "title": "White Summer Forum у Львові",
+          "meta": "2025",
+          "text": "Навчання для стоматологів від Паоло Касентіні (Paolo Casentini) на форумі у Львові."
+        },
+        {
+          "title": "Пауло Мало (Paulo Maló)",
+          "text": "Навчання у видатного португальського стоматолога-хірурга, творця методики імплантації All-on-4. Пауло Мало здобув освіту в Лісабонському університеті; у 1995 році розпочав співпрацю зі шведською компанією Nobel Biocare, і саме в рамках цього партнерства народилася методика All-on-4 — прорив у відновленні повної зубної дуги у пацієнтів з повною або майже повною відсутністю зубів."
+        },
+        {
+          "title": "Маріус Штайгман (Marius Steigmann)",
+          "text": "Дводенний теоретично-практичний курс «Моделювання м’яких тканин під час кісткової аугментації». Маріус Штайгман — всесвітньо відомий хірург-стоматолог з Німеччини, профіль — хірургія м’яких тканин та кісткова аугментація. Професор в Університеті Мічигану, Бостонському університеті та Університеті Пенсільванії, почесний професор університету «Карол Давіла» в Бухаресті. В Україні проводить навчання для стоматологів спільно з компанією Up&Do."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "id": "pislya-navchannya",
+      "text": "Постійний розвиток – це основа професіоналізму. Відвідав теоретично-практичний курс з питань пародонтології і імплантології від лектора з Італії, де отримав нові знання та підходи, які вже готовий впроваджувати у своїй клініці. Коли навчаєшся у кращих – стаєш кращим для своїх пацієнтів.",
+      "author": "Ігор Ігорович Книш, після навчання в Luciano Pitzurra"
+    },
+    {
+      "type": "gallery",
+      "id": "navchannya-foto",
+      "title": "Навчання: фото та сертифікати",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/certificate-ihor-knysh-dentalknysh-luciano-pitzurra.jpg",
+          "alt": "Сертифікат Ігоря Ігоровича Книша, 2025, навчання в Luciano Pitzurra",
+          "caption": "Сертифікат Ігоря Книша від Luciano Pitzurra"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/11/luciano-pitzurra-ta-igor-igorovych-knysh-z-dentalknysh.jpg",
+          "alt": "Luciano Pitzurra (ліворуч) та Ігор Книш (праворуч)",
+          "caption": "Luciano Pitzurra (ліворуч) та Ігор Книш (праворуч)"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/ihor-igorovych-knysh-na-white-summer-forum.jpg",
+          "alt": "Хірург імплантолог DentalKnysh Ігор Ігорович Книш на White Summer Forum",
+          "caption": "Хірург імплантолог DentalKnysh Ігор Ігорович Книш на White Summer Forum"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/na-navchanni-v-paolo-casentini.jpg",
+          "alt": "Паоло Касентіні на форумі у Львові",
+          "caption": "Паоло Касентіні на форумі у Львові"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/paolo-casentini-vystup-na-white-summer-forum.jpg",
+          "alt": "Навчання від Паоло Касентіні на White Summer Forum",
+          "caption": "Навчання для стоматологів від Паоло Касентіні на White Summer Forum"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/photo_2025-05-05-22.07.18.jpeg",
+          "alt": "Пауло Мало (ліворуч) і Ігор Ігорович Книш (в середині)",
+          "caption": "Пауло Мало (ліворуч), Ігор Книш (посередині)"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/sertyfikat-pro-navchannya-v-paulo-malo-igor-igorovych-knysh-dentalknysh.jpg",
+          "alt": "Сертифікат Ігоря Ігоровича Книша від Paulo Malo",
+          "caption": "Сертифікат Ігоря Ігоровича Книша про навчання в Пауло Мало"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/06/sertyfikat-igorya-igorovycha-knysha-vid-vsesvitno-vidomogo-likarya-z-nimechchyny-mariusa-shtajgmana.jpg",
+          "alt": "Сертифікат Ігоря Ігоровича Книша з навчання в Маріуса Штайгмана",
+          "caption": "Сертифікат Ігоря Ігоровича Книша з навчання в Маріуса Штайгмана"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/06/igor-igorovych-knysh-na-navchanni-u-mariusa-shtajgmana-2025-06-30.jpg",
+          "alt": "Маріус Штайгман (ліворуч) та Ігор Книш (праворуч)",
+          "caption": "Маріус Штайгман (ліворуч) та Ігор Книш (праворуч)"
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "id": "vidguky",
+      "title": "Стоматолог Імплантолог Львів – Ігор Ігорович Книш – відгуки",
+      "intro": "Ми просимо пацієнтів, які вже пройшли встановлення зубних імплантів, дати не тільки відгук, а й згоду на його публікацію. Завдяки цьому ви можете подивитися відео-відгуки та прийняти зважене рішення.",
+      "items": [
+        {
+          "url": "https://www.instagram.com/p/C9kTB7ut-U5/",
+          "title": "Відео-відгук пацієнта про імплантацію",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/07/video-vidguk-implantacziya-v-dentalknysh-2024-07-23.jpg",
+            "alt": "Стоматолог Імплантолог Львів відео відгук 1"
+          }
+        },
+        {
+          "url": "https://youtu.be/JUYjsc60I14?si=sihwnzC6v7EFDCdM",
+          "title": "Відео-відгук пацієнта про імплантацію",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/11/vidguk-dentalknysh-2024-11-20.jpg",
+            "alt": "Стоматолог Імплантолог Львів відео відгуки 2"
+          }
+        },
+        {
+          "url": "https://www.instagram.com/p/C7ZRVf_NoyX/",
+          "title": "Відео-відгук пацієнта про імплантацію",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/05/video-vidguk-implantaciya-zubiv-dentalknysh-pani-z-polshi-2024-05-26-inst.jpg",
+            "alt": "Стоматолог Імплантолог Львів відео відгук 3"
+          }
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "foto-zvity",
+      "title": "Фото-звіти імплантації зубів",
+      "intro": "Результати лікування в DentalKnysh, імплантація зубів, лікар Ігор Ігорович Книш. Більше фото — на сторінці [Імплантація до/після](/implantaciya-zybiv/implantaciya-zubiv-do-pislya/) або в нашому Instagram.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-implantaciya-zubiv-rezultaty-likuvannya-v-dentalknysh-2025-10-21-foto-1.jpg",
+          "alt": "Фото-звіт: результати лікування в DentalKnysh, імплантація зубів, лікар Ігор Ігорович Книш, 2025-10-21 фото 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-implantaciya-zubiv-rezultaty-likuvannya-v-dentalknysh-2025-10-21-foto-2.jpg",
+          "alt": "Фото-звіт: результати лікування в DentalKnysh, імплантація зубів, лікар Ігор Ігорович Книш, 2025-10-21 фото 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-implantaciya-zubiv-rezultaty-likuvannya-v-dentalknysh-2025-10-21-foto-3.jpg",
+          "alt": "Фото-звіт: результати лікування в DentalKnysh, імплантація зубів, лікар Ігор Ігорович Книш, 2025-10-21 фото 3"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/10/implantaciya-zubiv-lviv-fotpzvit-2024-10-06-foto-1.jpg",
+          "alt": "Фото звіт імплантації зубів 2025, 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/09/2023-09-05-skan-kt-12-implantiv-dentalknysh.jpg",
+          "alt": "Фото звіт імплантації зубів 2025, 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/12/implantaciya-zubiv-dentalknysh-vidguky-foto.jpg",
+          "alt": "Фото звіт імплантації зубів 2025, 3"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "kt",
+      "title": "КТ з імплантації",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/implantaciia-zubiv-v-dentalknysh-2026-06.webp",
+          "alt": "Імплантація зубів в DentalKnysh 2026-06"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/implantaciia-zubiv-v-dentalknysh-2026-09-12.webp",
+          "alt": "Імплантація зубів в DentalKnysh 2026-09-12"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/implantaciia-zubiv-v-dentalknysh-2026-07.webp",
+          "alt": "Імплантація зубів в DentalKnysh 2026-07"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/implantaciia-zubiv-v-dentalknysh-2026-09.webp",
+          "alt": "Імплантація зубів в DentalKnysh 2026-09-08"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/implantaciia-zubiv-v-dentalknysh-2026-08.webp",
+          "alt": "Імплантація зубів в DentalKnysh 2026-08"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/implantaciia-zubiv-v-dentalknysh-2026-09-08.webp",
+          "alt": "Імплантація зубів в DentalKnysh 2026-09-04"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/implantaciia-zubiv-v-dentalknysh-2026-09-01.webp",
+          "alt": "Імплантація зубів в DentalKnysh 2026-09"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/implantaciia-zubiv-v-dentalknysh-2026-09-04.webp",
+          "alt": "Імплантація зубів в DentalKnysh 2026-09-01"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/implantaciia-zubiv-v-dentalknysh-2026-09-20.webp",
+          "alt": "Імплантація зубів в DentalKnysh 2026-09-16"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/10/implantaciia-zubiv-v-dentalknysh-2026-09-16.webp",
+          "alt": "Імплантація зубів в DentalKnysh 2026-09-20"
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "priceRefs": [
+    "price-implants-ua"
+  ],
+  "doctors": [
+    "knysh-ii"
+  ],
+  "related": [
+    "/implantaciya-zybiv/",
+    "/implantaciya-zybiv/implantaciya-zubiv-do-pislya/",
+    "/synuslifting/",
+    "/naroshuvannya-kistky-cina/",
+    "/vidguki/",
+    "/igor-igorovych-knysh/"
+  ]
+}

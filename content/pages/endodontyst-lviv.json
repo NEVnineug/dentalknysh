@@ -1,0 +1,304 @@
+{
+  "path": "/endodontyst-lviv/",
+  "kind": "doctor",
+  "doctorId": "kushynskyi",
+  "category": "therapy",
+  "metaTitle": "Ендодонтист Львів Дмитро Кушинський — DentalKnysh",
+  "metaDescription": "Ендодонтист у Львові Дмитро Кушинський: лікування зубних каналів під мікроскопом, стаж понад 8 років. Сертифікати, фото-звіти, відгуки. DentalKnysh, Стуса, 24.",
+  "breadcrumb": [
+    {
+      "label": "Лікарі",
+      "href": "/likari-stomatologiyi-dentalknysh-lviv/"
+    }
+  ],
+  "eyebrow": "Лікування каналів під мікроскопом",
+  "h1": "Ендодонтист Львів Дмитро Кушинський",
+  "lead": "Лікар-ендодонтист Дмитро Ростиславович Кушинський спеціалізується на лікуванні зубних каналів під мікроскопом. Стаж — понад 8 років.",
+  "heroImage": {
+    "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/05/stomatolog-endodontyst-lviv-dmytro-kushynskyj-dentalknysh.jpg",
+    "alt": "Дмитро Кушинський, ендодонтист у Львові: лікування під мікроскопом"
+  },
+  "facts": [
+    {
+      "value": "8+ років",
+      "label": "стаж"
+    }
+  ],
+  "toc": true,
+  "sections": [
+    {
+      "type": "list",
+      "id": "profil",
+      "title": "Про лікаря",
+      "style": "cards",
+      "items": [
+        {
+          "title": "Спеціалізація",
+          "text": "Лікування зубних каналів під мікроскопом"
+        },
+        {
+          "title": "Освіта",
+          "text": "ЛНМУ ім. Данила Галицького"
+        },
+        {
+          "title": "Стаж",
+          "text": "Понад 8 років"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "id": "perevagy",
+      "title": "Чому DentalKnysh",
+      "style": "check",
+      "items": [
+        {
+          "text": "Без болю"
+        },
+        {
+          "text": "Лікуємо з 1989 року"
+        },
+        {
+          "text": "Подвійна гарантія"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "id": "pro-mikroskop",
+      "text": "Лікування кореневих каналів під мікроскопом без заперечень дає кращі результати. Не в кожній клініці є мікроскоп, але в майбутньому його наявність буде обов’язковою умовою. Чим краще видно поле роботи, тим кращі результати дає лікування. Спочатку для цієї мети стоматологічні крісла доповнювали лампами, але з появою мікроскопів стоматологія вийшла на новий етап розвитку.",
+      "author": "Дмитро Кушинський"
+    },
+    {
+      "type": "videos",
+      "id": "video",
+      "title": "Відео",
+      "items": [
+        {
+          "url": "https://youtu.be/ZedBgu_56kw?si=iW-otJB0W1Sf0ref",
+          "title": "Дмитро Кушинський про ендодонтію та лікування зубних каналів під мікроскопом",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/11/endodont-lviv.jpg",
+            "alt": "Дмитро Кушинський про ендодонтію та лікування зубних каналів під мікроскопом (відео)"
+          }
+        },
+        {
+          "url": "https://youtube.com/shorts/IR5t8wIMTHo?si=E-xv8JgS3fpVD-h0",
+          "title": "Як лікують кореневі канали",
+          "thumb": {
+            "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/yak-likuyut-korenevi-kanaly-video-dentalknysh-2025-02-24.jpg",
+            "alt": "Як лікують кореневі канали, відео"
+          }
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "sertyfikaty",
+      "title": "Сертифікати",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/sertyficate-kushinskyy-12.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат, 12"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/sertyficate-kushinskyy-13.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат, 13"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/sertyficate-kushinskyy-14.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат, 14"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/05/sertyficate-kushinskyy-foto-12.jpeg",
+          "alt": "Лікар-стоматолог-ендодонтист Дмитро Кушинський на навчанні"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-41.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 41"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-42.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 42"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-43.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 43"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-44.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 44"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-45.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 45"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-21.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 21"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-22.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 22"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-23.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 23"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-24.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 24"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-25.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 25"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-26.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 26"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-31.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 31"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-32.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 32"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-34.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 33"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-35.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 34"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/02/sertyfikat-dmytro-kushinskiy-37.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 35"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/endodontist-dmytro-kushinskii-pidvyshennya-kvalifikacii-sertificat-2025-09-29.jpg",
+          "alt": "Ендодонтист Львів Дмитро Кушинський сертифікат 36"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/endodontist-dmytro-kushinskii-pidvyshennya-kvalifikacii-foto.jpg",
+          "alt": "Лікар-стоматолог-ендодонтист Дмитро Кушинський (ліворуч) на навчанні з ендодонтії"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "osvitnya-diyalnist",
+      "title": "Освітня діяльність",
+      "intro": "Дмитро не тільки лікує канали під мікроскопом і постійно підвищує кваліфікацію — він сам навчає інших стоматологів-ендодонтистів.",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/12/navchannya-dlya-stomatologiv-endodontiya-akademiya-dentalknysh-2024-foto-1.jpg",
+          "alt": "Навчання для стоматологів з ендодонтії, DentalKnysh Academy, 2024, фото 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2024/12/navchannya-dlya-stomatologiv-endodontiya-akademiya-dentalknysh-2024-foto-2.jpg",
+          "alt": "Навчання для стоматологів з ендодонтії, DentalKnysh Academy, 2024, фото 2"
+        },
+        {
+          "src": "https://academy.dentalknysh.com.ua/wp-content/uploads/2024/02/endodontiya-kurs-6.jpg",
+          "alt": "Курс з ендодонтії, DentalKnysh Academy"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "foto-zvity",
+      "title": "Фото-звіти",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/04/foto-zvit-endodontychne-likuvannia-v-dentalknysh-2026-04-12.webp",
+          "alt": "Фото-звіт ендодонтичного лікування в DentalKnysh: видалення фрагменту зламаного інструменту, 2026-04-12",
+          "caption": "Фото-звіт ендодонтичного лікування: видалення фрагменту зламаного інструменту, 2026-04-12"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/04/foto-zvit-endodontychne-likuvannia-v-dentalknysh-2026-04-14.webp",
+          "alt": "Фото-звіт ендодонтичного лікування в DentalKnysh: видалення фрагментів зламаного інструменту, 2026-04-14",
+          "caption": "Фото-звіт ендодонтичного лікування: видалення фрагментів зламаного інструменту, 2026-04-14"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/04/foto-zvit-endodontychne-likuvannia-v-dentalknysh-2026-04-15.webp",
+          "alt": "Фото-звіт ендодонтичного лікування в DentalKnysh, до/після, 2026-04-15",
+          "caption": "Фото-звіт ендодонтичного лікування, до/після, 2026-04-15"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2026/04/foto-zvit-endodontychne-likuvannia-v-dentalknysh-2026-04-16.webp",
+          "alt": "Фото-звіт ендодонтичного лікування: до/після, і через рік, DentalKnysh, 2026-04-16",
+          "caption": "Фото-звіт ендодонтичного лікування: до/після, і через рік 2026-04-16"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-endodontychne-likuvannya-2025-10-20-kt-2.jpg",
+          "alt": "Лікування зубних каналів під мікроскопом в DentalKnysh, лікар Дмитро Кушинський 2025-10-21, КТ - 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-endodontychne-likuvannya-2025-10-20-kt-3.jpg",
+          "alt": "Лікування зубних каналів під мікроскопом в DentalKnysh, лікар Дмитро Кушинський 2025-10-21, КТ - 3"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-endodontychne-likuvannya-2025-10-20-kt-4.jpg",
+          "alt": "Лікування зубних каналів під мікроскопом в DentalKnysh, лікар Дмитро Кушинський 2025-10-21, КТ - 4"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-endodontychne-likuvannya-2025-10-20-kt-5.jpg",
+          "alt": "Лікування зубних каналів під мікроскопом в DentalKnysh, лікар Дмитро Кушинський 2025-10-21, КТ - 5"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/10/foto-zvit-endodontychne-likuvannya-2025-10-20-kt-1.jpg",
+          "alt": "Лікування зубних каналів під мікроскопом в DentalKnysh, лікар Дмитро Кушинський 2025-10-21, КТ - 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/likuvannya-pid-mikroskopom-rezultaty-1.jpg",
+          "alt": "Лікування зубних каналів під мікроскопом 1"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/likuvannya-pid-mikroskopom-rezultaty-2.jpg",
+          "alt": "Лікування зубних каналів під мікроскопом 2"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/likuvannya-pid-mikroskopom-rezultaty-3.jpg",
+          "alt": "Лікування зубних каналів під мікроскопом 3"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "vidguky",
+      "title": "Відгуки",
+      "intro": "Більше відгуків — на окремій сторінці [Відгуки](/vidguki/).",
+      "items": [
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/vidguk-likar-kushinskiy-dentalknysh-2025-06-28.jpeg",
+          "alt": "стоматолог ендодонтист DentalKnysh Кушинський Дмитро відгук 2025-07-06, фото з пацієнтом"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2025/07/vidguk-kushinskiy-dentalknysh-2025-06-28.jpg",
+          "alt": "стоматолог ендодонтист DentalKnysh Кушинський Дмитро відгук 2025-07-06, screenshot"
+        },
+        {
+          "src": "https://dentalknysh.com.ua/wp-content/uploads/2023/10/dentalknysh-vidguk-2023-10-10.jpg",
+          "alt": "ендодонтичне лікування dentalknysh відгук 2023-10-10"
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "priceRefs": [
+    "likuvannya-zubiv-pid-microskopom-lviv-ciny"
+  ],
+  "doctors": [
+    "kushynskyi"
+  ],
+  "related": [
+    "/likuvannya-zubiv-pid-mikroscopom-lviv/",
+    "/likuvannya-kanaliv/",
+    "/endodontyche-likuvannya-lviv/",
+    "/endodontyst-lviv-artur-kerestesh/",
+    "/vidguki/"
+  ]
+}

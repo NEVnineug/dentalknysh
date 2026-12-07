@@ -1,0 +1,99 @@
+{
+  "path": "/keramichni-viniry-vidguky/",
+  "kind": "info",
+  "category": "aesthetic",
+  "metaTitle": "Керамічні вініри — відгуки пацієнтів | DentalKnysh",
+  "metaDescription": "Реальні відгуки пацієнтів про керамічні вініри у стоматології DentalKnysh, Львів, вул. Стуса, 24: текстові, фото та відео відгуки, фотозвіти робіт.",
+  "breadcrumb": [{"label": "Керамічні вініри", "href": "/viniry/"}],
+  "eyebrow": "Відгуки",
+  "h1": "Керамічні вініри: відгуки пацієнтів",
+  "lead": "Реальні відгуки пацієнтів, які встановили вініри в DentalKnysh: враження від процедури, сервісу та змін після лікування.",
+  "heroImage": {"src": "https://dentalknysh.com.ua/wp-content/uploads/2022/10/foto-zvit-viniry-25-sht-1-2022-09-30-1.jpg", "alt": "Керамічні вініри — відгук пацієнта DentalKnysh, Львів"},
+  "toc": false,
+  "sections": [
+    {
+      "type": "text",
+      "id": "intro",
+      "title": "Більше, ніж нова усмішка",
+      "paragraphs": [
+        "Встановлення керамічних вінірів — це не просто зміна усмішки, а й впевненість у собі щодня. У DentalKnysh ми допомагаємо пацієнтам втілити мрію про ідеальну посмішку — дбайливо, професійно та з довготривалим результатом."
+      ]
+    },
+    {
+      "type": "reviews",
+      "id": "vidguky",
+      "title": "Що говорять наші пацієнти",
+      "items": [
+        {"author": "Олена, 32 роки", "text": "Довго вагалась, чи робити вініри, але після консультації в Ігоря Ігоровича Книша сумнівів не залишилось. Результат – вау! Посмішка природна, зуби не відрізниш від справжніх. Дякую лікарю Книшу та команді!"},
+        {"author": "Андрій, 40 років", "text": "Хотів вирівняти форму зубів і прибрати старі пломби. Вініри стали ідеальним рішенням. Жодного дискомфорту, і всі запитують, де я так “відпочив”, бо посмішка стала дуже яскравою"},
+        {"author": "Наталя, 27 років", "text": "Для мене головне – натуральність. Я боялась, що буде “ефект пластмаси”, але результат – надзвичайно естетичний. Дуже задоволена, що обрала саме цю клініку"}
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "skriny-vidgukiv",
+      "title": "Відгуки на роботу Ігоря Ігоровича Книша",
+      "intro": "Більше відгуків — у нашому Instagram та на сторінці [Відгуки](/vidguki/).",
+      "items": [
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2022/10/foto-zvit-viniry-21-sht-1-2022-09-29.jpg", "alt": "Керамічні вініри: відгук на роботу Ігоря Ігоровича Книша, скрін з Viber"},
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2022/10/foto-zvit-viniry-21-sht-3-2022-09-29.jpg", "alt": "Керамічні вініри: відгук на роботу Ігоря Ігоровича Книша, фото 2"},
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2022/10/foto-zvit-viniry-21-sht-2-2022-09-29.jpg", "alt": "Керамічні вініри: відгук на роботу Ігоря Ігоровича Книша"}
+      ]
+    },
+    {
+      "type": "list",
+      "id": "chomu-my",
+      "title": "Чому пацієнти обирають DentalKnysh",
+      "style": "check",
+      "items": [
+        {"text": "Спеціалізуємося на встановленні керамічних вінірів"},
+        {"text": "Сучасна цифрова діагностика та моделювання усмішки"},
+        {"text": "Преміальні матеріали (E.max, Zirconia)"},
+        {"text": "Досвідчені лікарі саме в напрямку вінірів, індивідуальний підхід"},
+        {"text": "Зручна локація — Львів, вул. Стуса, 24"},
+        {"text": "Уважний персонал, відкрита, чесна і прозора комунікація"},
+        {"text": "Адекватні ціни"}
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "foto-zvity",
+      "title": "Фотозвіти: керамічні вініри",
+      "intro": "Фотографії реальних кейсів публікуємо за згодою пацієнтів. Більше — на сторінці [Вініри до і після](/viniry-do-pislya/).",
+      "items": [
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/vidguk-viniry-8-sht-dentalknysh-2023-04-03-foto1-1.jpg", "alt": "Відгук пацієнта про керамічні вініри, лікар Ігор Книш, скрін з переписки (з дозволом на публікацію)"},
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/foto-zvit-viniry-8-sht-dentalknysh-2023-04-03-foto3.jpg", "alt": "Керамічні вініри, лікар Ігор Книш, фото 3"},
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/foto-zvit-viniry-8-sht-dentalknysh-2023-04-03-foto4.jpg", "alt": "Керамічні вініри, лікар Ігор Книш, фото 2"},
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/foto-zvit-viniry-8-sht-dentalknysh-2023-04-03-foto2.jpg", "alt": "Керамічні вініри, лікар Ігор Книш, фото 1"},
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/gnatologiya-viniry-vidguk-2023-02-28-dentalknysh.jpg", "alt": "Керамічні вініри — відгук пацієнта DentalKnysh"},
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/01/fotozvit-keramichni-viniry-10sht-2023-01-25-foto-1-vidguk.jpg", "alt": "Відгук на роботу І. І. Книша, скрін переписки"},
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/01/fotozvit-keramichni-viniry-10sht-2023-01-25-foto-2.jpg", "alt": "Керамічні вініри, робота І. І. Книша, фото 2"},
+        {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/01/fotozvit-keramichni-viniry-10sht-2023-01-25-foto-3.jpg", "alt": "Керамічні вініри, робота І. І. Книша, фото 1"}
+      ]
+    },
+    {
+      "type": "videos",
+      "id": "video-vidguky",
+      "title": "Відеовідгуки про керамічні вініри",
+      "items": [
+        {"url": "https://youtu.be/6jTcAKVQqrI", "title": "Відеовідгук: керамічні вініри (1)", "thumb": {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/12/video-vidguk-dentalknysh-ortodont-ortoped-2023-12-04.jpg", "alt": "Керамічні вініри — відеовідгук 1"}},
+        {"url": "https://youtu.be/oYKixUIPAHM", "title": "Відеовідгук: керамічні вініри (2)", "thumb": {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/03/video-vidguk-dentalknysh-2023-03-24.jpg", "alt": "Керамічні вініри — відеовідгук 2"}},
+        {"url": "https://www.instagram.com/p/CrTV50HgkG_/", "title": "Відеовідгук: керамічні вініри (3)", "thumb": {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/video-vidguk-dentalknysh-2023-04-17.jpg", "alt": "Керамічні вініри — відеовідгук 3"}},
+        {"url": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/video-vidguk-dentalknysh-2023-04-03.mp4", "title": "Відеовідгук: керамічні вініри (4)", "thumb": {"src": "https://dentalknysh.com.ua/wp-content/uploads/2023/04/video-vidguk-dentalknysh-2023-04-04-pl.jpg", "alt": "Керамічні вініри — відеовідгук 4"}}
+      ]
+    },
+    {
+      "type": "links",
+      "id": "ciny",
+      "title": "Ціни на керамічні вініри",
+      "items": [
+        {"title": "Прайс на стоматологічні послуги", "text": "Ціни на вініри — у розділі «Ортопедична стоматологія».", "href": "/cini/"},
+        {"title": "Вініри: ціни та види", "href": "/viniry-lviv-ciny/"}
+      ]
+    }
+  ],
+  "priceRefs": ["koronky-viniry-protezy-na-zuby-lviv-ciny"],
+  "doctors": ["knysh-ii"],
+  "related": ["/viniry/", "/viniry-do-pislya/", "/vidguki/", "/viniry-lviv-ciny/"],
+  "cta": {"title": "Хочете також змінити свою усмішку?", "text": "Запишіться на консультацію — ми покажемо, якою може бути ваша майбутня усмішка з вінірами."}
+}
