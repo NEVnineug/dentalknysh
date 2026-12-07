@@ -1,5 +1,6 @@
 // Renders content "sections" (see content/SCHEMA.md) into HTML blocks
-import { esc, attr, md, para, icon, img, imgFull, href, plain, imgInfo } from './util.mjs';
+import { esc, attr, md, para, icon, img, imgFull, href, plain, imgInfo, readJSON } from './util.mjs';
+const SITE = readJSON('content/site.json');
 
 let gid = 0;
 /** 'gallery--portrait' when most photos are vertical (before/after collages), '' otherwise */
@@ -36,7 +37,7 @@ function moreButton(total, limit, label = 'Показати всі фото') {
 const R = {
   text(s) {
     const hasImg = !!s.image;
-    const mapBlock = s.map ? `<div class="map mt-m" data-map="${attr(s.map.embed || '')}">${s.map.image ? img(s.map.image, { sizes: '(min-width: 900px) 40vw, 92vw' }) : ''}<button class="btn btn--white map__btn" type="button">${icon('pin')} Показати карту</button></div>` : '';
+    const mapBlock = s.map ? `<div class="map mt-m" data-map="${attr(s.map.embed || SITE.map.embed)}">${img(s.map.image || SITE.map.image, { sizes: '(min-width: 900px) 40vw, 92vw' })}<button class="btn btn--white map__btn" type="button">${icon('pin')} Показати карту</button></div>` : '';
     return `<div class="textimg${hasImg ? ' has-img' : ''}">
       <div class="prose flow">${head(s)}${para(s.paragraphs)}${s.aside ? `<div class="aside-note">${md(s.aside)}</div>` : ''}${s.link ? `<p><a class="link-arrow" href="${attr(href(s.link.href))}">${esc(s.link.label)} ${icon('arrow')}</a></p>` : ''}${mapBlock}</div>
       ${hasImg ? `<div class="textimg__img">${img(s.image, { sizes: '(min-width: 900px) 38vw, 92vw' })}</div>` : ''}
@@ -74,7 +75,7 @@ const R = {
 
   table(s) {
     const rows = s.rows || [];
-    return `${head(s)}<div class="tablewrap"><table class="dtable">${s.head ? `<thead><tr>${s.head.map((h) => `<th scope="col">${md(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => `<tr${r.join(' ').includes('DentalKnysh') ? ' class="is-highlight"' : ''}>${r.map((c) => `<td>${md(String(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${s.note ? `<p class="table-note">${md(s.note)}</p>` : ''}`;
+    return `${head(s)}<div class="tablewrap" tabindex="0" role="region" aria-label="Таблиця (прокручується горизонтально)"><table class="dtable">${s.head ? `<thead><tr>${s.head.map((h) => `<th scope="col">${md(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => `<tr${r.join(' ').includes('DentalKnysh') ? ' class="is-highlight"' : ''}>${r.map((c) => `<td>${md(String(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${s.note ? `<p class="table-note">${md(s.note)}</p>` : ''}`;
   },
 
   brands(s) {
@@ -109,7 +110,7 @@ const R = {
     const allShots = [...shots, ...photosOnly];
     const g = `g${++gid}`;
     let out = head(s);
-    if (text.length) out += `<div class="reviews">${text.map((r) => `<article class="review"><div class="review__stars" aria-label="Оцінка 5 з 5">${icon('star').repeat(5)}</div><p>${md(r.text)}</p><footer><span class="review__avatar" aria-hidden="true">${esc((r.author || 'П').trim()[0])}</span><span><b>${esc(r.author || 'Пацієнт')}</b>${[r.location, r.source, r.date].filter(Boolean).map(esc).join(' · ')}</span></footer></article>`).join('')}</div>`;
+    if (text.length) out += `<div class="reviews">${text.map((r) => `<article class="review"><div class="review__stars" role="img" aria-label="Оцінка 5 з 5">${icon('star').repeat(5)}</div><p>${md(r.text)}</p><footer><span class="review__avatar" aria-hidden="true">${esc((r.author || 'П').trim()[0])}</span><span><b>${esc(r.author || 'Пацієнт')}</b>${[r.location, r.source, r.date].filter(Boolean).map(esc).join(' · ')}</span></footer></article>`).join('')}</div>`;
     if (allShots.length) {
       const limit = allShots.length > 12 ? 9 : 0;
       out += `<div class="gallery gallery--natural mt-m" data-more-wrap>${galleryItems(allShots, g, { limit })}</div>${moreButton(allShots.length, limit, 'Показати всі відгуки')}`;
@@ -128,7 +129,7 @@ const R = {
   callout(s) {
     const tone = s.tone || 'info';
     const ic = tone === 'promo' ? 'gift' : tone === 'warning' ? 'alert' : 'info';
-    return `<div class="callout callout--${tone}">${icon(ic)}<div>${s.title ? `<h3>${md(s.title)}</h3>` : ''}${para(s.text)}</div></div>${s.image ? `<div class="mt-s" style="max-width:520px;border-radius:12px;overflow:hidden">${img(s.image, { sizes: '520px' })}</div>` : ''}`;
+    return `<div class="callout callout--${tone}">${icon(ic)}<div>${s.title ? `<p class="callout__title">${md(s.title)}</p>` : ''}${para(s.text)}</div></div>${s.image ? `<div class="mt-s" style="max-width:520px;border-radius:12px;overflow:hidden">${img(s.image, { sizes: '520px' })}</div>` : ''}`;
   },
 };
 

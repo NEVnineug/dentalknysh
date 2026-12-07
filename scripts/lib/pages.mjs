@@ -43,6 +43,13 @@ function facts(list = []) {
 const toothPath = 'M7.5 3.5c-2.4 0-4 1.9-4 4.6 0 2 .8 3.4 1.4 5.2.7 2.1.9 7.2 2.9 7.2 1.8 0 1.7-4.6 4.2-4.6s2.4 4.6 4.2 4.6c2 0 2.2-5.1 2.9-7.2.6-1.8 1.4-3.2 1.4-5.2 0-2.7-1.6-4.6-4-4.6-1.9 0-2.6 1-4.5 1s-2.6-1-4.5-1z';
 const mark = (cls) => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".3" aria-hidden="true"><path d="${toothPath}"/></svg>`;
 
+// Hero photos keep their own proportions (wide promo banners must not lose their text), within 4:5…2:1.
+function heroRatio(html) {
+  const w = +(html.match(/\swidth="(\d+)"/) || [])[1], h = +(html.match(/\sheight="(\d+)"/) || [])[1];
+  if (!w || !h) return '';
+  const r = Math.min(2, Math.max(0.8, w / h));
+  return ` style="aspect-ratio:${r.toFixed(3)}"`;
+}
 function pageHero(p, { media } = {}) {
   const image = media !== undefined ? media : p.heroImage ? img(p.heroImage, { sizes: '(min-width: 960px) 42vw, 92vw', eager: true }) : '';
   return `<section class="phero">
@@ -56,7 +63,7 @@ function pageHero(p, { media } = {}) {
         ${p.lead ? `<p class="lead">${md(p.lead)}</p>` : ''}
         ${p.noActions ? '' : heroActions(p)}
       </div>
-      ${image ? `<div class="phero__media">${image}</div>` : ''}
+      ${image ? `<div class="phero__media"${heroRatio(image)}>${image}</div>` : ''}
     </div>
     ${facts(p.facts)}
   </div>
@@ -82,7 +89,7 @@ export function priceBlocks(blocks, { ids = true } = {}) {
       out += `<div class="prow prow--sub"${b.id && ids ? ` id="${attr(b.id)}"` : ''}><span class="prow__name">${esc(b.title.replace(/:$/, ''))}</span></div>`;
     } else if (b.type === 'table') {
       if (b.rows[0] && /^country$/i.test(b.rows[0][0])) {
-        out += `<div class="tablewrap mt-s"><table class="dtable"><thead><tr>${b.rows[0].map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.slice(1).map((r) => `<tr${r[0].includes('DentalKnysh') ? ' class="is-highlight"' : ''}>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+        out += `<div class="tablewrap mt-s" tabindex="0" role="region" aria-label="Таблиця (прокручується горизонтально)"><table class="dtable"><thead><tr>${b.rows[0].map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.slice(1).map((r) => `<tr${r[0].includes('DentalKnysh') ? ' class="is-highlight"' : ''}>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
       } else out += b.rows.map((r) => priceRow(r[0], r.slice(1).join(' '))).join('');
     } else if (b.type === 'promo') {
       out += `<div class="promo"><span class="promo__tag">${icon('gift')} ${esc(b.title)}</span>${b.lines.map((l) => {
@@ -229,6 +236,7 @@ export function doctorsHub(path) {
   </div></section>
   <section class="section" style="padding-top:8px"><div class="container">
     <div class="filters" data-doc-filter role="group" aria-label="Фільтр за спеціалізацією">${filters.filter(([f]) => count(f)).map(([f, l], i) => `<button class="chip" type="button" data-filter="${f}" aria-pressed="${i === 0}">${esc(l)} <small>${count(f)}</small></button>`).join('')}</div>
+    <h2 class="sr-only">Наші лікарі</h2>
     <div class="doctors">${DOCTORS.map((d) => doctorCard(d)).join('')}</div>
   </div></section>
   <section class="section section--mist"><div class="container"><div class="textimg has-img" style="align-items:center">
@@ -256,8 +264,8 @@ export function pricesPage(path) {
     <p class="lead">У нас власне приміщення, тому ціни клініки нижчі за ринкові. Надаємо гарантію на матеріали та роботи — позначено в прайсі.</p>
     <div class="btn-row"><a class="btn btn--primary" href="#booking">Записатися на консультацію ${icon('arrow')}</a><a class="btn btn--outline" href="/calkulator-vartosti-implantacii-zubiv-pid-kluch/">${icon('calc')} Калькулятор імплантації</a></div></div>
     <div class="grid" style="--g:12px">
-      <div class="callout">${icon('percent')}<div><h3>Знижка 10%</h3><p>Військовим з дійсним посвідченням (у т.ч. ветеранам) та людям похилого віку з пенсійним посвідченням або посвідченням ветерана праці — на всі послуги, крім акційних. <a href="/cini/prays-na-stomatologichni-poslugy/">Детальніше</a></p></div></div>
-      <div class="callout callout--promo">${icon('gift')}<div><h3>Зафіксуйте ціну</h3><p>Залиште заявку зараз: якщо ціни піднімуться, а ви зможете прийти лише через місяць, для вас діятимуть ціни до підвищення.</p></div></div>
+      <div class="callout">${icon('percent')}<div><p class="callout__title">Знижка 10%</p><p>Військовим з дійсним посвідченням (у т.ч. ветеранам) та людям похилого віку з пенсійним посвідченням або посвідченням ветерана праці — на всі послуги, крім акційних. <a href="/cini/prays-na-stomatologichni-poslugy/">Детальніше</a></p></div></div>
+      <div class="callout callout--promo">${icon('gift')}<div><p class="callout__title">Зафіксуйте ціну</p><p>Залиште заявку зараз: якщо ціни піднімуться, а ви зможете прийти лише через місяць, для вас діятимуть ціни до підвищення.</p></div></div>
     </div></div>
   </div></section>
   <section class="section" style="padding-top:clamp(40px,5vw,72px)"><div class="container"><div class="prices-layout">
@@ -299,7 +307,7 @@ export function contactsPage(p) {
     </div>
     <div>
       <div class="map" data-map="${attr(SITE.map.embed)}" style="aspect-ratio:1/1">${img(SITE.map.image, { sizes: '(min-width: 960px) 45vw, 92vw' })}<button class="btn btn--white map__btn" type="button">${icon('pin')} Показати інтерактивну карту</button></div>
-      ${p.heroImage ? `<figure class="gitem mt-s"><button type="button" data-full="${attr(imgFull(p.heroImage.src))}" data-group="contacts" data-caption="${attr(p.heroImage.alt)}">${img(p.heroImage, { sizes: '(min-width: 960px) 45vw, 92vw' })}</button><figcaption>${esc(p.heroImage.alt)}</figcaption></figure>` : ''}
+      ${p.heroImage ? `<figure class="gitem mt-s"><button type="button" data-full="${attr(imgFull(p.heroImage.src))}" data-group="contacts" data-caption="${attr(p.heroImage.alt)}" aria-label="Збільшити фото: ${attr(p.heroImage.alt)}">${img(p.heroImage, { sizes: '(min-width: 960px) 45vw, 92vw' })}</button><figcaption>${esc(p.heroImage.alt)}</figcaption></figure>` : ''}
     </div>
   </div></section>
   ${gallery ? `<section class="section section--mist"><div class="container"><div class="sh sh--split"><h2>${esc(gallery.title)}</h2><p class="sh__note">Вхід без порогів, з вулиці Стуса.</p></div><div class="gallery">${galleryItems(gallery.items, 'find')}</div></div></section>` : ''}`;
@@ -316,6 +324,7 @@ export function blogList(articles, pageNo, pages, paths) {
   const body = `<section class="phero phero--plain"><div class="container">${crumbs(pageNo > 1 ? [{ label: 'Блог', href: '/blog/' }] : [], pageNo > 1 ? `Сторінка ${pageNo}` : 'Блог')}
     <div class="sh sh--split" style="margin-bottom:0"><div><p class="eyebrow">Корисне від лікарів</p><h1>Блог DentalKnysh</h1></div><p class="sh__note">Пояснюємо простими словами, як працюють сучасні методи лікування, скільки це коштує і як доглядати за зубами.</p></div></div></section>
   <section class="section" style="padding-top:8px"><div class="container">
+    <h2 class="sr-only">Статті</h2>
     <div class="posts">${articles.map(postCard).join('')}</div>
     ${pages > 1 ? `<nav class="pager" aria-label="Сторінки блогу">${paths.map((u, i) => (i + 1 === pageNo ? `<span aria-current="page">${i + 1}</span>` : `<a href="${u}">${i + 1}</a>`)).join('')}</nav>` : ''}
   </div></section>`;
@@ -327,12 +336,15 @@ export function postCard(a) {
 
 export function articlePage(a, { related = [], legal = false } = {}) {
   let html = a.html;
+  html = html.replace(/<a\b[^>]*>(\s|&nbsp;)*<\/a>/g, ' ');
+  // keep heading levels sequential (h1 → h2 → h3) without changing the order of the source text
+  { let prev = 1; html = html.replace(/<(\/?)h([2-6])(\b[^>]*)>/g, (m, close, l, rest) => { l = +l; if (close) return `</h${prev}>`; prev = Math.min(l, prev + 1); return `<h${prev}${rest}>`; }); }
   // remove the first figure if it is the cover (avoid duplicates)
   if (a.cover) html = html.replace(new RegExp(`^<figure><img src="${a.cover.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"[^>]*></figure>`), '');
   // responsive images inside article body
-  html = html.replace(/<img src="([^"]+)" alt="([^"]*)">/g, (_, src, alt) => `<button type="button" class="gitem" style="border:0;padding:0;background:none;display:block;width:100%;cursor:zoom-in" data-full="${attr(imgFull(src))}" data-group="art" data-caption="${alt}">${img({ src, alt: alt.replace(/&quot;/g, '"') }, { sizes: '(min-width: 1100px) 720px, 92vw' })}</button>`);
+  html = html.replace(/<img src="([^"]+)" alt="([^"]*)">/g, (_, src, alt) => `<button type="button" class="gitem" style="border:0;padding:0;background:none;display:block;width:100%;cursor:zoom-in" data-full="${attr(imgFull(src))}" data-group="art" data-caption="${alt}" aria-label="Збільшити фото${alt ? `: ${alt}` : ''}">${img({ src, alt: alt.replace(/&quot;/g, '"') }, { sizes: '(min-width: 1100px) 720px, 92vw' })}</button>`);
   html = html.replace(/<a href="(#form[^"]*)"/g, '<a href="#booking"').replace(/<a href="(\/[^"]*)"/g, (m, u) => `<a href="${href(u)}"`).replace(/<a href="(https?:[^"]+)"/g, (m, u) => (/dentalknysh\.com\.ua/.test(u) && !/academy|store/.test(u) ? `<a href="${href(u)}"` : `<a href="${u}" target="_blank" rel="noopener"`));
-  html = html.replace(/<table>/g, '<div class="tablewrap"><table class="dtable">').replace(/<\/table>/g, '</table></div>');
+  html = html.replace(/<table>/g, '<div class="tablewrap" tabindex="0" role="region" aria-label="Таблиця (прокручується горизонтально)"><table class="dtable">').replace(/<\/table>/g, '</table></div>');
   const isBlog = !legal;
   const crumbsList = legal ? [] : [{ label: 'Блог', href: '/blog/' }];
   const p = { path: a.path, h1: a.title, metaTitle: a.metaTitle || a.title, metaDescription: a.metaDescription, ogImage: a.cover };
@@ -369,7 +381,7 @@ export function bookingPage(path) {
       <div class="cinfo__row"><span class="dir__icon">${icon('chat')}</span><div><small>Месенджери</small><b><a href="viber://chat?number=%2B380636798196">Viber</a> · <a href="https://t.me/+380636798196" target="_blank" rel="noopener">Telegram</a> · <a href="https://wa.me/380636798196" target="_blank" rel="noopener">WhatsApp</a></b></div></div>
       <div class="cinfo__row"><span class="dir__icon">${icon('clock')}</span><div><small>Графік</small><b>Пн–Пт 9:00–20:00 · Сб 9:00–15:00</b></div></div>
     </div>
-  </div><div id="booking">${bookingForm({ id: 'booking-page-form' })}</div></div>
+  </div><div id="booking">${bookingForm({ id: 'booking-page-form', level: 'h2' })}</div></div>
   </div></section>`;
   return page({ ...p, jsonld: [orgLd()] }, body, { booking: false });
 }
@@ -382,7 +394,7 @@ export function thanksPage(path) {
 
 export function notFoundPage() {
   const p = { path: '/404.html', h1: 'Сторінку не знайдено', metaTitle: 'Сторінку не знайдено', metaDescription: 'Сторінку не знайдено. Перейдіть на головну або скористайтеся меню.', noindex: true };
-  const body = `<section class="notfound"><div class="container container--narrow"><p class="num" aria-hidden="true">404</p><h1>Сторінку не знайдено</h1><p class="lead" style="margin-inline:auto">Можливо, сторінку перенесено. Скористайтеся меню або перейдіть до основних розділів.</p><div class="btn-row" style="justify-content:center;margin-top:28px"><a class="btn btn--primary" href="/">На головну</a><a class="btn btn--outline" href="/vsi-poslugi/">Послуги</a><a class="btn btn--outline" href="/cini/">Ціни</a><a class="btn btn--outline" href="/kontakty/">Контакти</a></div></div></section>`;
+  const body = `<section class="notfound"><div class="container container--narrow"><p class="num" data-n="404" aria-hidden="true"></p><h1>Сторінку не знайдено</h1><p class="lead" style="margin-inline:auto">Можливо, сторінку перенесено. Скористайтеся меню або перейдіть до основних розділів.</p><div class="btn-row" style="justify-content:center;margin-top:28px"><a class="btn btn--primary" href="/">На головну</a><a class="btn btn--outline" href="/vsi-poslugi/">Послуги</a><a class="btn btn--outline" href="/cini/">Ціни</a><a class="btn btn--outline" href="/kontakty/">Контакти</a></div></div></section>`;
   return page(p, body, { booking: false });
 }
 

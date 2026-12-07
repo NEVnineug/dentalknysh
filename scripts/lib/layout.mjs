@@ -166,7 +166,7 @@ export function header(path) {
   }).join('');
 
   return `<a class="skip-link" href="#main">Перейти до змісту</a>
-<div class="topbar"><div class="container">
+<aside class="topbar" aria-label="Контакти та графік"><div class="container">
   <span class="topbar__item">${icon('pin')}<a href="/kontakty/">${esc(SITE.address.full)}</a></span>
   <span class="topbar__item">${icon('clock')}Пн–Пт 9:00–20:00 · Сб 9:00–15:00</span>
   <span class="topbar__item">${icon('bolt')}Працюємо навіть у blackout — є генератор</span>
@@ -174,7 +174,7 @@ export function header(path) {
     <span class="topbar__item"><a href="viber://chat?number=%2B380636798196">Viber</a> · <a href="https://t.me/+380636798196" target="_blank" rel="noopener">Telegram</a> · <a href="https://wa.me/380636798196" target="_blank" rel="noopener">WhatsApp</a></span>
     <nav class="lang" aria-label="Мова сайту"><span aria-current="true" lang="uk">UA</span><a href="https://dentalknysh.com.ua/en/" lang="en" hreflang="en">EN</a><a href="https://dentalknysh.com.ua/pl/" lang="pl" hreflang="pl">PL</a></nav>
   </div>
-</div></div>
+</div></aside>
 <header class="header">
   <div class="container header__inner">
     <a class="logo" href="/" aria-label="DentalKnysh — на головну"><img class="no-bg" src="/img/brand/logo.png" width="440" height="82" alt="DentalKnysh"></a>
@@ -208,10 +208,10 @@ export function crumbsLd(list = [], current, path) {
 
 /* ---------- Booking form + CTA band ---------- */
 const SERVICES = ['Консультація', 'Імплантація', 'Вініри', 'Гігієна', 'Відбілювання', 'Карієс', 'Канали', 'Брекети', 'Елайнери', 'Коронки', 'Протези', 'Видалення зубів', 'Пародонтолог (ясна)', 'Гнатолог (суглоби)', 'Дитячий лікар', 'Інше'];
-export function bookingForm({ id = 'booking-form', service = '', title = 'Запис на консультацію', sub = SITE.bookingForm.text } = {}) {
+export function bookingForm({ id = 'booking-form', service = '', title = 'Запис на консультацію', sub = SITE.bookingForm.text, level = 'h3' } = {}) {
   return `<div class="form" id="${id}">
   <form action="/send.php" method="post" data-booking${service ? ` data-service="${attr(service)}"` : ''} novalidate>
-    <h3>${esc(title)}</h3>
+    <${level} class="form__title">${esc(title)}</${level}>
     <p class="form__sub">${esc(sub)}</p>
     <div class="fields-2">
       <div class="field"><label for="${id}-name">Ім’я</label><input id="${id}-name" name="name" type="text" autocomplete="name" required placeholder="Як до вас звертатися"><p class="field__err">Вкажіть, будь ласка, ім’я</p></div>
@@ -287,7 +287,7 @@ export function footer() {
     </div>
   </div>
 </footer>
-<div class="actionbar" aria-label="Швидкі дії"><a class="btn btn--outline" href="${phone.href}">${icon('phone')} Подзвонити</a><a class="btn btn--primary" href="#booking">Записатися</a></div>`;
+<nav class="actionbar" aria-label="Швидкі дії"><a class="btn btn--outline" href="${phone.href}">${icon('phone')} Подзвонити</a><a class="btn btn--primary" href="#booking">Записатися</a></nav>`;
 }
 
 export function page(p, body, { scripts = [], booking = true } = {}) {
@@ -304,7 +304,19 @@ ${scripts.map((s) => `<script src="${s}?v=${BUILD_ID}" defer></script>`).join('\
 </body>
 </html>`;
   // pages without an on-page booking block send "Записатися" links to the booking page
-  return booking || body.includes('id="booking"') ? html : html.replaceAll('href="#booking"', 'href="/zapysatysya-do-stomatologa/"');
+  let out = booking || body.includes('id="booking"') ? html : html.replaceAll('href="#booking"', 'href="/zapysatysya-do-stomatologa/"');
+  // scrollable tables: name each region after the nearest heading above it (unique landmark names)
+  const used = new Map();
+  out = out.replace(/<div class="tablewrap([^"]*)" tabindex="0" role="region" aria-label="[^"]*">/g, (m, cls, offset) => {
+    const before = out.slice(Math.max(0, offset - 40000), offset);
+    const hs = [...before.matchAll(/<h[2-4][^>]*>([\s\S]*?)<\/h[2-4]>/g)];
+    let name = hs.length ? hs.at(-1)[1].replace(/<a\b[\s\S]*?<\/a>/g, '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : '';
+    name = name ? `Таблиця: ${name}` : 'Таблиця';
+    const n = (used.get(name) || 0) + 1; used.set(name, n);
+    return `<div class="tablewrap${cls}" tabindex="0" role="region" aria-label="${attr(n > 1 ? `${name} (${n})` : name)}">`;
+  });
+  // empty header cells are corner cells, not headers
+  return out.replace(/<th scope="col">\s*<\/th>/g, '<td></td>');
 }
 
 /* ---------- Organisation JSON-LD ---------- */

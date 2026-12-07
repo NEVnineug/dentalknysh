@@ -119,7 +119,7 @@ export function homePage(p) {
           ${uma ? `<span><strong>ТОП-5</strong> стоматологій Львова · UMA 2026</span>` : ''}
         </div>
       </div>
-      <div class="hero__media" data-reveal>
+      <div class="hero__media">
         <div class="hero__photo">${img(chief.photo, { sizes: '(min-width: 960px) 40vw, 92vw', eager: true })}</div>
         <a class="hero__plate" href="${PROFILE['knysh-ii'] || '/igor-igorovych-knysh/'}">${icon('tooth')}<span><b>${esc(chief.name)}</b><span>Головний лікар, хірург-імплантолог, ортопед</span></span></a>
       </div>
@@ -299,8 +299,9 @@ export function servicesPage(p) {
     <div class="sh sh--split" style="margin-bottom:0"><div><p class="eyebrow">Стоматологія DentalKnysh</p><h1 style="max-width:16ch">${esc(p.h1)}</h1></div><p class="sh__note">${md(p.lead)}</p></div>
   </div></section>
   <section class="section" style="padding-top:8px"><div class="container">
+    <h2 class="sr-only">Напрями лікування</h2>
     ${directory(DIRECTORY)}
-    <div class="callout mt-l">${icon('info')}<div><h3>Ціни на стоматологічні послуги</h3><p>Щоб уникнути помилок, усі ціни зібрано на одній сторінці: <a href="/cini/">прайс на стоматологічні послуги в DentalKnysh</a>. Орієнтовну вартість імплантації можна порахувати в <a href="/calkulator-vartosti-implantacii-zubiv-pid-kluch/">калькуляторі</a>.</p></div></div>
+    <div class="callout mt-l">${icon('info')}<div><p class="callout__title">Ціни на стоматологічні послуги</p><p>Щоб уникнути помилок, усі ціни зібрано на одній сторінці: <a href="/cini/">прайс на стоматологічні послуги в DentalKnysh</a>. Орієнтовну вартість імплантації можна порахувати в <a href="/calkulator-vartosti-implantacii-zubiv-pid-kluch/">калькуляторі</a>.</p></div></div>
   </div></section>
   ${reviews ? `<section class="section section--mist"><div class="container">${quote ? `<blockquote class="quote" style="margin:0 0 clamp(40px,5vw,64px)"><p>${md(quote.text)}</p><cite>— ${esc(quote.author)}</cite></blockquote>` : ''}${renderSections([reviews])}<p class="mt-m"><a class="link-arrow" href="/vidguki/">Більше відгуків ${icon('arrow')}</a></p></div></section>` : ''}
   ${relatedBlock(p.related)}`;
