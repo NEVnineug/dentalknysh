@@ -41,16 +41,12 @@ npm run serve     # локальний сервер http://127.0.0.1:8080 (по�
 
 ## Демо-версія на GitHub Pages
 
-Адреса: **https://nevnineug.github.io/dentalknysh/** (перенаправляє на `…/dentalknysh/site/`).
+Адреса: **https://nevnineug.github.io/dentalknysh/**
 
-GitHub Pages налаштовано як *Deploy from a branch → / (root)*. Тому готова збірка лежить у репозиторії в папці `site/`, а в корені є `index.html` (перехід на сайт), `404.html` і `.nojekyll` (щоб GitHub не перетворював `README.md` на сторінку). Після змін у контенті оновіть демо-версію і закомітьте результат:
+Workflow `.github/workflows/pages.yml` при кожному push у гілку збирає сайт, перевіряє посилання і публікує його на GitHub Pages (або вручну: *Actions → Deploy preview to GitHub Pages → Run workflow*).
 
-```bash
-npm run pages
-```
+Запасний варіант для режиму *Settings → Pages → Deploy from a branch*: готова збірка в папці `site/`, а в корені — `index.html` (перехід на `site/`), `404.html` і `.nojekyll` (щоб GitHub не показував `README.md` замість сайту). Щоб оновити цю копію після змін у контенті: `npm run pages`, потім commit.
 
-Демо-версія відрізняється від робочої лише технічно (`scripts/preview.mjs`): посилання мають префікс `/dentalknysh/site/`, сторінки закриті від індексації (`noindex`), а форма запису не надсилає заявки (на GitHub Pages немає PHP) — замість цього показує пояснення з телефоном.
-
-Альтернатива без папки `site/`: *Settings → Pages → Source: GitHub Actions* і ручний запуск workflow `.github/workflows/pages.yml` — тоді сайт буде одразу за адресою `…/dentalknysh/`.
+Демо-версія відрізняється від робочої лише технічно (`scripts/preview.mjs`): посилання мають префікс `/dentalknysh/` (у запасній копії — `/dentalknysh/site/`), сторінки закриті від індексації (`noindex`), а форма запису не надсилає заявки (на GitHub Pages немає PHP) — замість цього показує пояснення з телефоном.
 
 Для бойового хостингу використовуйте звичайний `npm run build` і вміст `dist/`.

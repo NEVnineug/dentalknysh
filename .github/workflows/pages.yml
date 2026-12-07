@@ -1,9 +1,12 @@
-# Alternative way to publish the preview (manual): builds in CI and deploys at the repo root URL.
-# Use only with Settings → Pages → Source: "GitHub Actions".
-# The current default is "Deploy from a branch" with the committed site/ folder (npm run pages).
-name: Deploy preview to GitHub Pages (Actions mode)
+# Builds the site in CI and deploys the preview to https://<user>.github.io/<repo>/ on every push.
+# Works with Pages source "GitHub Actions" and also with "Deploy from a branch".
+# For the branch mode the committed site/ folder (npm run pages) is the fallback that GitHub
+# serves if it rebuilds from the branch itself; the root index.html then leads to site/.
+name: Deploy preview to GitHub Pages
 
 on:
+  push:
+    branches: [claude/fervent-albattani-50cghq, main]
   workflow_dispatch:
 
 permissions:
