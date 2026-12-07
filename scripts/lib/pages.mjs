@@ -295,7 +295,7 @@ export function contactsPage(p) {
         <div class="cinfo__row"><span class="dir__icon">${icon('car')}</span><div><small>Паркування</small><b>${esc(a.parking)}</b></div></div>
         <div class="cinfo__row"><span class="dir__icon">${icon('wheel')}</span><div><small>Доступність</small><b>${esc(a.accessibility)}</b><p><a href="/stomatologia-lviv/stomatologiya-dlya-invalidiv-na-vizkah/">Детальніше про доступність клініки</a></p></div></div>
       </div>
-      <div class="social" style="margin-top:28px">${SITE.social.map((s) => `<a class="btn btn--outline btn--sm" style="width:auto;height:auto;border-radius:99px" href="${attr(s.href)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</div>
+      <div class="chips-links">${SITE.social.map((s) => `<a class="btn btn--outline btn--sm" href="${attr(s.href)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</div>
     </div>
     <div>
       <div class="map" data-map="${attr(SITE.map.embed)}" style="aspect-ratio:1/1">${img(SITE.map.image, { sizes: '(min-width: 960px) 45vw, 92vw' })}<button class="btn btn--white map__btn" type="button">${icon('pin')} Показати інтерактивну карту</button></div>

@@ -928,3 +928,9 @@ a[href^="tel:"]{white-space:nowrap}
 .hero__photo{width:100%}
 @media (max-width:959px){.hero__media{min-height:0}.hero__photo{height:auto}}
 @media (max-width:560px){.chief__facts{grid-template-columns:repeat(3,minmax(0,1fr))}.chief__facts div{padding-right:10px}.chief__facts div+div{padding-left:12px}.chief__facts b{font-size:1.35rem}}
+
+/* contacts: social links on light background */
+.chips-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chips-links .btn{border-radius:99px}
+.article-meta>span{display:inline-flex;align-items:center;gap:6px}
+.article-meta .icon{width:16px;height:16px;flex:none}
