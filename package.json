@@ -9,7 +9,8 @@
     "build": "node scripts/build.mjs",
     "serve": "php -S 127.0.0.1:8080 -t dist",
     "check": "node scripts/check.mjs",
-    "build:pages": "node scripts/build.mjs && BASE=${BASE:-/dentalknysh} node scripts/preview.mjs"
+    "build:pages": "node scripts/build.mjs && BASE=${BASE:-/dentalknysh} node scripts/preview.mjs",
+    "pages": "node scripts/pages.mjs"
   },
   "devDependencies": {
     "@fontsource-variable/montserrat": "^5.3.1",

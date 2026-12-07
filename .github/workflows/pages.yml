@@ -1,10 +1,9 @@
-# Builds the site and publishes a preview to GitHub Pages.
-# One-time setup: Settings → Pages → Build and deployment → Source: "GitHub Actions".
-name: Deploy preview to GitHub Pages
+# Alternative way to publish the preview (manual): builds in CI and deploys at the repo root URL.
+# Use only with Settings → Pages → Source: "GitHub Actions".
+# The current default is "Deploy from a branch" with the committed site/ folder (npm run pages).
+name: Deploy preview to GitHub Pages (Actions mode)
 
 on:
-  push:
-    branches: [claude/fervent-albattani-50cghq, main]
   workflow_dispatch:
 
 permissions:
