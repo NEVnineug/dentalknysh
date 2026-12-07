@@ -346,6 +346,12 @@
       if (bad) { $('.is-invalid input', form)?.focus(); return; }
       const btn = $('button[type="submit"]', form);
       btn.classList.add('is-loading');
+      if (document.documentElement.hasAttribute('data-preview')) {
+        btn.classList.remove('is-loading');
+        status.innerHTML = 'Це демо-версія сайту: перевірку полів можна протестувати, але заявки надсилаються лише з основного хостингу. Записатися: <a href="tel:+380636798196">+38 (063) 67-98-196</a>.';
+        status.className = 'form__status is-error';
+        return;
+      }
       const data = new FormData(form);
       data.append('page', location.pathname);
       try {

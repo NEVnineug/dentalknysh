@@ -38,3 +38,11 @@ npm run serve     # локальний сервер http://127.0.0.1:8080 (по�
 | `src/static/` | CSS, JS, шрифти, логотипи, оптимізовані зображення |
 
 Щоб змінити текст — редагуйте відповідний JSON і запустіть `npm run build`.
+
+## Демо-версія на GitHub Pages
+
+Workflow `.github/workflows/pages.yml` при кожному push збирає сайт і публікує його на GitHub Pages: **https://nevnineug.github.io/dentalknysh/**.
+Одноразове налаштування: *Settings → Pages → Build and deployment → Source: GitHub Actions*, потім *Actions → Deploy preview to GitHub Pages → Run workflow*.
+
+Демо-версія відрізняється від робочої лише технічно (`scripts/preview.mjs`): посилання мають префікс `/dentalknysh/`, сторінки закриті від індексації (`noindex`), а форма запису не надсилає заявки (на GitHub Pages немає PHP) — замість цього показує пояснення з телефоном. Локально: `npm run build:pages`.
+Для бойового хостингу використовуйте звичайний `npm run build`.
