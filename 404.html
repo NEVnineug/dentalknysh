@@ -58,7 +58,113 @@
   </div>
 </div>
 <main id="main">
-<section class="notfound"><div class="container container--narrow"><p class="num" data-n="404" aria-hidden="true"></p><h1>Сторінку не знайдено</h1><p class="lead" style="margin-inline:auto">Можливо, сторінку перенесено. Скористайтеся меню або перейдіть до основних розділів.</p><div class="btn-row" style="justify-content:center;margin-top:28px"><a class="btn btn--primary" href="/dentalknysh/site/">На головну</a><a class="btn btn--outline" href="/dentalknysh/site/vsi-poslugi/">Послуги</a><a class="btn btn--outline" href="/dentalknysh/site/cini/">Ціни</a><a class="btn btn--outline" href="/dentalknysh/site/kontakty/">Контакти</a></div></div></section>
+<style>
+.dk404{position:relative;overflow:hidden;padding:clamp(48px,7vw,104px) 0 clamp(64px,8vw,120px);background:linear-gradient(180deg,#fff 0%,var(--brand-50) 100%)}
+.dk404__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
+.dk404__title{margin:0 0 .5em;font-size:clamp(2rem,1.4rem + 2.5vw,3.35rem);line-height:1.06}
+.dk404__title span{color:var(--brand)}
+.dk404 .lead{margin:0}
+.dk404 .btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.dk404__label{margin:34px 0 12px;font-family:var(--f-display);font-size:.75rem;font-weight:650;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.dk404__links{display:flex;flex-wrap:wrap;gap:8px}
+.dk404__links .chip{text-decoration:none}
+.dk404__links .chip:hover{border-color:var(--brand-600);color:var(--brand-700)}
+.dk404__phone{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:26px 0 0;color:var(--muted);font-size:var(--fs-sm)}
+.dk404__phone a{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-display);font-weight:700;font-size:1.1rem;color:var(--ink);text-decoration:none}
+.dk404__phone a .icon{color:var(--brand)}
+.dk404__phone a:hover{color:var(--brand-700)}
+
+.dk404__art{position:relative;width:100%;max-width:580px;justify-self:center;padding-bottom:96px}
+.dk404__art svg{width:100%;height:auto;background:none}
+.dk404__crown{animation:dk404Place 4.2s cubic-bezier(.45,0,.3,1) infinite}
+.dk404__guide{animation:dk404Guide 4.2s ease-in-out infinite}
+.dk404__spark{transform-box:fill-box;transform-origin:center;animation:dk404Twinkle 2.6s ease-in-out infinite}
+.dk404__spark--b{animation-delay:-.9s}
+.dk404__spark--c{animation-delay:-1.7s}
+.dk404__card{position:absolute;left:0;bottom:0;width:min(300px,66%);background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:16px 18px;font-size:.875rem;line-height:1.45}
+.dk404__card h2{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--brand-700)}
+.dk404__card h2 .icon{width:18px;height:18px}
+.dk404__card dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:0}
+.dk404__card dt{color:var(--muted)}
+.dk404__card dd{margin:0;font-weight:600;color:var(--ink)}
+.dk404__card dd.is-ok{color:var(--ok)}
+
+@keyframes dk404Place{0%,100%{transform:translateY(0)}45%,60%{transform:translateY(22px)}}
+@keyframes dk404Guide{0%,100%{opacity:.9}45%,60%{opacity:.25}}
+@keyframes dk404Twinkle{0%,100%{transform:scale(.6);opacity:.35}50%{transform:scale(1);opacity:1}}
+@media (max-width:960px){.dk404__grid{grid-template-columns:minmax(0,1fr)}.dk404__art{max-width:540px}}
+@media (max-width:560px){
+  .dk404 .btn-row .btn{flex:1 1 100%}
+  .dk404__art{padding-bottom:0}
+  .dk404__card{position:relative;width:100%;margin-top:-8px}
+}
+@media (prefers-reduced-motion:reduce){.dk404__crown,.dk404__guide,.dk404__spark{animation:none}}
+</style>
+<section class="dk404" aria-labelledby="dk404-title"><div class="container dk404__grid">
+  <div class="dk404__text">
+    <p class="eyebrow">Помилка 404</p>
+    <h1 class="dk404__title" id="dk404-title">Цієї сторінки бракує, <span>як зуба в усмішці</span></h1>
+    <p class="lead">Не хвилюйтеся: заповнювати прогалини — наша спеціалізація. Можливо, сторінку перенесено або в адресі є помилка. Почніть з головної або оберіть потрібний розділ.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="/dentalknysh/site/">На головну <svg class="icon i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--outline" href="/dentalknysh/site/zapysatysya-do-stomatologa/">Записатися на консультацію</a></div>
+    <p class="dk404__label">Популярні розділи</p>
+    <nav class="dk404__links" aria-label="Популярні розділи"><a class="chip" href="/dentalknysh/site/vsi-poslugi/">Усі послуги</a><a class="chip" href="/dentalknysh/site/implantaciya-zybiv/">Імплантація</a><a class="chip" href="/dentalknysh/site/viniry/">Вініри</a><a class="chip" href="/dentalknysh/site/dytyachiy-stomatolog-lviv/">Дитяча стоматологія</a><a class="chip" href="/dentalknysh/site/likari-stomatologiyi-dentalknysh-lviv/">Лікарі</a><a class="chip" href="/dentalknysh/site/cini/">Ціни</a><a class="chip" href="/dentalknysh/site/calkulator-vartosti-implantacii-zubiv-pid-kluch/">Калькулятор імплантації</a><a class="chip" href="/dentalknysh/site/kontakty/">Контакти</a></nav>
+    <p class="dk404__phone">Підкажемо телефоном: <a href="tel:+380636798196"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></svg>+38 (063) 67-98-196</a></p>
+  </div>
+  <div class="dk404__art" aria-hidden="true">
+    <svg viewBox="0 0 560 430" focusable="false">
+      <defs>
+        <linearGradient id="dk404Enamel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E7F3FB"/></linearGradient>
+        <linearGradient id="dk404Ti" x1="0" x2="1"><stop offset="0" stop-color="#8E959B"/><stop offset=".45" stop-color="#D5DADE"/><stop offset="1" stop-color="#7C8389"/></linearGradient>
+        <linearGradient id="dk404Gum" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3C4C7"/><stop offset="1" stop-color="#E9A9AE"/></linearGradient>
+      </defs>
+      <!-- backdrop: brand rings like the hero -->
+      <circle cx="280" cy="206" r="186" fill="#F2F8FC"/>
+      <g fill="none" stroke="#C9E7F9" stroke-width="1.5"><circle cx="280" cy="206" r="204"/><path d="M40 120c60-70 170-96 260-70"/></g>
+
+      <!-- 4 _ 4 -->
+      <g font-family="Montserrat,Arial,sans-serif" font-weight="800" font-size="206" text-anchor="middle" letter-spacing="-4">
+        <text x="112" y="318" fill="#3E3F3A">4</text>
+        <text x="448" y="318" fill="#2B96CC">4</text>
+      </g>
+
+      <!-- implant in the gum -->
+      <g>
+        <path d="M262 262h36l-3 10h-30z" fill="url(#dk404Ti)"/>
+        <rect x="268" y="244" width="24" height="20" rx="3" fill="url(#dk404Ti)"/>
+        <path d="M264 272h32l-2 54h-28z" fill="url(#dk404Ti)"/>
+        <g stroke="#6C7378" stroke-width="2.4" stroke-linecap="round"><path d="M262 282h36M263 294h34M264 306h32M266 318h28"/></g>
+        <path d="M266 326l14 14 14-14z" fill="url(#dk404Ti)"/>
+      </g>
+      <path d="M196 300c22-14 50-14 70-4 9 5 19 5 28 0 20-10 48-10 70 4v36c0 8-6 14-14 14H210c-8 0-14-6-14-14z" fill="url(#dk404Gum)"/>
+      <path d="M208 304c18-8 36-8 52-2" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+
+      <!-- guide arrows -->
+      <g class="dk404__guide" fill="none" stroke="#2B96CC" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 7"><path d="M232 176v50M328 176v50"/></g>
+
+      <!-- the crown = the missing 0 -->
+      <g class="dk404__crown">
+        <path d="M280 116c-14-10-28-14-44-10-22 6-30 26-26 50 3 18 10 30 16 46 4 10 8 20 14 26 4 4 10 6 16 4l24-6 24 6c6 2 12 0 16-4 6-6 10-16 14-26 6-16 13-28 16-46 4-24-4-44-26-50-16-4-30 0-44 10z" fill="url(#dk404Enamel)" stroke="#2B96CC" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M232 130c-8 6-10 18-8 30" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+        <path d="M262 122c8 6 12 12 18 12s10-6 18-12" fill="none" stroke="#C9E7F9" stroke-width="3" stroke-linecap="round"/>
+      </g>
+
+      <!-- sparkles -->
+      <g fill="#2B96CC">
+        <path class="dk404__spark" d="M370 96l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+        <path class="dk404__spark dk404__spark--b" d="M196 98l3.5 8.5 8.5 3.5-8.5 3.5-3.5 8.5-3.5-8.5-8.5-3.5 8.5-3.5z"/>
+        <path class="dk404__spark dk404__spark--c" d="M402 186l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#3E3F3A"/>
+      </g>
+    </svg>
+    <div class="dk404__card">
+      <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 3.5c-2.4 0-4 1.9-4 4.6 0 2 .8 3.4 1.4 5.2.7 2.1.9 7.2 2.9 7.2 1.8 0 1.7-4.6 4.2-4.6s2.4 4.6 4.2 4.6c2 0 2.2-5.1 2.9-7.2.6-1.8 1.4-3.2 1.4-5.2 0-2.7-1.6-4.6-4-4.6-1.9 0-2.6 1-4.5 1s-2.6-1-4.5-1z"/></svg>Карта пацієнта</h2>
+      <dl>
+        <dt>Зуб №:</dt><dd>404 — немає в зубній формулі</dd>
+        <dt>Діагноз:</dt><dd>сторінку не знайдено</dd>
+        <dt>План:</dt><dd class="is-ok">повернутися на головну</dd>
+      </dl>
+    </div>
+  </div>
+</div></section>
 
 </main>
 <footer class="footer">
